@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlotUDHR: the most complete collection of the UDHR</title>
+  <meta name="description" content="The Universal Declaration of Human Rights in 580 translations and 490 languages, checked, corrected and parallel with English: read, compare, download.">
+  <link rel="canonical" href="https://commonglot.github.io/udhr/">
+  <meta property="og:title" content="GlotUDHR: the most complete collection of the UDHR">
+  <meta property="og:description" content="The Universal Declaration of Human Rights in 580 translations and 490 languages, checked, corrected and parallel with English: read, compare, download.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://commonglot.github.io/udhr/">
+  <meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="https://commonglot.github.io/assets/img/glotsuite-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://commonglot.github.io/assets/css/style.css">
+  <link rel="stylesheet" href="assets/udhr.css">
+  <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a href="https://commonglot.github.io/" class="site-logo"><img src="https://commonglot.github.io/assets/img/glotsuite-mark.svg" alt="" width="28" height="28"><span>CommonGlot</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">GlotUDHR</a></li>
+      <li><a href="compare.html">Compare</a></li>
+      <li><a href="index.html#data">Data</a></li>
+      <li><a href="https://github.com/CommonGlot/udhr" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+      <button class="hamburger" id="nav-hamburger" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <h1>GlotUDHR</h1>
+    <p class="tagline">The most complete collection of the Universal Declaration of Human Rights.</p>
+    <p class="sub">580 translations in 490 languages and 43 scripts, checked, corrected and parallel with English.</p>
+    <div class="stats">
+      <div><b>580</b><span>translations</span></div><div><b>490</b><span>languages</span></div>
+      <div><b>43</b><span>scripts</span></div><div><b>565</b><span>with all 30 articles</span></div>
+    </div>
+  </div>
+</section>
+<hr class="divider">
+<main class="wrap wide">
+  <div class="toolbar">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input id="q" type="search" placeholder="Search language, code or title" aria-label="Search translations">
+    </div>
+    <select id="script" aria-label="Script"><option value="">All scripts</option><option value="Latn">Latin (417)</option><option value="Deva">Devanagari (43)</option><option value="Cyrl">Cyrillic (35)</option><option value="Arab">Arabic (14)</option><option value="Hans">Han (Simplified) (13)</option><option value="Mymr">Myanmar (3)</option><option value="Beng">Bengali (3)</option><option value="Cans">Canadian Syllabics (3)</option><option value="Jpan">Japanese (3)</option><option value="Taml">Tamil (3)</option><option value="Tfng">Tifinagh (2)</option><option value="Mlym">Malayalam (2)</option><option value="Tibt">Tibetan (2)</option><option value="Grek">Greek (2)</option><option value="Hebr">Hebrew (2)</option><option value="Khmr">Khmer (2)</option><option value="Cher">Cherokee (2)</option><option value="Thai">Thai (2)</option><option value="Ethi">Ethiopic (2)</option><option value="Hani">Han (2)</option><option value="Gujr">Gujarati (1)</option><option value="Geor">Georgian (1)</option><option value="Vaii">Vai (1)</option><option value="Laoo">Lao (1)</option><option value="Thaa">Thaana (1)</option><option value="Armn">Armenian (1)</option><option value="Yiii">Yi (1)</option><option value="Lana">Tai Tham (1)</option><option value="Cakm">Chakma (1)</option><option value="Syrc">Syriac (1)</option><option value="Kore">Korean (1)</option><option value="Telu">Telugu (1)</option><option value="Hant">Han (Traditional) (1)</option><option value="Java">Javanese (1)</option><option value="Adlm">Adlam (1)</option><option value="Tavt">Tai Viet (1)</option><option value="Mong">Mongolian (1)</option><option value="Tglg">Tagalog (Baybayin) (1)</option><option value="Gran">Grantha (1)</option><option value="Guru">Gurmukhi (1)</option><option value="Hang">Hangul (1)</option><option value="Knda">Kannada (1)</option><option value="Sinh">Sinhala (1)</option></select>
+    <div class="filter-tabs" id="src">
+      <button class="filter-tab active" data-v="">All</button>
+      <button class="filter-tab" data-v="xml">Collection (531)</button>
+      <button class="filter-tab" data-v="pdf">From OHCHR PDFs (49)</button>
+      <button class="filter-tab" data-v="corr">Corrected (65)</button>
+    </div>
+  </div>
+  <div class="result-count" id="count"></div>
+  <div class="table-wrap">
+    <table id="tbl">
+      <thead><tr>
+        <th data-k="name">Language <span class="sort-arrow">&#9650;</span></th>
+        <th data-k="id">Id <span class="sort-arrow">&#9650;</span></th>
+        <th data-k="sname" class="hide-md">Script <span class="sort-arrow">&#9650;</span></th>
+        <th data-k="title" class="hide-sm">Title</th>
+        <th data-k="art" data-num="1">Articles <span class="sort-arrow">&#9650;</span></th>
+        <th data-k="al" data-num="1" class="hide-sm">Aligned <span class="sort-arrow">&#9650;</span></th>
+        <th data-k="src">Source <span class="sort-arrow">&#9650;</span></th>
+      </tr></thead>
+      <tbody id="rows"><tr><td colspan="7" class="loading">Loading translations&hellip;</td></tr></tbody>
+    </table>
+  </div>
+
+  <section class="about" id="about">
+    <h2>What this is</h2>
+    <p>The text of every translation of the UDHR XML collection (unicode.org/udhr, 531 translations) and 49 more
+    that the collection does not have, read from the PDFs of the UN Office of the High Commissioner for Human Rights
+    (OHCHR). Every text is cut into the same units as the English one (title, notes, the seven recitals and the
+    proclamation of the preamble, the paragraphs and numbered items of the 30 articles), so any two translations can be
+    read <a href="compare.html">side by side</a>.</p>
+    <p>Texts are kept as written or printed. Where the collection's file was wrong, it was corrected against OHCHR's PDF
+    of the same edition: words misread by OCR in the collection's source, text the file lacks, English in place of the
+    translation. 20 translations had a wrong language code, now corrected with the evidence, and 45 have
+    corrected text. Each translation's page lists where its text comes from and every change, unit by unit.</p>
+  </section>
+
+  <section class="about" id="data">
+    <h2>Data</h2>
+    <p>Every translation has one id (its language code, e.g. <code>fra_Latn</code>; a third part tells several
+    translations of one language apart) and the same file name in every folder of
+    <a href="https://github.com/CommonGlot/udhr">github.com/CommonGlot/udhr</a>:</p>
+    <div class="table-wrap"><table>
+      <tr><td><code>jsonl/&lt;id&gt;.jsonl</code></td><td>one unit per line: <code>unit</code>, <code>text</code>, <code>issue</code> (why there is no text), <code>aligned</code></td></tr>
+      <tr><td><code>pdf/&lt;id&gt;.pdf</code></td><td>OHCHR's PDF of the same translation (536 translations); <code>.ocr.txt</code> our transcription where a PDF has no text layer; 33 more PDFs in <code>pdf/unmatched/</code></td></tr>
+      <tr><td><code>status/&lt;id&gt;.md</code></td><td>metadata, source, contributors, dated history, language code and why, every change, what is missing</td></tr>
+      <tr><td><code>index.tsv</code></td><td>one row per translation</td></tr>
+    </table></div>
+  </section>
+
+  <section class="about" id="cite">
+    <h2>Citation</h2>
+    <pre class="bib"><code>@misc{kargaran2026glotudhr,
+  title        = {GlotUDHR: The Most Complete Collection of the Universal Declaration of Human Rights},
+  author       = {Kargaran, Amir Hossein},
+  year         = {2026},
+  howpublished = {\url{https://github.com/CommonGlot/udhr}}
+}</code></pre>
+  </section>
+  <section class="about">
+    <p>All translations in one table: <a href="https://huggingface.co/datasets/cis-lmu/udhr">cis-lmu/udhr</a> on Hugging Face.
+    The compilation is CC0; the translations are those of their translators and publishers named on each page.</p>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap">CommonGlot &middot; UDHR collection, CC0 &middot;
+  <a href="https://github.com/CommonGlot/udhr">github.com/CommonGlot/udhr</a> &middot; <a href="https://huggingface.co/datasets/cis-lmu/udhr">Hugging Face</a></div></footer>
+<script src="assets/udhr.js"></script>
+<script>UDHR.index("assets/translations.json")</script></body>
+</html>

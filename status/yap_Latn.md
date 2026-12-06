@@ -1,0 +1,43 @@
+---
+id: "yap_Latn"
+name: "Yapese"
+title: "MATTʼAWEN GUBIN E GIDII NI NGAN NANG"
+lang: "yap_Latn"
+iso639_3: "yap"
+iso15924: "Latn"
+script: "Latin"
+bcp47: "yap"
+direction: "ltr"
+source: "Unicode UDHR collection (unicode.org/udhr)"
+source_file: "udhr_yap.xml"
+stage: 4
+ohchr: "yps"
+articles: "30 / 30"
+units: 90
+units_without_text: 0
+aligned_with_english: "100%"
+pdf: "pdf/yap_Latn.pdf"
+jsonl: "jsonl/yap_Latn.jsonl"
+latitude: "9.56"
+longitude: "138.12"
+location_from: "the collection"
+glottocode: "yape1248"
+glottolog_name: "Yapese"
+glottolog_level: "language"
+family: "Austronesian"
+macroarea: "Papunesia"
+countries: "FM"
+endangerment: "not endangered"
+ohchr_name: "Yapese"
+ohchr_page: "https://www.ohchr.org/en/human-rights/universal-declaration/translations/yapese"
+ohchr_pdf_url: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/yps.pdf"
+ohchr_publisher: "United Nations Department of Public Information, NY"
+ohchr_pdf_pages: 9
+ohchr_text_layer: "good"
+---
+
+## Contributors and history
+
+- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
+- 2001-04-25: OHCHR's PDF `pdf/yap_Latn.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).
