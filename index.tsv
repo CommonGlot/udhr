@@ -50,7 +50,7 @@ bjj_Deva	Kanauji	bjj_Deva	bjj	Deva	bjj	ltr	ohchr	https://www.ohchr.org/sites/def
 bjn_Latn	Banjar	bjn_Latn	bjn	Latn	bjn	ltr	unicode	udhr_049.xml	4	90	0	30	1.0		0	bjn_Latn.pdf	0.75	115.79	banj1239	Austronesian	Papunesia	not endangered
 blt_Tavt	Tai Dam	blt_Tavt	blt	Tavt	blt	ltr	unicode	udhr_blt.xml	4	92	4	30	0.848		0		21.47	102.7	taid1247	Tai-Kadai	Eurasia	not endangered
 bmj_Deva	Bote	bmj_Deva	bmj	Deva	bmj	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/bmj.pdf	0	88	0	30	0.886			bmj_Deva.pdf	27.71	84.35	bote1238	Indo-European	Eurasia	threatened
-boa_Latn	Bora	boa_Latn	boa	Latn	boa	ltr	unicode	udhr_boa.xml	4	96	0	30	0.854		0	boa_Latn.pdf	-2.91	-68.91	bora1263	Boran	South America	threatened
+boa_Latn	Bora	boa_Latn	boa	Latn	boa	ltr	unicode	udhr_boa.xml	4	96	0	30	0.854		37	boa_Latn.2.pdf;boa_Latn.pdf	-2.91	-68.91	bora1263	Boran	South America	threatened
 bod_Tibt	Tibetan, Central	bod_Tibt	bod	Tibt	bo	ltr	unicode	udhr_bod.xml	4	91	0	30	0.989		0	bod_Tibt.pdf	28.37	90.19	tibe1272	Sino-Tibetan	Eurasia	not endangered
 bos_Cyrl	Bosnian (Cyrillic)	bos_Cyrl	bos	Cyrl	bs-Cyrl	ltr	unicode	udhr_bos_cyrl.xml	4	91	0	30	0.989		0	bos_Cyrl.pdf	42.93	17.67	bosn1245	Indo-European	Eurasia	not endangered
 bos_Latn	Bosnian (Latin)	bos_Latn	bos	Latn	bs-Latn	ltr	unicode	udhr_bos_latn.xml	4	91	0	30	0.989		0	bos_Latn.pdf	42.93	17.67	bosn1245	Indo-European	Eurasia	not endangered
@@ -379,7 +379,7 @@ orh_Latn	Oroqen	orh_Latn	orh	Latn	orh	ltr	unicode	udhr_orh.xml	4	93	0	30	0.882		
 oss_Cyrl	Osetin	oss_Cyrl	oss	Cyrl	os	ltr	unicode	udhr_oss.xml	4	85	8	30	0.871		0	oss_Cyrl.pdf	41.79	43.27	iron1242	Indo-European	Eurasia	threatened
 ote_Latn	Otomi, Mezquital	ote_Latn	ote	Latn	ote	ltr	unicode	udhr_ote.xml	4	90	0	30	1.0		0	ote_Latn.pdf	20.23	-99.56	mezq1235	Otomanguean	North America	not endangered
 pam_Latn	Pampangan	pam_Latn	pam	Latn	pam	ltr	unicode	udhr_pam.xml	4	98	0	30	0.837		0	pam_Latn.pdf	14.96	120.50	pamp1243	Austronesian	Papunesia	not endangered
-pan_Guru	Panjabi, Eastern	pan_Guru	pan	Guru	pa	ltr	unicode	udhr_pan.xml	4	93	1	30	0.86		0	pan_Guru.pdf	30.04	75.67	panj1256	Indo-European	Eurasia	not endangered
+pan_Guru	Panjabi, Eastern	pan_Guru	pan	Guru	pa	ltr	unicode	udhr_pan.xml	4	92	0	30	0.891		3	pan_Guru.pdf	30.04	75.67	panj1256	Indo-European	Eurasia	not endangered
 pap_Latn	Papiamentu	pap_Latn	pap	Latn	pap	ltr	unicode	udhr_pap.xml	4	90	0	30	1.0		0	pap_Latn.pdf	12.48	-69.94	papi1253	Indo-European	South America	not endangered
 pau_Latn	Palauan	pau_Latn	pau	Latn	pau	ltr	unicode	udhr_pau.xml	4	92	0	30	0.891		0	pau_Latn.pdf	7.17	134.50	pala1344	Austronesian	Papunesia	not endangered
 pbb_Latn	Páez	pbb_Latn	pbb	Latn	pbb	ltr	unicode	udhr_pbb.xml	4	90	1	30	0.989		0	pbb_Latn.pdf	2.62	-76.31	paez1247	isolate	South America	threatened
@@ -563,7 +563,7 @@ wwa_Latn	Waama	wwa_Latn	wwa	Latn	wwa	ltr	unicode	udhr_wwa.xml	4	71	0	30	0.662		0
 xho_Latn	Xhosa	xho_Latn	xho	Latn	xh	ltr	unicode	udhr_xho.xml	4	90	0	30	1.0		0	xho_Latn.pdf	-31.04	28.08	xhos1239	Atlantic-Congo	Africa	not endangered
 xis_Deva	Kisan	xis_Deva	xis	Deva	xis	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kis.pdf	0	88	0	30	0.909			xis_Deva.pdf	24.46	86.47	kisa1261	Dravidian	Eurasia	threatened
 xsm_Latn	Kasem	xsm_Latn	xsm	Latn	xsm	ltr	unicode	udhr_xsm.xml	4	90	0	30	1.0		0	xsm_Latn.pdf	11.08	-1.39	kase1253	Atlantic-Congo	Africa	not endangered
-yad_Latn	Yagua	yad_Latn	yad	Latn	yad	ltr	unicode	udhr_yad.xml	4	92	0	30	0.978		0	yad_Latn.pdf	-3.43	-72.22	yagu1244	Peba-Yagua	South America	shifting
+yad_Latn	Yagua	yad_Latn	yad	Latn	yad	ltr	unicode	udhr_yad.xml	4	92	0	30	0.978		61	yad_Latn.2.pdf;yad_Latn.pdf	-3.43	-72.22	yagu1244	Peba-Yagua	South America	shifting
 yao_Latn	Yao	yao_Latn	yao	Latn	yao	ltr	unicode	udhr_yao.xml	4	87	1	30	0.931		0	yao_Latn.pdf	-13.61	35.24	yaoo1241	Atlantic-Congo	Africa	not endangered
 yap_Latn	Yapese	yap_Latn	yap	Latn	yap	ltr	unicode	udhr_yap.xml	4	90	0	30	1.0		0	yap_Latn.pdf	9.56	138.12	yape1248	Austronesian	Papunesia	not endangered
 ybh_Deva	Yakkha	ybh_Deva	ybh	Deva	ybh	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/ybh.pdf	0	88	0	30	0.864			ybh_Deva.pdf	27.37	87.93	yakk1236	Sino-Tibetan	Eurasia	shifting
