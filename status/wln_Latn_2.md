@@ -8,7 +8,7 @@ iso15924: "Latn"
 script: "Latin"
 bcp47: "wa"
 direction: "ltr"
-source: "Unicode UDHR collection (unicode.org/udhr)"
+source: "Unicode (unicode.org/udhr)"
 source_file: "udhr_pcd.xml"
 stage: 4
 ohchr: "frn2"

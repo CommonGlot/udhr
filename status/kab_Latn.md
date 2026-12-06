@@ -8,7 +8,7 @@ iso15924: "Latn"
 script: "Latin"
 bcp47: "kab"
 direction: "ltr"
-source: "Unicode UDHR collection (unicode.org/udhr)"
+source: "Unicode (unicode.org/udhr)"
 source_file: "udhr_tzm.xml"
 stage: 4
 ohchr: "tzm"

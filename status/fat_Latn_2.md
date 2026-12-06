@@ -8,7 +8,7 @@ iso15924: "Latn"
 script: "Latin"
 bcp47: "fat"
 direction: "ltr"
-source: "OHCHR PDF"
+source: "OHCHR PDF, processed by Amir Hossein Kargaran"
 source_file: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/tws3.pdf"
 stage: 0
 articles: "30 / 30"

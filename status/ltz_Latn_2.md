@@ -8,7 +8,7 @@ iso15924: "Latn"
 script: "Latin"
 bcp47: "ltz"
 direction: "ltr"
-source: "OHCHR PDF"
+source: "OHCHR PDF, processed by Amir Hossein Kargaran"
 source_file: "https://www.ohchr.org/sites/default/files/udhr/translations/lux_0.pdf"
 stage: 0
 ohchr: "ltz"

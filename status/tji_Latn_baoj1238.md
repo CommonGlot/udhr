@@ -8,7 +8,7 @@ iso15924: "Latn"
 script: "Latin"
 bcp47: "tji"
 direction: "ltr"
-source: "Unicode UDHR collection (unicode.org/udhr)"
+source: "Unicode (unicode.org/udhr)"
 source_file: "udhr_013.xml"
 stage: 4
 ohchr: "bz2"

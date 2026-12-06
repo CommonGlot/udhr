@@ -8,7 +8,7 @@ iso15924: "Latn"
 script: "Latin"
 bcp47: "olo"
 direction: "ltr"
-source: "Unicode UDHR collection (unicode.org/udhr)"
+source: "Unicode (unicode.org/udhr)"
 source_file: "udhr_krl.xml"
 stage: 4
 ohchr: "krl"

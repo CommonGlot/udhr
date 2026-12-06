@@ -8,7 +8,7 @@ iso15924: "Latn"
 script: "Latin"
 bcp47: "bbc"
 direction: "ltr"
-source: "Unicode UDHR collection (unicode.org/udhr)"
+source: "Unicode (unicode.org/udhr)"
 source_file: "udhr_050.xml"
 stage: 4
 ohchr: "https://www.ohchr.org/en/human-rights/universal-declaration/translations/bataknese"

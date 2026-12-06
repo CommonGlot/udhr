@@ -8,7 +8,7 @@ iso15924: "Hans"
 script: "Han (Simplified)"
 bcp47: "cmn-Hans"
 direction: "ltr"
-source: "Unicode UDHR collection (unicode.org/udhr)"
+source: "Unicode (unicode.org/udhr)"
 source_file: "udhr_023.xml"
 stage: 4
 ohchr: "ji1"

@@ -8,7 +8,7 @@ iso15924: "Arab"
 script: "Arabic"
 bcp47: "fa-AF"
 direction: "rtl"
-source: "Unicode UDHR collection (unicode.org/udhr)"
+source: "Unicode (unicode.org/udhr)"
 source_file: "udhr_pes_2.xml"
 stage: 4
 ohchr: "prs1"

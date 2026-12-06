@@ -8,7 +8,7 @@ iso15924: "Deva"
 script: "Devanagari"
 bcp47: "mai"
 direction: "ltr"
-source: "OHCHR PDF"
+source: "OHCHR PDF, processed by Amir Hossein Kargaran"
 source_file: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/mag.pdf"
 stage: 0
 articles: "30 / 30"

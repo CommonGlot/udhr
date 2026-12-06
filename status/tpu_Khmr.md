@@ -8,7 +8,7 @@ iso15924: "Khmr"
 script: "Khmer"
 bcp47: "tpu"
 direction: "ltr"
-source: "OHCHR PDF"
+source: "OHCHR PDF, processed by Amir Hossein Kargaran"
 source_file: "https://www.ohchr.org/sites/default/files/2022-01/tu1.pdf"
 stage: 0
 articles: "30 / 30"

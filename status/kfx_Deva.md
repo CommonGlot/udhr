@@ -8,7 +8,7 @@ iso15924: "Deva"
 script: "Devanagari"
 bcp47: "kfx"
 direction: "ltr"
-source: "OHCHR PDF"
+source: "OHCHR PDF, processed by Amir Hossein Kargaran"
 source_file: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kfx.pdf"
 stage: 0
 ohchr: "kfx"

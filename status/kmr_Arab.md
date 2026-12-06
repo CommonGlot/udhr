@@ -8,7 +8,7 @@ iso15924: "Arab"
 script: "Arabic"
 bcp47: "kmr-Arab"
 direction: "rtl"
-source: "OHCHR PDF"
+source: "OHCHR PDF, processed by Amir Hossein Kargaran"
 source_file: "https://www.ohchr.org/sites/default/files/udhr/documents/udhrtranslations/2022-12-05/pes.pdf"
 stage: 0
 ohchr: "pes"

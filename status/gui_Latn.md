@@ -7,7 +7,7 @@ iso15924: "Latn"
 script: "Latin"
 bcp47: "gui"
 direction: "ltr"
-source: "Unicode UDHR collection (unicode.org/udhr)"
+source: "Unicode (unicode.org/udhr)"
 source_file: "udhr_gnw.xml"
 stage: 4
 ohchr: "gnw"

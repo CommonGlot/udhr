@@ -22,7 +22,7 @@ Each translation has one id, e.g. `fra_Latn`. The id is the file name everywhere
 
 - `jsonl/<id>.jsonl`: the text, one unit per line: `unit`, `text`, `issue`, `aligned`.
 - `status/<id>.md`: metadata, source, contributors, history, every change to the text.
-- `pdf/<id>.pdf`: OHCHR's PDF of the translation, where there is one.
+- `pdf/<id>.pdf`: OHCHR's PDF of the translation, where there is one. `pdf/<id>.2.pdf`: a second PDF, possibly from another publisher.
 - `pdf/unmatched/`: OHCHR PDFs without a translation here yet.
 - `index.tsv`: one row per translation.
 

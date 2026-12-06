@@ -8,7 +8,7 @@ iso15924: "Arab"
 script: "Arabic"
 bcp47: "sdb"
 direction: "rtl"
-source: "OHCHR PDF"
+source: "OHCHR PDF, processed by Amir Hossein Kargaran"
 source_file: "https://www.ohchr.org/sites/default/files/udhr/documents/udhrtranslations/2022-12-05/sdb.pdf"
 stage: 0
 ohchr: "sdb"

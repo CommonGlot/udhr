@@ -8,7 +8,7 @@ iso15924: "Kore"
 script: "Korean"
 bcp47: "ko"
 direction: "ltr"
-source: "Unicode UDHR collection (unicode.org/udhr)"
+source: "Unicode (unicode.org/udhr)"
 source_file: "udhr_026.xml"
 stage: 4
 ohchr: "ye1"
