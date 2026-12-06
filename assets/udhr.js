@@ -59,17 +59,62 @@ const UDHR = {
     draw();
   },
 
+  // a searchable picker: an input that filters the translations by name, id, codes, script or title
+  combo(root, data, onPick) {
+    const fold = t => (t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    const items = [...data].sort((x, y) => x.name.localeCompare(y.name)).map(d => ({ d,
+      keys: [d.id, d.iso, d.bcp47, d.lang].map(fold), text: fold([d.name, d.id, d.iso, d.bcp47, d.sname, d.title].join(' ')) }));
+    const inp = root.querySelector('input'), list = root.querySelector('ul');
+    const label = d => `${d.name} (${d.id})`;
+    let cur = null, shown = [], hi = -1;
+    const close = () => { list.hidden = true; inp.setAttribute('aria-expanded', 'false'); hi = -1; };
+    const render = () => {
+      list.innerHTML = shown.length ? shown.map((it, k) =>
+        `<li role="option" id="${root.id}-o${k}" data-k="${k}"${k === hi ? ' class="hi" aria-selected="true"' : ''}>${UDHR.esc(it.d.name)} <span>${it.d.id}</span></li>`).join('')
+        : '<li class="none">No translation found</li>';
+      inp.setAttribute('aria-activedescendant', hi >= 0 ? `${root.id}-o${hi}` : '');
+      const h = list.querySelector('.hi'); if (h) h.scrollIntoView({ block: 'nearest' });
+    };
+    const filter = q => {
+      q = fold(q.trim());
+      if (!q) { shown = items; }
+      else {
+        const words = q.split(/\s+/);
+        shown = items.filter(it => words.every(w => it.text.includes(w)))
+          .map(it => [it.keys.includes(q) ? 0 : fold(it.d.name).startsWith(q) || it.keys.some(k => k.startsWith(q)) ? 1 : 2, it])
+          .sort((a, b) => a[0] - b[0]).map(x => x[1]);
+      }
+      hi = shown.length ? 0 : -1; list.hidden = false; inp.setAttribute('aria-expanded', 'true'); render();
+    };
+    const pick = it => { if (!it) return; cur = it.d; inp.value = label(cur); close(); onPick(); };
+    inp.addEventListener('focus', () => { inp.select(); filter(''); });
+    inp.addEventListener('input', () => filter(inp.value));
+    inp.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault(); if (list.hidden) filter(inp.value);
+        if (shown.length) { hi = (hi + (e.key === 'ArrowDown' ? 1 : shown.length - 1)) % shown.length; render(); }
+      } else if (e.key === 'Enter') { e.preventDefault(); pick(shown[hi]); inp.blur(); }
+      else if (e.key === 'Escape') { e.preventDefault(); inp.value = cur ? label(cur) : ''; close(); inp.blur(); }
+    });
+    list.addEventListener('mousedown', e => { const li = e.target.closest('li[data-k]'); if (li) { e.preventDefault(); pick(shown[+li.dataset.k]); inp.blur(); } });
+    inp.addEventListener('blur', () => { setTimeout(() => { if (cur) inp.value = label(cur); close(); }, 0); });
+    return {
+      get value() { return cur ? cur.id : ''; },
+      set value(id) { const it = items.find(x => x.d.id === id); if (it) { cur = it.d; inp.value = label(cur); } }
+    };
+  },
+
   async compare(url) {
     const data = await (await fetch(url)).json();
     const by = Object.fromEntries(data.map(d => [d.id, d]));
-    const A = document.getElementById('a'), B = document.getElementById('b'), out = document.getElementById('cmp');
-    const opts = [...data].sort((x, y) => x.name.localeCompare(y.name)).map(d => `<option value="${d.id}">${UDHR.esc(d.name)} (${d.id})</option>`).join('');
-    A.innerHTML = opts; B.innerHTML = opts;
+    const out = document.getElementById('cmp');
+    let draw = () => {};
+    const A = UDHR.combo(document.getElementById('a'), data, () => draw()), B = UDHR.combo(document.getElementById('b'), data, () => draw());
     const p = new URLSearchParams(location.search);
     A.value = by[p.get('a')] ? p.get('a') : 'eng_Latn'; B.value = by[p.get('b')] ? p.get('b') : 'fra_Latn';
     const cache = {};
     const load = async id => cache[id] || (cache[id] = (await (await fetch(`jsonl/${id}.jsonl`)).text()).trim().split('\n').map(l => JSON.parse(l)));
-    const draw = async () => {
+    draw = async () => {
       history.replaceState(null, '', `?a=${A.value}&b=${B.value}`);
       out.innerHTML = '<p class="loading">Loading&hellip;</p>';
       const [ra, rb] = await Promise.all([load(A.value), load(B.value)]);
@@ -83,7 +128,6 @@ const UDHR = {
       out.innerHTML = `<div class="cmp-row head"><div class="u">unit</div><div><a href="html/${da.id}.html">${UDHR.esc(da.name)}</a></div><div><a href="html/${db.id}.html">${UDHR.esc(db.name)}</a></div></div>` +
         order.map(u => `<div class="cmp-row${/title$/.test(u) ? ' sec' : ''}"><div class="u">${u}</div>${cell(ma[u], da)}${cell(mb[u], db)}</div>`).join('');
     };
-    A.addEventListener('change', draw); B.addEventListener('change', draw);
     document.getElementById('swap').addEventListener('click', () => { const t = A.value; A.value = B.value; B.value = t; draw(); });
     draw();
   }

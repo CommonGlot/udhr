@@ -57,6 +57,17 @@ th { cursor: pointer; user-select: none; white-space: nowrap; }
 /* compare */
 .pick { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: var(--fg-soft); flex: 1; min-width: 220px; }
 .pick select { flex: 1; min-width: 0; width: 100%; }
+.combo { position: relative; flex: 1; min-width: 0; }
+.combo input { width: 100%; font: inherit; font-size: 0.85rem; padding: 6px 12px; border: 1px solid var(--border);
+  border-radius: 20px; background: var(--card); color: var(--fg); }
+.combo input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.combo ul { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px); max-height: 320px; overflow-y: auto;
+  margin: 0; padding: 4px 0; list-style: none; background: var(--card); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12); }
+.combo li { padding: 6px 12px; cursor: pointer; font-size: 0.85rem; color: var(--fg); }
+.combo li span { color: var(--fg-muted); font-family: var(--mono); font-size: 0.75rem; margin-left: 4px; }
+.combo li.hi, .combo li:hover { background: var(--bg-alt); }
+.combo li.none { color: var(--fg-muted); cursor: default; }
 .cmp { padding: 1rem 0 3rem; }
 .cmp-row { display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem; padding: 0.55rem 0; border-bottom: 1px solid var(--border); }
 .cmp-row.head { font-weight: 600; position: sticky; top: 52px; background: var(--bg); z-index: 5; }

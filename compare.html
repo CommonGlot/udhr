@@ -42,8 +42,8 @@
     <p>Two translations side by side, unit by unit. Units marked &#8224; are not aligned with English in that translation (it merges or splits paragraphs there).</p>
   </div>
   <div class="toolbar">
-    <label class="pick">Left <select id="a" aria-label="Left translation"></select></label>
-    <label class="pick">Right <select id="b" aria-label="Right translation"></select></label>
+    <div class="pick"><label for="a-in">Left</label><div class="combo" id="a"><input id="a-in" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="a-list" autocomplete="off" spellcheck="false" placeholder="Search name or code" aria-label="Left translation"><ul id="a-list" role="listbox" hidden></ul></div></div>
+    <div class="pick"><label for="b-in">Right</label><div class="combo" id="b"><input id="b-in" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="b-list" autocomplete="off" spellcheck="false" placeholder="Search name or code" aria-label="Right translation"><ul id="b-list" role="listbox" hidden></ul></div></div>
     <button class="filter-tab" id="swap" type="button">Swap</button>
   </div>
   <div id="cmp" class="cmp"><p class="loading">Loading&hellip;</p></div>
