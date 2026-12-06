@@ -14,6 +14,7 @@ The most complete collection of the Universal Declaration of Human Rights (UDHR)
 - Browse: https://commonglot.github.io/udhr/
 - Compare two translations, unit by unit: https://commonglot.github.io/udhr/compare.html?a=eng_Latn&b=fra_Latn
   (change `a` and `b` to any two ids).
+- Hugging Face: https://huggingface.co/datasets/CommonGlot/udhr (one config per id).
 
 ## Files
 
