@@ -2,10 +2,11 @@
 
 The most complete collection of the Universal Declaration of Human Rights (UDHR).
 
-- 580 translations.
-- 490 languages, 43 scripts.
+- 586 translations.
+- 496 languages, 43 scripts.
 - 531 translations from the Unicode UDHR collection (unicode.org/udhr).
 - 49 translations from the PDFs of the UN Office of the High Commissioner for Human Rights (OHCHR).
+- 6 translations from the PDFs of the Forum for Language Initiatives (FLI), Islamabad.
 - Texts are checked against OHCHR's PDFs. Errors are corrected.
 - Every translation is cut into the same units as English: title, preamble, articles.
 
@@ -22,7 +23,7 @@ Each translation has one id, e.g. `fra_Latn`. The id is the file name everywhere
 
 - `jsonl/<id>.jsonl`: the text, one unit per line: `unit`, `text`, `issue`, `aligned`.
 - `status/<id>.md`: metadata, source, contributors, history, every change to the text.
-- `pdf/<id>.pdf`: OHCHR's PDF of the translation, where there is one. `pdf/<id>.2.pdf`: a second PDF, possibly from another publisher.
+- `pdf/<id>.pdf`: the PDF of the translation (OHCHR or FLI), where there is one. `pdf/<id>.2.pdf`: a second PDF, possibly from another publisher.
 - `pdf/unmatched/`: OHCHR PDFs without a translation here yet.
 - `index.tsv`: one row per translation.
 

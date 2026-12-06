@@ -42,7 +42,7 @@ const UDHR = {
         <td><code>${d.id}</code></td><td class="hide-md">${UDHR.esc(d.sname)}</td>
         <td class="title hide-sm" lang="${UDHR.esc(d.bcp47 || d.iso)}" dir="${d.dir}">${UDHR.esc(d.title)}</td>
         <td class="num">${d.art}</td><td class="num hide-sm">${Math.round(d.al * 100)}%</td>
-        <td>${d.src === 'xml' ? 'Unicode' : 'OHCHR'}</td></tr>`).join('') ||
+        <td>${d.src === 'xml' ? 'Unicode' : d.src === 'fli' ? 'FLI' : 'OHCHR'}</td></tr>`).join('') ||
         '<tr><td colspan="7" class="loading">No translation matches.</td></tr>';
     };
     q.addEventListener('input', draw); sc.addEventListener('change', draw);

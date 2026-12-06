@@ -50,7 +50,7 @@ cis-lmu/udhr also had this translation as `kab_Latn_3`, transcribed from OHCHR's
 - 2025-03-20: OHCHR's PDF `pdf/kab_Latn_2.pdf`, translation by United Nations Information Centre, Algeria (as named by OHCHR).
 - 2025-03-18: The Kabyle [071] translation is available, thanks to ButterflyOfFire.
 - 2025-03-18: File changed by Eric Muller: Kabyle [071] translation, thanks to ButterflyOfFire.
-- 2020-03-04: United Nations in Algeria's PDF `pdf/kab_Latn_2.2.pdf` (https://algeria.un.org/sites/default/files/2021-06/DDH%20Version%20Trilingue.pdf).
+- 2020-03-04: PDF of the United Nations in Algeria, `pdf/kab_Latn_2.2.pdf` (https://algeria.un.org/sites/default/files/2021-06/DDH%20Version%20Trilingue.pdf).
 
 ## Language code and name
 
