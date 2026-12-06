@@ -15,7 +15,7 @@ ohchr: "hac"
 articles: "30 / 30"
 units: 90
 units_without_text: 0
-aligned_with_english: "97%"
+aligned_with_english: "100%"
 pdf: "pdf/hac_Arab.pdf"
 jsonl: "jsonl/hac_Arab.jsonl"
 latitude: "36.84"
@@ -40,7 +40,7 @@ ohchr_text_layer: "unverified"
 
 The text is from a transcription of the PDF's page images (`pdf/hac_Arab.ocr.txt`).
 
-Source note: transcription (the text layer is broken by stretched letters).
+Source note: transcription (the text layer is broken by stretched letters); the first item of article 16 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed).
 
 Transcription confidence: high. Note: text layer: stretched letters extracted as extra alefs, letters dropped, lam-alef reversed; transcribed from the page images.
 
@@ -60,6 +60,4 @@ Settings for this translation:
 - the line after the title is the preamble's heading
 - article headings: lines matching `^\.?مادەی\s+(?P<w>[^:.]+?)\s*[:.]?\s*$`
 
-## Alignment with English
-
-Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `article.16`.
+Also: transcription (the text layer is broken by stretched letters).

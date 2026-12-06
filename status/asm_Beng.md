@@ -15,7 +15,7 @@ ohchr: "asm"
 articles: "30 / 30"
 units: 91
 units_without_text: 0
-aligned_with_english: "96%"
+aligned_with_english: "98%"
 pdf: "pdf/asm_Beng.pdf"
 jsonl: "jsonl/asm_Beng.jsonl"
 latitude: "26.09"
@@ -40,6 +40,8 @@ ohchr_text_layer: "image only"
 
 The text is from a transcription of the PDF's page images (`pdf/asm_Beng.ocr.txt`).
 
+Source note: The first item of article 27 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed).
+
 Transcription confidence: medium-high.
 
 ## Contributors and history
@@ -60,4 +62,4 @@ Also: transcription.
 
 ## Alignment with English
 
-Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `article.1`, `article.27`.
+Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `article.1`.

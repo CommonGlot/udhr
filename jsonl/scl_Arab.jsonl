@@ -28,60 +28,60 @@
 {"unit": "article.10.title", "text": "دفعہ دئ:", "issue": null, "aligned": true}
 {"unit": "article.10.p1", "text": "ہر ایکسہ توم حق حاصل تھوککار ازاد عدالتی یا ازاد ججو سانت رجوء تھوک بین ریسٹ ݜیتئ جرومئ باراج.", "issue": null, "aligned": true}
 {"unit": "article.11.title", "text": "دفعہ اکائ:", "issue": null, "aligned": true}
-{"unit": "article.11.p1", "text": "ہر او منژو کیسٹ فوجداری مقدمہ ݜاتن اکو بیگنا تھوک حق څھپین جب تک عدالتر رسئ جرم نہ نکھائ.روس توم پوری صفائ دوک حق ہن .", "issue": null, "aligned": false}
-{"unit": "article.11.i1", "text": "اگر کو منوژوق ائیو کومکج گرفتار ہن کو پوری دنئاتی عدالتور جرم نوش تو او جرم جرم سمجھا نہ بئ.", "issue": null, "aligned": false}
+{"unit": "article.11.i1", "text": "ہر او منژو کیسٹ فوجداری مقدمہ ݜاتن اکو بیگنا تھوک حق څھپین جب تک عدالتر رسئ جرم نہ نکھائ.روس توم پوری صفائ دوک حق ہن .", "issue": null, "aligned": true}
+{"unit": "article.11.i2", "text": "اگر کو منوژوق ائیو کومکج گرفتار ہن کو پوری دنئاتی عدالتور جرم نوش تو او جرم جرم سمجھا نہ بئ.", "issue": null, "aligned": true}
 {"unit": "article.12.title", "text": "دفعہ بائ:", "issue": null, "aligned": true}
 {"unit": "article.12.p1", "text": "کوسکئ گہ تومو، گوٹلہ ، لکھوک ، پڈوک معملاتور مداخلت تھوک دبین اور نہ اکئ کوس کیسکئ عزت یا کومڇ مداخلت تھین اے سجو رو قانون سہ رسئ حفاظت تھئ.", "issue": null, "aligned": true}
 {"unit": "article.13.title", "text": "دفعہ څوئ:", "issue": null, "aligned": true}
-{"unit": "article.13.p1", "text": "ہر ایکٹ انہ حق ہن روس کے دیش، رک تھو آلٹ بجوک بین آل بیوک بین رو دنیاتی کو گہ کوناک کہ نہ بئ.", "issue": null, "aligned": false}
-{"unit": "article.13.i1", "text": "ہر ایکٹ انہ اختیار ہن روس توم وطن یا کے گہ وطنک پھت تھوک بین نہ الٹ بجوک بین،", "issue": null, "aligned": false}
+{"unit": "article.13.i1", "text": "ہر ایکٹ انہ حق ہن روس کے دیش، رک تھو آلٹ بجوک بین آل بیوک بین رو دنیاتی کو گہ کوناک کہ نہ بئ.", "issue": null, "aligned": true}
+{"unit": "article.13.i2", "text": "ہر ایکٹ انہ اختیار ہن روس توم وطن یا کے گہ وطنک پھت تھوک بین نہ الٹ بجوک بین،", "issue": null, "aligned": true}
 {"unit": "article.14.title", "text": "دفعہ چوندئ:", "issue": null, "aligned": true}
-{"unit": "article.14.p1", "text": "ہر منژوکیٹ حق ہن کہ رو آکو زکجو بچت تھوکہ کر دنیا تئ کے گہ دیشکر گہ بئوک بئن.", "issue": null, "aligned": false}
-{"unit": "article.14.i1", "text": "مگم رو عدالتی کاروائ جہ اوڅھوک دبین کو غیر سیاسی کومور ملوث ہن تہ ریسٹ اقوام متحدس انہ حق نہ دین.", "issue": null, "aligned": false}
+{"unit": "article.14.i1", "text": "ہر منژوکیٹ حق ہن کہ رو آکو زکجو بچت تھوکہ کر دنیا تئ کے گہ دیشکر گہ بئوک بئن.", "issue": null, "aligned": true}
+{"unit": "article.14.i2", "text": "مگم رو عدالتی کاروائ جہ اوڅھوک دبین کو غیر سیاسی کومور ملوث ہن تہ ریسٹ اقوام متحدس انہ حق نہ دین.", "issue": null, "aligned": true}
 {"unit": "article.15.title", "text": "دفعہ پنزئ: ہر ایکٹ قومیتی حق ہن.", "issue": null, "aligned": true}
 {"unit": "article.15.i1", "text": "کوکسہ گہ رسئ قومیتی حق ہن تھوک دوبینن اور نہ نے رسئ قومیت پھت تھوکجو رٹھوک بینن.", "issue": null, "aligned": false}
 {"unit": "article.16.title", "text": "دفعہ شوئ:", "issue": null, "aligned": true}
-{"unit": "article.16.p1", "text": "بڑی مولائ گہ بلہ نہ چیہ گہ موشہ ری کھئ گہ مزہپک رونگ یا شکلک بوت گر تھوک بینن نہ طلاق گہ دوک بینن.", "issue": null, "aligned": false}
-{"unit": "article.16.i1", "text": "نکاح بال گہ مݜائ مرضئٹ بئ.", "issue": null, "aligned": false}
-{"unit": "article.16.i2", "text": "خندان معشرائ کھرو ہن نہ کھریٹ شنگ تھوک حکومت گہ معشرائ زمداری ہن.", "issue": null, "aligned": false}
+{"unit": "article.16.i1", "text": "بڑی مولائ گہ بلہ نہ چیہ گہ موشہ ری کھئ گہ مزہپک رونگ یا شکلک بوت گر تھوک بینن نہ طلاق گہ دوک بینن.", "issue": null, "aligned": true}
+{"unit": "article.16.i2", "text": "نکاح بال گہ مݜائ مرضئٹ بئ.", "issue": null, "aligned": true}
+{"unit": "article.16.i3", "text": "خندان معشرائ کھرو ہن نہ کھریٹ شنگ تھوک حکومت گہ معشرائ زمداری ہن.", "issue": null, "aligned": true}
 {"unit": "article.17.title", "text": "دفعہ ستائ:", "issue": null, "aligned": true}
-{"unit": "article.17.p1", "text": "ہر ایکٹ حق ہن کہ روس دولت سنوک بین ایک بی سنوت یا جگوں سانت گٹئ بے۔", "issue": null, "aligned": false}
-{"unit": "article.17.i1", "text": "کوس گہ بجارے کیسکئ دولت ہُن تھوک دو بین.", "issue": null, "aligned": false}
+{"unit": "article.17.i1", "text": "ہر ایکٹ حق ہن کہ روس دولت سنوک بین ایک بی سنوت یا جگوں سانت گٹئ بے۔", "issue": null, "aligned": true}
+{"unit": "article.17.i2", "text": "کوس گہ بجارے کیسکئ دولت ہُن تھوک دو بین.", "issue": null, "aligned": true}
 {"unit": "article.18.title", "text": "دفعہ اݜٹائ:", "issue": null, "aligned": true}
 {"unit": "article.18.p1", "text": "ہر منژت توم اظہار رائ ازادی حاصل ھن.روس توم مرضیٹ مذہب بدل، نائ مذہب اورررسئ تبلغ تھوک بین.", "issue": null, "aligned": true}
 {"unit": "article.19.title", "text": "دفعہ کونئ:", "issue": null, "aligned": true}
 {"unit": "article.19.p1", "text": "ہر ایکٹ توم رائ اظہار تھوک حق حاصل ھن.انسہ مجا انہ گہ شامل ہن کہ ازادی سانت توم علم حاصل تھئ اور نہ روس کے گہ دیشک یا ملکر گے رسئ تبلغ تھوک بین.", "issue": null, "aligned": true}
 {"unit": "article.20.title", "text": "دفعہ بیئ:", "issue": null, "aligned": true}
-{"unit": "article.20.p1", "text": "ہر ایکٹ ایک موته سانت بود و سانت ڈوک بوک اجازت ہن.", "issue": null, "aligned": false}
-{"unit": "article.20.i1", "text": "کوس گہ کوک اکو سانت بجارے ڈلو تھروک دوبن.", "issue": null, "aligned": false}
+{"unit": "article.20.i1", "text": "ہر ایکٹ ایک موته سانت بود و سانت ڈوک بوک اجازت ہن.", "issue": null, "aligned": true}
+{"unit": "article.20.i2", "text": "کوس گہ کوک اکو سانت بجارے ڈلو تھروک دوبن.", "issue": null, "aligned": true}
 {"unit": "article.21.title", "text": "دفعہ بیئگہ ایکہ:", "issue": null, "aligned": true}
-{"unit": "article.21.p1", "text": "ہر ایکٹ گورمنٹرشامل بوک حق ہن.ڈارکٹ بوت یا کیسٹ ووٹ دے .", "issue": null, "aligned": false}
-{"unit": "article.21.i1", "text": "ہر ایکٹ گر منٹئ نوکری تھوق حق ہن", "issue": null, "aligned": false}
-{"unit": "article.21.i2", "text": "حکومت عوامی مرضی مطا بق انہ مرظی وقت سانت سانت انتخاباتی تھرین اور نہ چپ تھے توم مرظیٹ ووٹ دین۔", "issue": null, "aligned": false}
+{"unit": "article.21.i1", "text": "ہر ایکٹ گورمنٹرشامل بوک حق ہن.ڈارکٹ بوت یا کیسٹ ووٹ دے .", "issue": null, "aligned": true}
+{"unit": "article.21.i2", "text": "ہر ایکٹ گر منٹئ نوکری تھوق حق ہن", "issue": null, "aligned": true}
+{"unit": "article.21.i3", "text": "حکومت عوامی مرضی مطا بق انہ مرظی وقت سانت سانت انتخاباتی تھرین اور نہ چپ تھے توم مرظیٹ ووٹ دین۔", "issue": null, "aligned": true}
 {"unit": "article.22.title", "text": "دفعہ بیئگہ دو:", "issue": null, "aligned": true}
 {"unit": "article.22.p1", "text": "ہر اک ممبرکٹ انہ آزادی ہن کہ روس توم معشرتی اقتصادی نہ چولئ حاصل تھوک رسئ حق ہن روس انہ ھاصل تھوک کار ملکی نے پوری دنیاتئ تنظیمی گہ منژو سانت رابطہ تھوک بین۔کئسج بہ رسئ عزتہ مجا بسکئار بئ۔", "issue": null, "aligned": true}
 {"unit": "article.23.title", "text": "دفعہ بئگہ څہ:", "issue": null, "aligned": true}
-{"unit": "article.23.p1", "text": "ہر ایکٹ انہ اختیتار حاصل ہن کہ روس توم مرضی مطابق کوم تھئ توم مرضی وته ھالاتور نہ بے روزگارئ خلاف توم حفاظت تھوک بین", "issue": null, "aligned": false}
-{"unit": "article.23.i1", "text": "هر منوژئ رسی کومی مطابق برابر حق لئجئ،", "issue": null, "aligned": false}
-{"unit": "article.23.i2", "text": "ہر منوژ کوس کوم تھین تو روس خندانئ اور مٹھڑی خیال چھپوک بین۔ نہ رسی مشٹرئ حفاظت تھوک ماشراٹ لازمئ ھن،", "issue": null, "aligned": false}
-{"unit": "article.23.i3", "text": "ہر اکسہ توم نفع کار پیسہ سنوک کا روباررئ تنظیموں سا نت شا مل بوک بین۔", "issue": null, "aligned": false}
+{"unit": "article.23.i1", "text": "ہر ایکٹ انہ اختیتار حاصل ہن کہ روس توم مرضی مطابق کوم تھئ توم مرضی وته ھالاتور نہ بے روزگارئ خلاف توم حفاظت تھوک بین", "issue": null, "aligned": true}
+{"unit": "article.23.i2", "text": "هر منوژئ رسی کومی مطابق برابر حق لئجئ،", "issue": null, "aligned": true}
+{"unit": "article.23.i3", "text": "ہر منوژ کوس کوم تھین تو روس خندانئ اور مٹھڑی خیال چھپوک بین۔ نہ رسی مشٹرئ حفاظت تھوک ماشراٹ لازمئ ھن،", "issue": null, "aligned": true}
+{"unit": "article.23.i4", "text": "ہر اکسہ توم نفع کار پیسہ سنوک کا روباررئ تنظیموں سا نت شا مل بوک بین۔", "issue": null, "aligned": true}
 {"unit": "article.24.title", "text": "دفعہ بیگہ چار:", "issue": null, "aligned": true}
 {"unit": "article.24.p1", "text": "ہر یکٹ توم کومجو فٹ تھہ ارام تھوک حق ہن۔انسہ مجا کومی دوران یا فٹ تھہ څک بوک شامل ہن۔", "issue": null, "aligned": true}
 {"unit": "article.25.title", "text": "دفعہ بئگہ پنئ:", "issue": null, "aligned": true}
-{"unit": "article.25.p1", "text": "مشٹوک زندگی تروک ہر اکئ حق ھن۔جلیکار مشٹو چئز کھوک نہ مشٹو چیز بنوک اکی نہ گوٹی اینوٹ، مشٹو کھوراک ، مشٹو گوٹ ،مشٹو کت، نہ ہر مشٹو چیزر حق ہن اورنہ روس اکو رڅئ بیروزگاریجو، کھپیارے جو، جوکجرے جو، مفھرئ جو، گھیوسرے جو رسئ ھق ہن انہ بوٹو خیال چھپوک بودئ لازمئ ہن۔", "issue": null, "aligned": false}
-{"unit": "article.25.i1", "text": "دی پوڅھ گہ مئ خیال څھپوک گہ زروری ہن، ای چھال بال کئ گریجو یربہ جالین یا فتوبہ رینوٹ پوری آزادی ہن نہ رنئ حفاظت لازمئ ہن.", "issue": null, "aligned": false}
+{"unit": "article.25.i1", "text": "مشٹوک زندگی تروک ہر اکئ حق ھن۔جلیکار مشٹو چئز کھوک نہ مشٹو چیز بنوک اکی نہ گوٹی اینوٹ، مشٹو کھوراک ، مشٹو گوٹ ،مشٹو کت، نہ ہر مشٹو چیزر حق ہن اورنہ روس اکو رڅئ بیروزگاریجو، کھپیارے جو، جوکجرے جو، مفھرئ جو، گھیوسرے جو رسئ ھق ہن انہ بوٹو خیال چھپوک بودئ لازمئ ہن۔", "issue": null, "aligned": true}
+{"unit": "article.25.i2", "text": "دی پوڅھ گہ مئ خیال څھپوک گہ زروری ہن، ای چھال بال کئ گریجو یربہ جالین یا فتوبہ رینوٹ پوری آزادی ہن نہ رنئ حفاظت لازمئ ہن.", "issue": null, "aligned": true}
 {"unit": "article.26.title", "text": "دفعہ بئگہ شہ:", "issue": null, "aligned": true}
-{"unit": "article.26.p1", "text": "پڑوک ہر اکئ فرظ ہن ابتدائ تعلم پورئ مفت بئ چونہ کلاسور، نہ پومنکی اے بودی لازمئ بئ. فنئ گہ پیشہ ور تعلیم گینوک عام انتظام بئ. نہ علم گہ عقلئ بنیادج اعلئ تعلم گنوک اک حقوقی بین.", "issue": null, "aligned": false}
-{"unit": "article.26.i1", "text": "تعلیمئ پوموکی مقصد اکو تیار تھوک، پریوک انسانئ حقوقوں خیال تھوک نہ انسانیتئ احترام تھوک بیئ. نہ اسجو بعد صبر، ژولئ، جاک، قومو مجا، مذہبو مجا اور نہ جگو مجا پیدا تھئ. تو نہ اقوام متحدای مشوٹ تروک مدد تھئ.", "issue": null, "aligned": false}
-{"unit": "article.26.i2", "text": "پوموکی چھل بلو تعلم دوک رنئ ما مالو زمداری ہن،", "issue": null, "aligned": false}
+{"unit": "article.26.i1", "text": "پڑوک ہر اکئ فرظ ہن ابتدائ تعلم پورئ مفت بئ چونہ کلاسور، نہ پومنکی اے بودی لازمئ بئ. فنئ گہ پیشہ ور تعلیم گینوک عام انتظام بئ. نہ علم گہ عقلئ بنیادج اعلئ تعلم گنوک اک حقوقی بین.", "issue": null, "aligned": true}
+{"unit": "article.26.i2", "text": "تعلیمئ پوموکی مقصد اکو تیار تھوک، پریوک انسانئ حقوقوں خیال تھوک نہ انسانیتئ احترام تھوک بیئ. نہ اسجو بعد صبر، ژولئ، جاک، قومو مجا، مذہبو مجا اور نہ جگو مجا پیدا تھئ. تو نہ اقوام متحدای مشوٹ تروک مدد تھئ.", "issue": null, "aligned": true}
+{"unit": "article.26.i3", "text": "پوموکی چھل بلو تعلم دوک رنئ ما مالو زمداری ہن،", "issue": null, "aligned": true}
 {"unit": "article.27.title", "text": "دفعہ بیگہ ست:", "issue": null, "aligned": true}
-{"unit": "article.27.p1", "text": "ہر ایکٹ توم چولئ ازادی ہن کتابجو پڑے سائنس ترقئر شامل بوک بین نہ توم مفاد گینوک بین.", "issue": null, "aligned": false}
-{"unit": "article.27.i1", "text": "ہر ایکٹ توم مادہ مفاداتوں نہ اخلاقیاتوں خیال چھپوک حق ھن.", "issue": null, "aligned": false}
+{"unit": "article.27.i1", "text": "ہر ایکٹ توم چولئ ازادی ہن کتابجو پڑے سائنس ترقئر شامل بوک بین نہ توم مفاد گینوک بین.", "issue": null, "aligned": true}
+{"unit": "article.27.i2", "text": "ہر ایکٹ توم مادہ مفاداتوں نہ اخلاقیاتوں خیال چھپوک حق ھن.", "issue": null, "aligned": true}
 {"unit": "article.28.title", "text": "دفعہ بیگہ آنش:", "issue": null, "aligned": true}
 {"unit": "article.28.p1", "text": "ہر منوژس اکو ایو معاشرتئ نظامکر شامل بوک رک چھپئن کیسر رسئ پورئ ازادی ہن کو اجئ اعلان بون.", "issue": null, "aligned": true}
 {"unit": "article.29.title", "text": "دفعہ بیگہ نو:", "issue": null, "aligned": true}
-{"unit": "article.29.p1", "text": "ہر ایکئ معشرار حقوقی ہن کہ تو رو بڑو گہ آل اکہ بین", "issue": null, "aligned": false}
-{"unit": "article.29.i1", "text": "توم ازادی حاصل تھوک پورنو حق ہن نہ توم ازادی سانت موتو گہ ازادی خیال چھپوک لازمئ ہن انہ پورچ عمل تھروک قا نو نئ کوم ہن.", "issue": null, "aligned": false}
-{"unit": "article.29.i2", "text": "انہ قانونی کوک سہ گہ اقوام متحدائ خلاف مشوٹ تھوک دو بینن.", "issue": null, "aligned": false}
+{"unit": "article.29.i1", "text": "ہر ایکئ معشرار حقوقی ہن کہ تو رو بڑو گہ آل اکہ بین", "issue": null, "aligned": true}
+{"unit": "article.29.i2", "text": "توم ازادی حاصل تھوک پورنو حق ہن نہ توم ازادی سانت موتو گہ ازادی خیال چھپوک لازمئ ہن انہ پورچ عمل تھروک قا نو نئ کوم ہن.", "issue": null, "aligned": true}
+{"unit": "article.29.i3", "text": "انہ قانونی کوک سہ گہ اقوام متحدائ خلاف مشوٹ تھوک دو بینن.", "issue": null, "aligned": true}
 {"unit": "article.30.title", "text": "دفعہ بیگہ دئ:", "issue": null, "aligned": true}
 {"unit": "article.30.p1", "text": "آ جئ دگن انو اعلانی مطلب انہ نوش کہ کو منژوکسہ یا منژس ایو کومک تھین كيسچ رنو حق نوش. کیسج بہ اجہ دئتے آزادئ گہ حقوقی سلف بئن.", "issue": null, "aligned": true}

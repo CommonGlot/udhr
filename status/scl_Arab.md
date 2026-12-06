@@ -13,7 +13,7 @@ stage: 0
 articles: "29 / 30"
 units: 87
 units_without_text: 3
-aligned_with_english: "52%"
+aligned_with_english: "86%"
 pdf: "pdf/scl_Arab.pdf"
 jsonl: "jsonl/scl_Arab.jsonl"
 latitude: "34.65"
@@ -32,7 +32,7 @@ endangerment: "not endangered"
 
 The text is from a transcription of the PDF's page images (`pdf/scl_Arab.ocr.txt`).
 
-Source note: the PDF's text layer has its letters out of order, but it has the Shina letters ݜ, ڙ and ڇ that the OCR models do not know (they write a common letter instead); a word was given its letter back where only that spelling is in the text layer (12 words); the articles are numbered in words (دفعہ اکھ, دفعہ دو, ...); article 9 is not in the PDF.
+Source note: the PDF's text layer has its letters out of order, but it has the Shina letters ݜ, ڙ and ڇ that the OCR models do not know (they write a common letter instead); a word was given its letter back where only that spelling is in the text layer (12 words); the articles are numbered in words (دفعہ اکھ, دفعہ دو, ...); article 9 is not in the PDF; the first item of articles 11, 13, 14, 16, 17, 20, 21, 23, 25, 26, 27, 29 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed).
 
 Transcription confidence: high. Note: dots.ocr (open model) from the page images at 200 dpi; its words agree with dots.mocr's at 0.89; where the two differ, dots.mocr's word was taken when only it occurs in the PDF's text layer (33 words).
 
@@ -62,4 +62,4 @@ Not in the source (whole sections): `title`, `article.9`.
 
 ## Alignment with English
 
-Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `preamble`, `article.2`, `article.11`, `article.13`, `article.14`, `article.15`, `article.16`, `article.17`, `article.20`, `article.21`, `article.23`, `article.25`, `article.26`, `article.27`, `article.29`.
+Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `preamble`, `article.2`, `article.15`.

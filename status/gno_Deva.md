@@ -15,7 +15,7 @@ ohchr: "gno"
 articles: "30 / 30"
 units: 92
 units_without_text: 0
-aligned_with_english: "79%"
+aligned_with_english: "87%"
 pdf: "pdf/gno_Deva.pdf"
 jsonl: "jsonl/gno_Deva.jsonl"
 latitude: "18.16"
@@ -40,7 +40,7 @@ ohchr_text_layer: "garbled"
 
 The text is from a transcription of the PDF's page images (`pdf/gno_Deva.ocr.txt`).
 
-Source note: text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against HunyuanOCR (word agreement 0.98).
+Source note: text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against HunyuanOCR (word agreement 0.98); the first item of articles 15, 16, 25 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed).
 
 Transcription confidence: medium-high. Note: dots.ocr from the page images (text layer in a legacy font); 0.98 word agreement with HunyuanOCR.
 
@@ -69,6 +69,8 @@ Settings for this translation:
 - the 2 line(s) after the title are a note (`note.1`), not preamble text
 - article headings: lines matching `^लाईन\s*(?P<n>[0-9]{1,2})(\s*\([^)0-9]*\))?$`
 
+Also: text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against HunyuanOCR (word agreement 0.98).
+
 ## Alignment with English
 
-Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `preamble`, `article.2`, `article.15`, `article.16`, `article.25`.
+Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `preamble`, `article.2`.

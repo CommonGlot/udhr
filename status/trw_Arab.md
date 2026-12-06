@@ -14,7 +14,7 @@ stage: 0
 articles: "30 / 30"
 units: 93
 units_without_text: 0
-aligned_with_english: "81%"
+aligned_with_english: "88%"
 pdf: "pdf/trw_Arab.pdf"
 jsonl: "jsonl/trw_Arab.jsonl"
 latitude: "35.31"
@@ -33,7 +33,7 @@ endangerment: "threatened"
 
 The text is from a transcription of the PDF's page images (`pdf/trw_Arab.ocr.txt`).
 
-Source note: the PDF's text layer has its letters out of order, but it has the Torwali letters ڙ, ڜ and ڇ that the OCR models do not know (they write a common letter instead); a word was given its letter back where only that spelling is in the text layer (5 words); the heading of article 17 reads `اصول نمبر ۱۷-۱۸` as printed.
+Source note: the PDF's text layer has its letters out of order, but it has the Torwali letters ڙ, ڜ and ڇ that the OCR models do not know (they write a common letter instead); a word was given its letter back where only that spelling is in the text layer (5 words); the heading of article 17 reads `اصول نمبر ۱۷-۱۸` as printed; the first item of articles 13, 17, 21 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed).
 
 Transcription confidence: high. Note: dots.ocr (open model) from the page images at 200 dpi; its words agree with dots.mocr's at 0.93; where the two differ, dots.mocr's word was taken when only it occurs in the PDF's text layer (64 words).
 
@@ -58,4 +58,4 @@ Settings for this translation:
 
 ## Alignment with English
 
-Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `preamble`, `article.13`, `article.17`, `article.21`.
+Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `preamble`.
