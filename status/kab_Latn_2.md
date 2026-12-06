@@ -15,7 +15,7 @@ articles: "30 / 30"
 units: 90
 units_without_text: 0
 aligned_with_english: "100%"
-pdf: "pdf/kab_Latn_2.2.pdf, pdf/kab_Latn_2.pdf"
+pdf: "pdf/kab_Latn_2.pdf, pdf/kab_Latn_2.2.pdf"
 jsonl: "jsonl/kab_Latn_2.jsonl"
 latitude: "36.41"
 longitude: "4.76"

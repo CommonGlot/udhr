@@ -16,7 +16,7 @@ articles: "30 / 30"
 units: 92
 units_without_text: 0
 aligned_with_english: "98%"
-pdf: "pdf/yad_Latn.2.pdf, pdf/yad_Latn.pdf"
+pdf: "pdf/yad_Latn.pdf, pdf/yad_Latn.2.pdf"
 jsonl: "jsonl/yad_Latn.jsonl"
 latitude: "-3.43"
 longitude: "-72.22"

@@ -16,7 +16,7 @@ articles: "30 / 30"
 units: 89
 units_without_text: 0
 aligned_with_english: "99%"
-pdf: "pdf/gkp_Latn.2.pdf, pdf/gkp_Latn.3.pdf, pdf/gkp_Latn.pdf"
+pdf: "pdf/gkp_Latn.pdf, pdf/gkp_Latn.2.pdf, pdf/gkp_Latn.3.pdf"
 jsonl: "jsonl/gkp_Latn.jsonl"
 latitude: "7.93"
 longitude: "-8.99"
@@ -28,12 +28,12 @@ family: "Mande"
 macroarea: "Africa"
 countries: "GN, LR"
 endangerment: "not endangered"
-ohchr_name: ["Kpelewo", "Kpelle", "Pkele"]
-ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/kpelewo", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/kpelle", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/pkele"]
-ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/gkp1.pdf", "https://www.ohchr.org/sites/default/files/2022-05/kpe.pdf", "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/pke.pdf"]
-ohchr_publisher: ["Ministère de l'Education Nationale, Guinea", "Universal Human Rights Initiative", "Office of the High Commissioner for Human Rights - Guinea Country Office"]
-ohchr_pdf_pages: [7, 6, 7]
-ohchr_text_layer: ["unverified", "unverified", "good"]
+ohchr_name: ["Pkele", "Kpelewo", "Kpelle"]
+ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/pkele", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/kpelewo", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/kpelle"]
+ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/pke.pdf", "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/gkp1.pdf", "https://www.ohchr.org/sites/default/files/2022-05/kpe.pdf"]
+ohchr_publisher: ["Office of the High Commissioner for Human Rights - Guinea Country Office", "Ministère de l'Education Nationale, Guinea", "Universal Human Rights Initiative"]
+ohchr_pdf_pages: [7, 7, 6]
+ohchr_text_layer: ["good", "unverified", "unverified"]
 ---
 
 ## Contributors and history

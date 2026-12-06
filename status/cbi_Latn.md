@@ -16,7 +16,7 @@ articles: "30 / 30"
 units: 94
 units_without_text: 0
 aligned_with_english: "95%"
-pdf: "pdf/cbi_Latn.2.pdf, pdf/cbi_Latn.pdf"
+pdf: "pdf/cbi_Latn.pdf, pdf/cbi_Latn.2.pdf"
 jsonl: "jsonl/cbi_Latn.jsonl"
 latitude: "0.71"
 longitude: "-79.05"
@@ -28,12 +28,12 @@ family: "Barbacoan"
 macroarea: "South America"
 countries: "EC"
 endangerment: "shifting"
-ohchr_name: ["Chachi", "Chaa'pala"]
-ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/chachi", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/chaapala"]
-ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/2022-05/cbi.pdf", "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/1122.pdf"]
-ohchr_publisher: ["Universal Human Rights Initiative", "Office of the High Commissioner for Human Rights - Ecuador Field Office"]
-ohchr_pdf_pages: [13, 10]
-ohchr_text_layer: ["unverified", "image only"]
+ohchr_name: ["Chaa'pala", "Chachi"]
+ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/chaapala", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/chachi"]
+ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/1122.pdf", "https://www.ohchr.org/sites/default/files/2022-05/cbi.pdf"]
+ohchr_publisher: ["Office of the High Commissioner for Human Rights - Ecuador Field Office", "Universal Human Rights Initiative"]
+ohchr_pdf_pages: [10, 13]
+ohchr_text_layer: ["image only", "unverified"]
 ---
 
 ## Contributors and history

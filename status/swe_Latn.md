@@ -16,7 +16,6 @@ articles: "30 / 30"
 units: 94
 units_without_text: 0
 aligned_with_english: "96%"
-pdf: "pdf/swe_Latn.pdf"
 jsonl: "jsonl/swe_Latn.jsonl"
 latitude: "59.80"
 longitude: "17.39"
@@ -28,16 +27,9 @@ family: "Indo-European"
 macroarea: "Eurasia"
 countries: "AX, DK, FI, NO, SE"
 endangerment: "not endangered"
-ohchr_name: "Swedish (Svenska)"
-ohchr_page: "https://www.ohchr.org/en/human-rights/universal-declaration/translations/swedish-svenska"
-ohchr_pdf_url: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/swd.pdf"
-ohchr_publisher: "United Nations Information Centre, Denmark"
-ohchr_pdf_pages: 8
-ohchr_text_layer: "good"
 ---
 
 ## Contributors and history
 
 - 2026-12-06: Published in GlotUDHR by CommonGlot.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
-- 2006-08-23: OHCHR's PDF `pdf/swe_Latn.pdf`, translation by United Nations Information Centre, Denmark (as named by OHCHR).

@@ -16,7 +16,7 @@ articles: "30 / 30"
 units: 90
 units_without_text: 1
 aligned_with_english: "99%"
-pdf: "pdf/rup_Latn.2.pdf, pdf/rup_Latn.pdf"
+pdf: "pdf/rup_Latn.pdf, pdf/rup_Latn.2.pdf"
 jsonl: "jsonl/rup_Latn.jsonl"
 latitude: "42.06"
 longitude: "22.65"
@@ -28,12 +28,12 @@ family: "Indo-European"
 macroarea: "Eurasia"
 countries: "AL, BA, BG, GR, MK, RO, RS"
 endangerment: "shifting"
-ohchr_name: ["Aromanian", "Vlach"]
-ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/aromanian", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/vlach"]
-ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/2022-05/rup.pdf", "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/rmy1.pdf"]
-ohchr_publisher: ["Universal Human Rights Initiative", "UN Department for General Assembly and Conference Management German Translation Service, NY"]
-ohchr_pdf_pages: [7, 8]
-ohchr_text_layer: ["unverified", "good"]
+ohchr_name: ["Vlach", "Aromanian"]
+ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/vlach", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/aromanian"]
+ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/rmy1.pdf", "https://www.ohchr.org/sites/default/files/2022-05/rup.pdf"]
+ohchr_publisher: ["UN Department for General Assembly and Conference Management German Translation Service, NY", "Universal Human Rights Initiative"]
+ohchr_pdf_pages: [8, 7]
+ohchr_text_layer: ["good", "unverified"]
 ---
 
 ## Contributors and history

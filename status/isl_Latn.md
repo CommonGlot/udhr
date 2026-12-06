@@ -30,14 +30,17 @@ countries: "IS"
 endangerment: "not endangered"
 ohchr_name: "Icelandic (íslenska)"
 ohchr_page: "https://www.ohchr.org/en/human-rights/universal-declaration/translations/icelandic-islenska"
-ohchr_pdf_url: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/ice.pdf"
-ohchr_publisher: "United Nations Information Centre, Denmark"
-ohchr_pdf_pages: 20
+ohchr_pdf_url: "http://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/ice.pdf"
+ohchr_pdf_pages: 8
 ohchr_text_layer: "good"
 ---
+
+## Source
+
+`pdf/isl_Latn.pdf`: OHCHR's earlier PDF of this text, later replaced on ohchr.org by another edition (`isl_Latn_2`); copy from the UDHR corpus of Aalto University, 2010-03-25 (research.ics.aalto.fi/cog/data/udhr).
 
 ## Contributors and history
 
 - 2026-12-06: Published in GlotUDHR by CommonGlot.
-- 2008-12-22: OHCHR's PDF `pdf/isl_Latn.pdf`, translation by United Nations Information Centre, Denmark (as named by OHCHR).
+- 2008-12-30: OHCHR's PDF `pdf/isl_Latn.pdf`.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

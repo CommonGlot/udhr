@@ -16,7 +16,7 @@ articles: "30 / 30"
 units: 90
 units_without_text: 0
 aligned_with_english: "100%"
-pdf: "pdf/azj_Latn.2.pdf, pdf/azj_Latn.pdf"
+pdf: "pdf/azj_Latn.pdf, pdf/azj_Latn.2.pdf"
 jsonl: "jsonl/azj_Latn.jsonl"
 latitude: "40.98"
 longitude: "46.47"
@@ -28,12 +28,12 @@ family: "Turkic"
 macroarea: "Eurasia"
 countries: "AM, AZ, GE, IR, RU, TR"
 endangerment: "not endangered"
-ohchr_name: ["South Azerbaijani (OHCHR's old page; the text is North Azerbaijani)", "Azeri/Azerbaijani (Latin)"]
+ohchr_name: ["Azeri/Azerbaijani (Latin)", "South Azerbaijani (OHCHR's old page; the text is North Azerbaijani)"]
 ohchr_page: "https://www.ohchr.org/en/human-rights/universal-declaration/translations/azeriazerbaijani-latin"
-ohchr_pdf_url: ["https://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/azb.pdf", "https://www.ohchr.org/sites/default/files/udhr/documents/udhrtranslations/azb.pdf"]
-ohchr_publisher: ["OHCHR, old site (no longer listed); Wayback Machine copy of 2021-07-02: https://web.archive.org/web/20210702055631/https://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/azb.pdf", "Supreme Court of the Republic of Azerbaijan"]
-ohchr_pdf_pages: [7, 6]
-ohchr_text_layer: ["garbled", "good"]
+ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/udhr/documents/udhrtranslations/azb.pdf", "https://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/azb.pdf"]
+ohchr_publisher: ["Supreme Court of the Republic of Azerbaijan", "OHCHR, old site (no longer listed); Wayback Machine copy of 2021-07-02: https://web.archive.org/web/20210702055631/https://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/azb.pdf"]
+ohchr_pdf_pages: [6, 7]
+ohchr_text_layer: ["good", "garbled"]
 ---
 
 ## Source

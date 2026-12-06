@@ -31,18 +31,21 @@ countries: "BW, ZM, ZW"
 endangerment: "not endangered"
 ohchr_name: "Ndebele"
 ohchr_page: "https://www.ohchr.org/en/human-rights/universal-declaration/translations/ndebele"
-ohchr_pdf_url: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/nel.pdf"
-ohchr_publisher: "Nkululeko Innocent Dube"
-ohchr_pdf_pages: 6
+ohchr_pdf_url: "http://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/nel.pdf"
+ohchr_pdf_pages: 8
 ohchr_text_layer: "good"
 ---
+
+## Source
+
+`pdf/nde_Latn.pdf`: OHCHR's earlier PDF of this text, later replaced on ohchr.org by another edition (`nde_Latn_2`); copy from the Wayback Machine, capture of 2013-11-08.
 
 ## Contributors and history
 
 - 2026-12-06: Published in GlotUDHR by CommonGlot.
 - 2026-12-05: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
-- 2019-03-20: OHCHR's PDF `pdf/nde_Latn.pdf`, translation by Nkululeko Innocent Dube (as named by OHCHR).
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
+- 2001-04-25: OHCHR's PDF `pdf/nde_Latn.pdf`.
 
 ## Language code and name
 

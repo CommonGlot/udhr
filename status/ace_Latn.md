@@ -30,17 +30,20 @@ countries: "ID"
 endangerment: "threatened"
 ohchr_name: "Achehnese"
 ohchr_page: "https://www.ohchr.org/en/human-rights/universal-declaration/translations/achehnese"
-ohchr_pdf_url: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/atj.pdf"
-ohchr_publisher: "Asnawi Ali"
-ohchr_pdf_pages: 6
+ohchr_pdf_url: "http://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/atj.pdf"
+ohchr_pdf_pages: 10
 ohchr_text_layer: "good"
 ---
+
+## Source
+
+`pdf/ace_Latn.pdf`: OHCHR's earlier PDF of this text, later replaced on ohchr.org by another edition (`ace_Latn_2`); copy from the Wayback Machine, capture of 2010-07-06.
 
 ## Contributors and history
 
 - 2026-12-06: Published in GlotUDHR by CommonGlot.
-- 2013-02-01: OHCHR's PDF `pdf/ace_Latn.pdf`, translation by Asnawi Ali (as named by OHCHR).
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
+- 2001-04-24: OHCHR's PDF `pdf/ace_Latn.pdf`.
 
 ## Alignment with English
 

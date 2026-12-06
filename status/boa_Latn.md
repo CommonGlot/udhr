@@ -16,7 +16,7 @@ articles: "30 / 30"
 units: 96
 units_without_text: 0
 aligned_with_english: "85%"
-pdf: "pdf/boa_Latn.2.pdf, pdf/boa_Latn.pdf"
+pdf: "pdf/boa_Latn.pdf, pdf/boa_Latn.2.pdf"
 jsonl: "jsonl/boa_Latn.jsonl"
 latitude: "-2.91"
 longitude: "-68.91"

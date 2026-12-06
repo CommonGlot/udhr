@@ -16,7 +16,7 @@ articles: "30 / 30"
 units: 84
 units_without_text: 0
 aligned_with_english: "98%"
-pdf: "pdf/fuv_Latn_2.2.pdf, pdf/fuv_Latn_2.pdf"
+pdf: "pdf/fuv_Latn_2.pdf, pdf/fuv_Latn_2.2.pdf"
 jsonl: "jsonl/fuv_Latn_2.jsonl"
 latitude: "11.00"
 longitude: "11.12"
@@ -28,12 +28,12 @@ family: "Atlantic-Congo"
 macroarea: "Africa"
 countries: "CM, NG, TD"
 endangerment: "not endangered"
-ohchr_name: ["Peul", "Fulfude"]
-ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/peuhl-0", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/fulfude"]
-ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/udhr/publishingimages/60udhr/documents/udhrtranslations/fuf2.pdf", "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/fuv.pdf"]
-ohchr_publisher: ["OHCHR - Dakar Regional Office", "United Nations Information Centre, Nigeria"]
+ohchr_name: ["Fulfude", "Peul"]
+ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/fulfude", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/peuhl-0"]
+ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/fuv.pdf", "https://www.ohchr.org/sites/default/files/udhr/publishingimages/60udhr/documents/udhrtranslations/fuf2.pdf"]
+ohchr_publisher: ["United Nations Information Centre, Nigeria", "OHCHR - Dakar Regional Office"]
 ohchr_pdf_pages: [6, 6]
-ohchr_text_layer: ["unverified", "good"]
+ohchr_text_layer: ["good", "unverified"]
 ---
 
 ## Source

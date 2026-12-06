@@ -16,7 +16,7 @@ articles: "30 / 30"
 units: 90
 units_without_text: 0
 aligned_with_english: "100%"
-pdf: "pdf/kmr_Latn.2.pdf, pdf/kmr_Latn.pdf"
+pdf: "pdf/kmr_Latn.pdf"
 jsonl: "jsonl/kmr_Latn.jsonl"
 latitude: "37.00"
 longitude: "43.00"
@@ -28,12 +28,12 @@ family: "Indo-European"
 macroarea: "Eurasia"
 countries: "AM, AZ, IQ, IR, JO, KW, SY, TM, TR"
 endangerment: "threatened"
-ohchr_name: ["Kurdish", "Kurmanji"]
-ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/kurdish", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/kurmanji"]
-ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kdb1.pdf", "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kur.pdf"]
-ohchr_publisher: ["Kurdish Institute, France", "United Nations Development Programme, Iraq"]
-ohchr_pdf_pages: [8, 9]
-ohchr_text_layer: ["unverified", "image only"]
+ohchr_name: "Kurdish"
+ohchr_page: "https://www.ohchr.org/en/human-rights/universal-declaration/translations/kurdish"
+ohchr_pdf_url: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kdb1.pdf"
+ohchr_publisher: "Kurdish Institute, France"
+ohchr_pdf_pages: 8
+ohchr_text_layer: "unverified"
 ---
 
 ## Contributors and history
@@ -43,5 +43,4 @@ ohchr_text_layer: ["unverified", "image only"]
 - 2017-08-05: The Kursish, Northern [kmr], Nanai [gld], Tsonga (Zimbabwe) [tso_ZW], Bamun [bax], Orogen [orh] and Orok [oaa] translations are available for review.
 - 2010-02-22: Stage 2: OHCHR identified as the source.
 - 2010-02-22: New translations via the OHCHR site, stage 2: Altai, Southern [alt], Belanda Viri [bvi], Shor [cjs], Evenki [evn], Khakas [kjh], Kurdish, Northern [kmr], Karelian [krl], Otuho [lot], Nganasan [nio], Nuer [nus], Yakut [sah], Shilluk [shk], Tuva [tyv], Veps [vep], Nenets [yrk].
-- 2001-04-25: OHCHR's PDF `pdf/kmr_Latn.2.pdf`, translation by Kurdish Institute, France (as named by OHCHR).
-- Undated: OHCHR's PDF `pdf/kmr_Latn.pdf`, translation by United Nations Development Programme, Iraq (as named by OHCHR).
+- 2001-04-25: OHCHR's PDF `pdf/kmr_Latn.pdf`, translation by Kurdish Institute, France (as named by OHCHR).

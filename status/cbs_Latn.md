@@ -16,7 +16,7 @@ articles: "30 / 30"
 units: 76
 units_without_text: 0
 aligned_with_english: "82%"
-pdf: "pdf/cbs_Latn.2.pdf, pdf/cbs_Latn.pdf"
+pdf: "pdf/cbs_Latn.pdf, pdf/cbs_Latn.2.pdf"
 jsonl: "jsonl/cbs_Latn.jsonl"
 latitude: "-9.72"
 longitude: "-71.17"
@@ -28,12 +28,12 @@ family: "Pano-Tacanan"
 macroarea: "South America"
 countries: "BR, PE"
 endangerment: "shifting"
-ohchr_name: ["Campa pajonalino", "Cashinahua"]
-ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/campa-pajonalino", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/cashinahua"]
-ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/cpp.pdf", "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/cbs.pdf"]
+ohchr_name: ["Cashinahua", "Campa pajonalino"]
+ohchr_page: ["https://www.ohchr.org/en/human-rights/universal-declaration/translations/cashinahua", "https://www.ohchr.org/en/human-rights/universal-declaration/translations/campa-pajonalino"]
+ohchr_pdf_url: ["https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/cbs.pdf", "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/cpp.pdf"]
 ohchr_publisher: ["Coordinadora Nacional de Derechos Humanos, Peru", "Coordinadora Nacional de Derechos Humanos, Peru"]
 ohchr_pdf_pages: [6, 6]
-ohchr_text_layer: ["unverified", "good"]
+ohchr_text_layer: ["good", "unverified"]
 ---
 
 ## Contributors and history
@@ -42,8 +42,8 @@ ohchr_text_layer: ["unverified", "good"]
 - 2021-03-08: The [prq] translation is a duplicate of the [cbs] translation and is retired; thanks to Ivan Derzhanski.
 - 2006-11-05: Stage 4: Unicode version provided by Eric Muller.
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.
-- 2001-04-24: OHCHR's PDF `pdf/cbs_Latn.2.pdf`, translation by Coordinadora Nacional de Derechos Humanos, Peru (as named by OHCHR).
 - 2001-04-24: OHCHR's PDF `pdf/cbs_Latn.pdf`, translation by Coordinadora Nacional de Derechos Humanos, Peru (as named by OHCHR).
+- 2001-04-24: OHCHR's PDF `pdf/cbs_Latn.2.pdf`, translation by Coordinadora Nacional de Derechos Humanos, Peru (as named by OHCHR).
 
 ## Alignment with English
 

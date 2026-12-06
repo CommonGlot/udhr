@@ -7,8 +7,8 @@ description: Guide for working on GlotUDHR, the collection of Universal Declarat
 
 GlotUDHR is a collection of translations of the Universal Declaration of Human Rights (UDHR), maintained by
 CommonGlot (Amir Hossein Kargaran).
-- 586 translations, 496 languages, 43 scripts (December 2026).
-- 531 translations come from the Unicode UDHR collection (unicode.org/udhr), 49 from PDFs of the UN Office of
+- 597 translations, 497 languages, 43 scripts (December 2026).
+- 531 translations come from the Unicode UDHR collection (unicode.org/udhr), 60 from PDFs of the UN Office of
   the High Commissioner for Human Rights (OHCHR), 6 from PDFs of the Forum for Language Initiatives (FLI), Islamabad.
 - Every translation is cut into the same units as English, so any two can be compared unit by unit.
 
@@ -219,6 +219,14 @@ containment were the same texts as ours. The same translation from another publi
 - Most collection texts came from OHCHR, so its PDF is the first evidence for a word.
 - Some PDFs are image-only; some text layers are garbled.
 - OHCHR's web pages can lose characters (Bora `ɨ` shown as `i`): prefer the PDF.
+- OHCHR replaced many PDFs after 2010 under the same file name with another edition or translation. The collection's
+  texts often match the OLD file. Old files: the Wayback Machine (`http://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/<code>.pdf`;
+  its CDX API lists the captures) and the Aalto University UDHR corpus of 2010-03-25 (research.ics.aalto.fi/cog/data/udhr,
+  372 PDFs and pdftotext output). Rule: a text keeps the PDF it matches; the new edition becomes `<id>_2` with the new PDF.
+  Test: shared word bigrams with accents folded. The same text with text-layer noise scores 0.5-1.0; another edition or
+  translation scores below about 0.45.
+- 273 of OHCHR's 568 pages also carry the text in HTML, but it is often worse than the PDF (Latin look-alikes in
+  Cyrillic, legacy fonts). ohchr.org answers plain curl with 403 (Cloudflare).
 
 **FLI**, Forum for Language Initiatives, Islamabad (fli-online.org).
 - Six UDHR leaflets in Nastaliq: Gawri, Hindko, Khowar, Palula, Shina, Torwali.
@@ -261,5 +269,5 @@ containment were the same texts as ours. The same translation from another publi
 ## 10. Open
 
 - Yagua vowels with a line below are not marked yet: they need a human reading or a better OCR model.
-- 33 OHCHR PDFs in `pdf/unmatched/` have no translation yet, mostly in scripts no open model reads.
+- 40 OHCHR PDFs in `pdf/unmatched/` match no translation here: 33 mostly in scripts no open model reads, 7 other editions or translations.
 - The 1988 Peru series may correct other Peruvian texts.

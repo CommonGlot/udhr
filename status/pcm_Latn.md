@@ -30,17 +30,20 @@ countries: "NG"
 endangerment: "not endangered"
 ohchr_name: "Nigerian Pidgin English"
 ohchr_page: "https://www.ohchr.org/en/human-rights/universal-declaration/translations/nigerian-pidgin-english"
-ohchr_pdf_url: "https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/pcm.pdf"
-ohchr_publisher: "CDIAL AI"
-ohchr_pdf_pages: 6
+ohchr_pdf_url: "http://www.ohchr.org/EN/UDHR/Documents/UDHR_Translations/pcm.pdf"
+ohchr_pdf_pages: 11
 ohchr_text_layer: "good"
 ---
+
+## Source
+
+`pdf/pcm_Latn.pdf`: OHCHR's earlier PDF of this text, later replaced on ohchr.org by another edition (`pcm_Latn_2`); copy from the Wayback Machine, capture of 2013-11-09.
 
 ## Contributors and history
 
 - 2026-12-06: Published in GlotUDHR by CommonGlot.
-- 2023-05-17: OHCHR's PDF `pdf/pcm_Latn.pdf`, translation by CDIAL AI (as named by OHCHR).
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
+- 2001-04-25: OHCHR's PDF `pdf/pcm_Latn.pdf`.
 
 ## Missing text
 
