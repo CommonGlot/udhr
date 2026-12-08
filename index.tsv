@@ -61,7 +61,6 @@ brx_Deva	Meche (Bodo)	brx_Deva	brx	Deva	brx	ltr	ohchr	https://www.ohchr.org/site
 buc_Latn	Bushi	buc_Latn	buc	Latn	buc	ltr	unicode	udhr_buc.xml	4	89	0	30	0.921		0	buc_Latn.pdf	-12.97	45.14	bush1250	Austronesian	Africa	threatened
 bug_Latn	Bugis	bug_Latn	bug	Latn	bug	ltr	unicode	udhr_bug.xml	4	91	0	30	0.989		0	bug_Latn.pdf	-0.25	119.25	bugi1244	Austronesian	Papunesia	not endangered
 bul_Cyrl	Bulgarian	bul_Cyrl	bul	Cyrl	bg	ltr	unicode	udhr_bul.xml	4	90	0	30	1.0		0	bul_Cyrl.pdf	43.36	25.05	bulg1262	Indo-European	Eurasia	not endangered
-bum_Latn	Bulu	bum_Latn	bum	Latn	bum	ltr	unicode	udhr_btb.xml	4	90	0	30	0.911		0	bum_Latn.pdf	3.16	11.64	bulu1251	Atlantic-Congo	Africa	not endangered
 bvi_Latn	Belanda Viri	bvi_Latn	bvi	Latn	bvi	ltr	unicode	udhr_bvi.xml	4	99	0	30	0.828		0	bvi_Latn.pdf	7.41	27.70	bela1255	Atlantic-Congo	Africa	not endangered
 byh_Deva	Bhujel (Gharti)	byh_Deva	byh	Deva	byh	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/byh.pdf	0	86	1	30	0.907			byh_Deva.pdf	28.01	84.51	bujh1238	Sino-Tibetan	Eurasia	threatened
 cab_Latn	Garifuna	cab_Latn	cab	Latn	cab	ltr	unicode	udhr_cab.xml	4	94	0	30	0.872		0	cab_Latn.pdf	15.35	-86.91	gari1256	Arawakan	North America	not endangered
@@ -133,6 +132,7 @@ duu_Latn	Drung	duu_Latn	duu	Latn	duu	ltr	unicode	udhr_020.xml	4	91	0	30	0.879		0
 dyo_Latn	Jola-Fonyi	dyo_Latn	dyo	Latn	dyo	ltr	unicode	udhr_dyo.xml	4	89	0	30	0.989		0	dyo_Latn.pdf	12.76	-15.74	jola1263	Atlantic-Congo	Africa	not endangered
 dyu_Latn	Jula	dyu_Latn	dyu	Latn	dyu	ltr	unicode	udhr_dyu.xml	4	90	0	30	1.0		0	dyu_Latn.pdf	10.45	-4.72	dyul1238	Mande	Africa	not endangered
 dzo_Tibt	Dzongkha	dzo_Tibt	dzo	Tibt	dz	ltr	unicode	udhr_dzo.xml	4	90	0	30	0.889		0	dzo_Tibt.pdf	27.41	89.58	dzon1239	Sino-Tibetan	Eurasia	threatened
+efi_Latn	Efik	efi_Latn	efi	Latn	efi	ltr	unicode	udhr_ibb.xml	4	107	1	30	0.766	yes	1	efi_Latn.pdf	4.89	8.38	efik1245	Atlantic-Congo	Africa	not endangered
 ekk_Latn	Estonian	ekk_Latn	ekk	Latn	et	ltr	unicode	udhr_est.xml	4	90	0	30	1.0		0	ekk_Latn.pdf	58.55	25.82	esto1258	Uralic	Eurasia	not endangered
 ell_Grek_monotonic	Greek (monotonic)	ell_Grek	ell	Grek	el-monoton	ltr	unicode	udhr_ell_monotonic.xml	4	91	0	30	0.989		0	ell_Grek_monotonic.pdf	42.32	24.87	mode1248	Indo-European	Eurasia	not endangered
 ell_Grek_polytonic	Greek (polytonic)	ell_Grek	ell	Grek	el-polyton	ltr	unicode	udhr_ell_polytonic.xml	4	91	0	30	0.989		0		42.32	24.87	mode1248	Indo-European	Eurasia	not endangered
@@ -144,6 +144,7 @@ eus_Latn	Basque	eus_Latn	eus	Latn	eu	ltr	unicode	udhr_eus.xml	4	90	0	30	1.0		0	e
 eve_Cyrl	Even	eve_Cyrl	eve	Cyrl	eve	ltr	unicode	udhr_eve.xml	4	80	0	30	0.938		0	eve_Cyrl.pdf	70.67	130.91	even1260	Tungusic	Eurasia	moribund
 evn_Cyrl	Evenki	evn_Cyrl	evn	Cyrl	evn	ltr	unicode	udhr_evn.xml	4	90	0	30	0.911		0	evn_Cyrl.pdf	53.85	108.63	even1259	Tungusic	Eurasia	shifting
 ewe_Latn	Éwé	ewe_Latn	ewe	Latn	ee	ltr	unicode	udhr_ewe.xml	4	90	0	30	1.0		0	ewe_Latn.pdf	6.46	0.81	ewee1241	Atlantic-Congo	Africa	not endangered
+ewo_Latn	Ewondo	ewo_Latn	ewo	Latn	ewo	ltr	unicode	udhr_btb.xml	4	90	0	30	0.911	yes	0	ewo_Latn.pdf	4.21	11.94	ewon1239	Atlantic-Congo	Africa	not endangered
 fao_Latn	Faroese	fao_Latn	fao	Latn	fo	ltr	unicode	udhr_fao.xml	4	90	0	30	1.0		0	fao_Latn.pdf	62.07	-6.88	faro1244	Indo-European	Eurasia	threatened
 fat_Latn	Fante	fat_Latn	fat	Latn	ak	ltr	unicode	udhr_aka_fante.xml	4	92	0	30	0.891		0	fat_Latn.pdf	6.35	-1.33	fant1241	Atlantic-Congo	Africa	not endangered
 fat_Latn_2	Fante	fat_Latn	fat	Latn	fat	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/tws3.pdf	0	85	0	30	0.941			fat_Latn_2.pdf	6.35	-1.33	fant1241	Atlantic-Congo	Africa	not endangered
@@ -221,7 +222,6 @@ hus_Latn_hsf	Huastec (Sierra de Otontepec)	hus_Latn	hus	Latn	hus	ltr	unicode	udh
 hus_Latn_hva	Huastec (San Luís Potosí)	hus_Latn	hus	Latn	hus	ltr	unicode	udhr_hva.xml	4	90	0	30	0.989		0	hus_Latn_hva.pdf	21.62	-98.50	huas1242	Mayan	North America	shifting
 huu_Latn	Huitoto, Murui	huu_Latn	huu	Latn	huu	ltr	unicode	udhr_huu.xml	4	91	1	30	0.978		0	huu_Latn.pdf	-1.14	-73.83	muru1274	Huitotoan	South America	shifting
 hye_Armn	Armenian	hye_Armn	hye	Armn	hy	ltr	unicode	udhr_hye.xml	4	103	0	30	0.874		0	hye_Armn.pdf	40.00	45.00	nucl1235	Indo-European	Eurasia	not endangered
-ibb_Latn	Ibibio	ibb_Latn	ibb	Latn	ibb	ltr	unicode	udhr_ibb.xml	4	107	1	30	0.766		1	ibb_Latn.pdf	5.15	7.87	ibib1240	Atlantic-Congo	Africa	not endangered
 ibo_Latn	Igbo	ibo_Latn	ibo	Latn	ig	ltr	unicode	udhr_ibo.xml	4	90	0	30	1.0		0	ibo_Latn.pdf	4.63	7.23	nucl1417	Atlantic-Congo	Africa	not endangered
 ido_Latn	Ido	ido_Latn	ido	Latn	io	ltr	unicode	udhr_ido.xml	4	93	4	30	0.935		1	ido_Latn.pdf	-75	20	idoo1234	Artificial Language	Eurasia	
 idu_Latn	Idoma	idu_Latn	idu	Latn	idu	ltr	unicode	udhr_idu.xml	4	84	1	30	0.964		0	idu_Latn.pdf	7.19	8.15	idom1241	Atlantic-Congo	Africa	not endangered
