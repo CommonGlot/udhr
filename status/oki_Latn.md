@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-06-19: Stage 4: conversion to Unicode.
 - 2016-06-18: The Pintupi-Luritja [piu], Comorian, Ngazidja [zdj], Chinese, Yue [yue], Okiek [oki], Bushi [buc] translations are available for review, thanks to Eric Muller.
 - 2013-09-29: Stage 2: entered in the index, OHCHR identified as the source.

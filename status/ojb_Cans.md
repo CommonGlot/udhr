@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.
 - 2006-07-22: Stage 4: Unicode version provided by Arthur Reutenauer.
 - 1998-12-02: OHCHR's PDF `pdf/ojb_Cans.pdf`, translation by Permanent Mission of Canada to the United Nations Office in Geneva (as named by OHCHR).

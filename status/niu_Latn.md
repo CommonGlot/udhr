@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2019-02-17: Stage 4: conversion to Unicode.
 - 2019-02-17: Stage 2: OHCHR identified as the source.
 - 2019-02-17: New translations at stage 2, from OHCHR: [chv], [cnr], [fkv], [hau_3], [hsn], [idu], [ijs], [kaa], [niu].

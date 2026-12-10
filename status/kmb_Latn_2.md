@@ -29,7 +29,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-06-19: Language is likely some variant of Mbundu (iso639 kmb). Thanks to Michael Cysouw and Philippe Verdy.
 - 2009-01-29: New translations via http://gddc.pt, ready for review: (Crioulo da Guiné) [008], (Kimbundo) [009], Makhuwa [vmw], (Tetum) [010], Umbundo [011].
 - 2009-01-25: Stage 4: http://gddc.pt/direitos-humanos/50anos-decl-univ-dh/kIMBUNDU.html identified as the source. XML contributed by Eric Muller.

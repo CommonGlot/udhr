@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-10-19: Fixes to the Hausa (Nigeria) [hau_NG] translation, thanks to Denis Moyogo Jacquerye.
 - 2023-10-19: File changed by Denis Moyogo Jacquerye: hau_NG: replace ‘y by ’y
 - 2004-11-21: Stage 4: full text provided by Don Osborn

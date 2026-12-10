@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 39 units (see Changes to the text): Amir Hossein Kargaran.
 - 2016-02-23: Corrections to the Quichua, Chimborazo Highland [qug] translation, thanks to Sascha Brawer.
 - 2015-02-23: Typo correction in the title, thanks to Sascha Brawer.

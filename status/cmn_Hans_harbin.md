@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-07-23: Fix to the [cmn_hans_harbin] translation, thanks to SnowOnion.
 - 2026-07-22: File changed by SnowOnion: [cmn_hans_harbin] Fill in the missing character
 - 2021-07-17: Stage 4: XML contributed.

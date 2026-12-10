@@ -44,7 +44,7 @@ Transcription confidence: high. Note: the language is Pahari of Nepal (Newar-rel
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2015-08-20: OHCHR's PDF `pdf/kfx_Deva.pdf`, translation by Indigenous Media Foundation (Nepal) (as named by OHCHR).
 

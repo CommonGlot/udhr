@@ -39,7 +39,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
 - 2022-12-29: The (Bizisa) [012] translation is a duplicate of the (Bizisa) [025] translation; retiring it. Thanks for Doug Ewell for noticing this.
 - 2021-07-17: Stage 4: XML contributed.

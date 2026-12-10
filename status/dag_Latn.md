@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2008-09-20: Following Denis Moyogo Jacquerye’s observation above, replaced x by U+0263 ɣ LATIN SMALL LETTER GAMMA.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2001-04-24: OHCHR's PDF `pdf/dag_Latn.pdf`, translation by United Nations Department of Public Information, NY, jointly with Bureau des langues du Ghana and Association of Negro Business and Professional Women's Clubs (as named by OHCHR).

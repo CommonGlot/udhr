@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-06-20: Stage 4: conversion to Unicode, thanks to Eric Muller.
 - 2015-06-20: Stage 2: OHCHR identified as the source.
 - 2015-06-20: New translations at stage 4: [ady], [dyu], [fuv], [hns], [kbd], [koi], [lij], [lld], [lob], [mto], [nio], [nku], [oci_4], [oci_3], [oci_2], [oci_1], [pap], [swb], [tly], [zgh].

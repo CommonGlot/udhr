@@ -38,7 +38,7 @@ ohchr_text_layer: "unverified"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-08-05: Stage 4, thanks to Eric Muller.
 - 2017-08-05: The Kursish, Northern [kmr], Nanai [gld], Tsonga (Zimbabwe) [tso_ZW], Bamun [bax], Orogen [orh] and Orok [oaa] translations are available for review.
 - 2010-02-22: Stage 2: OHCHR identified as the source.

@@ -31,7 +31,7 @@ endangerment: "threatened"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-12-19: Corrected the Venetian translation, thanks to Federico Campagnolo of Academia de ła Bona Creansa.
 - 2017-12-19: Credited by the collection: Federico Campagnolo of the Academia de ła Bona Creansa for fixing the Venetian [vec] translation.
 - 2017-12-19: File changed by Sascha Brawer: [vec] Corrections to the Venetian translation

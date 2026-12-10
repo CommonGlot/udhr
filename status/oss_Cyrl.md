@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-08-05: Correction to the Ossetin [oss] translation, thanks to Steve White.
 - 2006-11-07: Replaced the erroneous occurrences LATIN characters with their CYRILLIC look-alike; thanks to Arthur Reutenauer for providing this update.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

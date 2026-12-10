@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-05-21: The language of the [hna] translation was previously Mina, iso639-3=hna. It is in fact Gen, iso639-3=gej. Thanks to Denis Moyogo Jacquerye.
 - 2023-05-21: File changed by Eric Muller: housekeeping
 - 2023-05-20: File changed by Denis Moyogo Jacquerye: gej: "le^" -> "le"

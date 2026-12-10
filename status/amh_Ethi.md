@@ -42,7 +42,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-07-24: Correction of a typo, thanks to Marek Z Jeziorek.
 - 2006-12-26: Stage 4: full Unicode text, thanks to Daniel Yacob.
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.

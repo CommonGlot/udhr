@@ -44,7 +44,7 @@ Transcription confidence: high.
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2014-03-28: OHCHR's PDF `pdf/xis_Deva.pdf`, translation by Kisan Community Development Foundation (as named by OHCHR).
 

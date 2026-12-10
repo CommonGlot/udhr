@@ -37,7 +37,7 @@ ohchr_text_layer: "unverified"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-04-29: OHCHR's PDF `pdf/chr_Cher_uppercase.pdf`, translation by Universal Human Rights Initiative (as named by OHCHR).
 - 2017-08-08: Fix inconsistencies between the attributes in index.xml and the XML version of the translations. Affected: [ami], [chr_uppercase], [flm], [fri], [glv], [hus], [hva], [lnc], [mly_arab], [mly_latn], [nep], [orh], [roh_sursilv], [tzc], [urd_2].
 - 2016-07-04: Stage 4: complete translation, thanks to John Ross, staff translator at the Cherokee Nation. Thanks to Sascha Brawer for his help.

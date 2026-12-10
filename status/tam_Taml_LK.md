@@ -30,7 +30,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-09-04: Translation in the Sri Lanka variant of Tamil, thanks to Elango Cheran, via Sascha Brawer.
 - 2014-05-06: Corrections in spelling provided by Shriramana Sharma and Geetha Sambasivam.
 - 2006-09-05: Stage 4: complete text provided by K. Kalyanasundaram.

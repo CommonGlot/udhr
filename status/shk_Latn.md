@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 11 units (see Changes to the text): Amir Hossein Kargaran.
 - 2025-02-22: Fix to the Shilluk [shk] translation, thanks to Katherine Hoffmann Pham.
 - 2025-02-22: File changed by Katherine Hoffmann Pham: Update udhr_shk.xml

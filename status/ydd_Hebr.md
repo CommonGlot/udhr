@@ -38,7 +38,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.
 - 2006-04-22: Stage 4: Unicode version provided by Raphael Finkel.
 - 1998-06-30: OHCHR's PDF `pdf/ydd_Hebr.pdf`, translation by Raphael Finkel and Sholem Berger, University of Kentucky, USA (as named by OHCHR).

@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-11-02: OHCHR's PDF `pdf/tgk_Cyrl.pdf`, translation by National Center for Legislation under President of Tajikistan (as named by OHCHR).
 - 2007-12-31: The OHCHR data seems to suffer from encoding problems, using characters which are not normally part of the Tajik orthography. The following replacements were made: 040A → 04B2 0403 → 0492 0453 → 0493 045C → 049B 045E → 04EF 0457 → 04E3 0459 → 04B7 045A → 04B3 Thanks to Miikka-Markus Alhonen for pointing out the problems and providing the replacements.
 - 2007-04-22: Stage 4: text recovered from the PDF

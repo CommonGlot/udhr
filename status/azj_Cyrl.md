@@ -38,7 +38,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2009-03-27: Small corrections thanks to Miikka-Markus Alhonen.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 1998-09-04: OHCHR's PDF `pdf/azj_Cyrl.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).

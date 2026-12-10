@@ -37,7 +37,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 2 units (see Changes to the text): Amir Hossein Kargaran.
 - 2019-09-01: Stage 4: conversion to XML.
 - 2019-09-01: The Kissi, Northern [kqs] and Ese Ejja [ese] translations are available for review; thanks the OHCHR.

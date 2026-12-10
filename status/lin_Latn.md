@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-09-10: Replaced all occurrences of U+2018 ‘ by U+2019 ’; thanks to Denis Moyogo Jacquerye for the clarification.
 - 2008-06-02: Missing space after a period
 - 2007-07-02: Typo correction in first article, "base, geli" to "basengeli"; thanks to Denis Moyogo Jacquerye.

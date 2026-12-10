@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-06-18: Stage 4: OHCHR identified as the source, complete XML contributed.
 - 2016-06-18: The Pintupi-Luritja [piu], Comorian, Ngazidja [zdj], Chinese, Yue [yue], Okiek [oki], Bushi [buc] translations are available for review, thanks to Eric Muller.
 - 2015-09-25: OHCHR's PDF `pdf/piu_Latn.pdf`, translation by Australian National University. L. Macdonald, S.J Dixon, S. Holcombe and K. Hansen (as named by OHCHR).

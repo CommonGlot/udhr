@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-01-28: File changed: Fix metadata on [041]
 - 2023-01-11: A translation from 2008 hosted by the government of Latvia.
 - 2023-01-11: Credited by the collection: Vincent Chen for identifying the Latvian (2) [041] translation, and the two Spanish translations.

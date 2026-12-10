@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-05-13: Corrections to the Czech [ces] translation, thanks to Denis Jacquerye.
 - 2006-11-21: Many spelling mistakes corrected thanks to Zdeněk Wagner.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

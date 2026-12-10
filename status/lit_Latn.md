@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-07-29: Typo fixed thanks to Simas
 - 2022-07-29: Corrections to the Lithuanian [lit] translation, thanks to Simas.
 - 2022-07-29: File changed by Simas: Fixed more typo mistakes

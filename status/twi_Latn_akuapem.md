@@ -38,7 +38,7 @@ ohchr_text_layer: "unverified"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-06-10: Changed from ISO 639-3: ak, BCP 47: ak to ISO 639-3: twi, BCP 47: tw-akuapem.
 - 2017-06-10: The [aka_akuapem] translation is now ISO 639-3: twi, BCP 47: tw-akuapem; the [aka_asante] translation is now ISO 639-3: twi, BCP 47: tw-asante; the [aka_fante] translation is now ISO 639-3: fat, BCP 47: fat. All three were previously ISO 639-3: ak, BCP 47: ak.
 - 2008-05-18: Replaced all the occurrences of U+0251 ɑ LATIN SMALL LETTER ALPHA by U+0061 a LATIN SMALL LETTER A. Thanks to Denis Moyogo Jacquerye for pointing out this mistake.

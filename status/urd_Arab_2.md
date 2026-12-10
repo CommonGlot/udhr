@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-08-08: Fix inconsistencies between the attributes in index.xml and the XML version of the translations. Affected: [ami], [chr_uppercase], [flm], [fri], [glv], [hus], [hva], [lnc], [mly_arab], [mly_latn], [nep], [orh], [roh_sursilv], [tzc], [urd_2].
 - 2016-06-25: Improved translation, thanks to Saadat Mateen.
 - Undated: OHCHR's PDF `pdf/urd_Arab_2.pdf`, translation by United Nations Information Centre, Pakistan (as named by OHCHR).

@@ -38,7 +38,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2009-01-30: More corrections from Miikka-Markus Alhonen.
 - 2009-01-24: Many corrections thanks to Miikka-Markus Alhonen.
 - 2008-06-02: Missing space after a period

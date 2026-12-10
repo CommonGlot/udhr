@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2020-03-01: Stage 4: OHCHR identified as the source, complete XML contributed.
 - 2020-03-01: The Afar [aar] and the Crimean Tatar [crh] translations are available for review; thanks to the OHCHR.
 - 2020-03-01: File changed by Eric Muller: New translation: Afar [aar]

@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-06-27: Corrections thanks to Swarup, Atul Thakur and Steve White.
 - 2009-01-02: OHCHR's PDF `pdf/ben_Beng.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).
 - 2006-09-08: Replaced the occurrences of U+09F7 ৷ BENGALI CURRENCY NUMERATOR FOUR by U+0964 । DEVANAGARI DANDA.

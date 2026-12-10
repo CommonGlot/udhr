@@ -41,7 +41,7 @@ The text is from the PDF's text layer (pdftotext).
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2001-04-25: OHCHR's PDF `pdf/fat_Latn_2.pdf`, translation by United Nations Department of Public Information, NY, jointly with Bureau des langues du Ghana and Association of Negro Business and Professional Women's Clubs (as named by OHCHR).
 

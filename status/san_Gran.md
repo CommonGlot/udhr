@@ -29,7 +29,7 @@ endangerment: "extinct"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-11-14: Converted from the Sanskrit (Devanagari) version, and manually corrected punctuation. Conversion and correction done by Shriramana Sharma.
 - 2017-11-14: The Sanskrit (Grantha) [san_gran] translation is available for review; thanks to Shriramana Sharma.
 - 2017-11-14: File changed by Sascha Brawer: [san-Gran] Add UDHR in Sanskrit (Grantha)

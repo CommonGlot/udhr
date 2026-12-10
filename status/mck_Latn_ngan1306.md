@@ -37,7 +37,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
 - 2006-11-05: Stage 4: Unicode version provided by Eric Muller.
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.

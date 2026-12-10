@@ -44,7 +44,7 @@ Transcription confidence: medium-high. Note: the source misnumbers articles 18-2
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2014-03-27: OHCHR's PDF `pdf/suz_Deva.pdf`, translation by Sunuwar Welfare Society (as named by OHCHR).
 

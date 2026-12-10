@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-06-19: The OHCHR document seems to be corrupted. Article 10 should not be a list. There are two headers “LIJI LYA MUCIKUMI NYI AALI”, and they start with the same sentence as the previous article. Our version attempts to repair those defects.
 - 2016-06-19: Corrections to the Chokwe [cjk] translation, thanks to Armin Hoenen.
 - 2009-01-19: OHCHR's PDF `pdf/cjk_Latn.pdf`, translation by United Nations Educational, Scientific and Cultural Organization, Angola (as named by OHCHR).

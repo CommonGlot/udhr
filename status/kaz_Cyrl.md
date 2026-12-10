@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 5 units (see Changes to the text): Amir Hossein Kargaran.
 - 2023-05-17: Fixes to the Kazakh [kaz] and Kissi, Northern [kqs] translations, thanks to Denis Moyogo Jacquerye.
 - 2023-05-17: File changed by Denis Moyogo Jacquerye: kaz: space Біріккен Ұлттар as others

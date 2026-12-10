@@ -39,7 +39,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
 - 2009-03-27: Removal of “duplicate” combining marks, thanks to Denis Moyogo Jacquerye.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

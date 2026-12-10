@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-08-25: Correction to [sin] Sinhala translation, thanks to Keshan Sodimana and Sascha Brawer; advanced to stage 5.
 - 2015-08-23: Stage 5: translation reviewed, thanks to Keshan Sodimana and Sascha Brawer.
 - 2015-06-25: Stage 4: translation to Unicode, thanks to Keshan Sodimana, Pasundu de Silva and Sascha Brawer.

@@ -39,7 +39,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
 - 2020-03-02: Stage 4: OHCHR identified as the source, XML.
 - 2020-03-02: The Venda [ven2], Fulfulde, Nigerian (2) [fuv2], and (Yeonbyeon) [026] translations are available for review; thanks to the OHCHR.

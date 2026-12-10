@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2020-02-16: Typos fixed thanks to Aiśwarya KK and Steve White.
 - 2020-02-16: File changed by Eric Muller: Typos in udhr_mal.xml
 - 2008-12-30: OHCHR's PDF `pdf/mal_Mlym.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).

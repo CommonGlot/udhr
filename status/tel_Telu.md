@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-11-05: Stage 4: conversion to Unicode, thanks to Theo Jayaraj Samuel, via tradcom.de.
 - 2015-11-05: Credited by the collection: Theo Jayaraj Samuel and tradcom.de, for the conversion of the [tel] translation to Unicode.
 - 2009-01-02: OHCHR's PDF `pdf/tel_Telu.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).

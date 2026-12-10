@@ -37,7 +37,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-05-16: Fixes to the Bosnian (Cyrillic) [bos_cyrl], Adyghe [ady], Even [eve], Khakas [kjh], Orok [oaa] and Yukaghir [ykg] translations, thanks to Ivan Derzhanski.
 - 2023-05-16: File changed by Eric Muller: Even [eve]: replace U+0473 by U+04E9. Thanks to Ivan Derzhanski
 - 2009-01-02: OHCHR's PDF `pdf/eve_Cyrl.pdf`, translation by Amnesty International, UK (as named by OHCHR).

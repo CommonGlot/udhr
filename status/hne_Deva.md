@@ -50,7 +50,7 @@ PDF note: legacy Devanagari font (Kruti Dev type).
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2012-07-02: OHCHR's PDF `pdf/hne_Deva.pdf`, translation by People’s Watch, India (as named by OHCHR).
 

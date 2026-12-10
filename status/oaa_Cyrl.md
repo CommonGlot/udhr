@@ -38,7 +38,7 @@ ohchr_text_layer: "unverified"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-09-25: Fixes to the Bora [boa], Huastec (San Luis Potosi) [hva], Aguaruna [agr], Orok [oaa], Nenets [yrk], Zarma [043], Matsés [mcf], Chachi [cbi], Shipibo-Conibo [shp], Gaelic, Irish [gle], and Awa-Cuaiquer [kwi], thanks to Denis Moyogo Jacquerye.
 - 2024-09-24: File changed by Denis Moyogo Jacquerye: udhr_oaa: replace Latin ɲ by Cyrillic ԩ
 - 2023-05-16: Fixes to the Bosnian (Cyrillic) [bos_cyrl], Adyghe [ady], Even [eve], Khakas [kjh], Orok [oaa] and Yukaghir [ykg] translations, thanks to Ivan Derzhanski.

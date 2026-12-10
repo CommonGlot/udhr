@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-06-18: Switch from circumflex to tilde; and from apostrophe/spacing acute to U+02BC ' MODIFIER LETTER APOSTROPHE, which represents the glottal stop. Thanks to Adolfo Jayme Barrientos for those corrections.
 - 2016-06-18: Corrections to the Guaraní, Paraguayan [gug] translation, thanks to Adolfo Jayme Barrientos.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 3 units (see Changes to the text): Amir Hossein Kargaran.
 - 2008-08-04: Stage 4: OHCHR identified as the source, complete XML contributed by Eric Muller.
 - Undated: OHCHR's PDF `pdf/dip_Latn.pdf`, translation by United Nations Mission In Sudan (as named by OHCHR).

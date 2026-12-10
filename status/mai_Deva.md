@@ -30,7 +30,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-06-25: Correction of the Maithili [mai] translation.
 - 2016-06-22: Removed an extra space in article 26. Thanks to Eric Muller.
 - 2016-01-29: Replacement of U+0027 ' APOSTROPHE by U+02BC ' MODIFIER LETTER APOSTROPHE. Thanks to lemzwerg, Doug Felt and Anshuman Pandey.

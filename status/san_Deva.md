@@ -41,7 +41,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-10-29: Fixed a number of issues reported by Sridatta A. See Github issue 8.
 - 2017-10-29: Fixes to the Hindi [hin], Marathi [mar] and Sanskrit [san] translations, thanks to Sridatta A.
 - 2017-10-29: File changed by Eric Muller: Fixes to the Hindi [hin], Marathi [mar] and Sanskrit [san] translations, thanks to Sridatta A.

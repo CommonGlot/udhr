@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-11-07: Replaced the erroneous occurrences of U+0069 i LATIN SMALL LETTER I with U+0456 і CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I; thanks to Arthur Reutenauer for providing this update. Replaced the occurrences of ’ by U+02BC ʼ MODIFIER LETTER APOSTROPHE, to conform to the EKI letter database.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2001-04-25: OHCHR's PDF `pdf/bel_Cyrl.pdf`, translation by Permanent Mission of the Republic of Belarus to the United Nations Office in Geneva (as named by OHCHR).

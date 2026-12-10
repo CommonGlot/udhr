@@ -37,7 +37,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-09-10: Replaced occurrences of U+00E7 ç LATIN SMALL LETTER C WITH CEDILLA with U+04AB ҫ CYRILLIC SMALL LETTER ES WITH DESCENDER.
 - 2016-09-10: Replaced occurrences of latin charaters by the appropriate cyrillic charaters in the Kabardian [kbd], Nganasan [nio] and Yakut [sha] translations; thanks to Doug Felt for noticing those.
 - 2015-06-20: Stage 4: conversion to Unicode, thanks to Eric Muller.

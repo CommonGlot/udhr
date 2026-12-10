@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 36 units (see Changes to the text): Amir Hossein Kargaran.
 - 2009-01-02: OHCHR's PDF `pdf/uig_Arab.pdf`, translation by United Nations Development Programme, China (as named by OHCHR).
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.

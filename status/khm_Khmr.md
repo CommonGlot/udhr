@@ -38,7 +38,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-07-29: Typos corrected thanks for Sovichet.
 - 2022-07-29: File changed: https://github.com/unicode-org/udhr/issues/42
 - 2022-07-29: File changed by Eric Muller: Just converting from NCR to UTF-8, no change to the text itself.

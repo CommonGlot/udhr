@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-06-27: ISO 639-3 ccx has been retired, as it was a generic name. Switching to the most spoken language in the group, zyb, “Zhuang, Yongbei”.
 - 2015-06-27: Aligned with changes to ISO 639-3. This affects those translations: [auv], [blu], [btb], [ccx], [flm], [fri], [hsf], [hva], [lnc], [mly_latn], [mly_arab], [nep], [raj], [tzc]. See their status and history for details.
 - 2006-09-10: [Eric Muller] merged paragraphs 2 and 3 of the preamble which are obviously the second recital. Resolved the HYPHEN.

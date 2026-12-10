@@ -30,6 +30,6 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2007-07-08: More typos fixed, thanks to Dan Alexandru and Mihai Niță.
 - 2007-01-21: Stage 4: text provided by Mihai Niță.

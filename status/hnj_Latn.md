@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-06-27: ISO 639-3 blu has been retired. It covered multiple languages. Switching to it’s new code, hnj, “Hmong Njua”.
 - 2015-06-27: Aligned with changes to ISO 639-3. This affects those translations: [auv], [blu], [btb], [ccx], [flm], [fri], [hsf], [hva], [lnc], [mly_latn], [mly_arab], [nep], [raj], [tzc]. See their status and history for details.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

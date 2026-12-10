@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-06-19: Language is likely Sãotomense (iso639 cri). Thanks to Michael Cysouw and Philippe Verdy.
 - 2009-01-29: New translations via the OHCHR site, ready for review: Provençal [prv], (Forro) [007], Chokwe (Angola) [cjk_AO], Kabuverdianu [kea], Koongo (Angola) [kng_AO], Scots [sco], Tsonga (Mozambique) [tso_MZ], Venda [ven].
 - 2009-01-25: Stage 4: OHCHR identified as the source, XML contributed by Adobe Systems.

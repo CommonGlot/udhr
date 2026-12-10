@@ -42,7 +42,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-07-28: Fixes to the [cmn_hans] translation, thanks to SnowOnion.
 - 2026-07-28: File changed by SnowOnion: [cmn] Use fullwidth semicolon in Chinese (`；` rather than `;`)
 - 2026-07-27: File changed by SnowOnion: [cmn] Use fullwidth comma in Chinese (`，` rather than `,`)

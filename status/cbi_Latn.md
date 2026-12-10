@@ -38,7 +38,7 @@ ohchr_text_layer: ["image only", "unverified"]
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 13 units (see Changes to the text): Amir Hossein Kargaran.
 - 2024-09-25: Fixes to the Bora [boa], Huastec (San Luis Potosi) [hva], Aguaruna [agr], Orok [oaa], Nenets [yrk], Zarma [043], Matsés [mcf], Chachi [cbi], Shipibo-Conibo [shp], Gaelic, Irish [gle], and Awa-Cuaiquer [kwi], thanks to Denis Moyogo Jacquerye.
 - 2024-09-24: File changed by Denis Moyogo Jacquerye: udhr-cbi: Remove some typos

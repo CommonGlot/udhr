@@ -36,7 +36,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-06-27: The language of this translation is in fact “Unified Quichua”, in the old Hispanic orthography. This language does not have an ISO 639-3 code, but is covered by the macrolanguage ISO 639-3 que, BCP 47 qu. Thanks to Philip Jacobs for reporting this error.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2001-04-25: OHCHR's PDF `pdf/que_Latn.pdf`, translation by Sociedad Ecuatoriana Para Los Derechos Humanos, Instituto de Derechos Humanos-Universidad Central del Ecuador, Fundacion Friedrich Naumann (as named by OHCHR).

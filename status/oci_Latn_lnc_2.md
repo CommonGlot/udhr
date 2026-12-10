@@ -30,7 +30,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-07-23: The Occitan (Languedocien, 2) [072] translation is available, thanks to Quentin Pagès.
 - 2026-07-23: File changed: Add BCP47 subtag to Occitan translations.
 - 2026-07-23: File changed by Eric Muller: Occitan (Languedocien, 2) [072], thanks to Mejans.

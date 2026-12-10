@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-11-14: Stage 4: full text, thanks to Saadat Mateen, Rabee and Riaz Ahmad.
 - 2017-11-11: File changed by Saadat Mateen: Update translation for Northern Pashto (pbu)
 - 2009-01-02: OHCHR's PDF `pdf/pbu_Arab.pdf`, translation by United Nations Development Programme, Pakistan (as named by OHCHR).

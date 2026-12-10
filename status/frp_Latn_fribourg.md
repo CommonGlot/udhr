@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-10-02: Change the language of the [oci_1], [oci_2], [oci_3] and [oci_4] translations to 'Francoprovençal', ISO 639-3 frp; adjust coordinates for those, and for the Occitan translations ([prv], [auv], [lnc]).
 - 2024-10-02: File changed: change the language of the [oci_1], [oci_2], [oci_3] and [oci_4] translations to 'Francoprovençal', ISO 639-3 frp; adjust coordinates for those, and for the Occitan translations ([prv], [auv], [lnc])
 - 2015-06-20: Stage 4: conversion to Unicode, thanks to Eric Muller.

@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-09-12: The Balanda Viri [bvi] translation is available for review, thanks to Denis Moyogo Jacquerye.
 - 2024-09-12: File changed: Minor fix to the [bvi] translation.
 - 2024-09-12: File changed by Eric Muller: Minor fixes to the [bvi] translation.

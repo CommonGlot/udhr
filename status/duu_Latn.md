@@ -42,7 +42,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-05-03: Language identified as Drung, 639-3 duu.
 - 2016-06-25: Stage 4: conversion to Unicode by Eric Muller.
 - 2016-06-18: Stage 2: OHCHR identified as the source.

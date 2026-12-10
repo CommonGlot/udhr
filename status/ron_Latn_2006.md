@@ -30,6 +30,6 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2007-01-21: Stage 4: text provided by Dan Alexandru.
 - Undated: Credited by the collection: David Mediavilla, for reporting errors in the Asturian [ast] translation, and the absence of notes for the Romanian (2006) [ron_2006] translation.

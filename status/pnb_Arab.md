@@ -30,7 +30,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-05-03: Fixed a representation error.
 - 2008-06-02: Replaced all the occurrences of U+066C ٬ ARABIC THOUSANDS SEPARATOR by U+060C ، ARABIC COMMA.
 - 2006-09-07: Stage 4: provided by Kumari Co Ltd via the Language Observatory.

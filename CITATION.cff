@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this collection, please cite it as below."
-title: "GlotUDHR: The Most Complete Collection of the Universal Declaration of Human Rights"
+title: "UDHR+: The Most Complete Collection of the Universal Declaration of Human Rights"
 type: dataset
 authors:
   - family-names: Kargaran
@@ -11,7 +11,7 @@ url: "https://commonglot.github.io/udhr/"
 license: CC0-1.0
 preferred-citation:
   type: data
-  title: "GlotUDHR: The Most Complete Collection of the Universal Declaration of Human Rights"
+  title: "UDHR+: The Most Complete Collection of the Universal Declaration of Human Rights"
   authors:
     - family-names: Kargaran
       given-names: Amir Hossein

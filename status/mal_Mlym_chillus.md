@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2020-02-16: Created from udhr_mal.xml by Steve White. This version uses the chillu characters.
 - 2020-02-16: New translation: Malayalam using chillu characters [mal_chillu], thanks to Steve White.
 - 2020-02-16: File changed by Eric Muller: New version of the Malayalam translation: [mal_chillus]

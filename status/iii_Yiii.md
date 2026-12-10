@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-11-05: Changed the language of the [iii] translation to “Nuosu”, to align with the Ethnologue name.
 - 2012-02-18: Stage 4: complete XML contributed by Miguel Sousa.
 - 2012-02-18: The Yi, Sichuan [iii] translation is available for review, thanks to Miguel Sousa.

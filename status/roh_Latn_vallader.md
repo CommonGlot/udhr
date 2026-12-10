@@ -30,7 +30,7 @@ endangerment: "threatened"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-07-09: Stage 4: translation by Lia Rumantscha, via Sascha Brawer.
 
 ## Missing text

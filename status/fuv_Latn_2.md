@@ -42,7 +42,7 @@ ohchr_text_layer: ["good", "unverified"]
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2020-03-02: Stage 4: OHCHR identified as the source, conversion to XML.
 - 2020-03-02: The Venda [ven2], Fulfulde, Nigerian (2) [fuv2], and (Yeonbyeon) [026] translations are available for review; thanks to the OHCHR.
 - 2020-03-02: File changed: Typo in [fuv2] metadata

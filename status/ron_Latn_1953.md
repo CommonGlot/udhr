@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2007-07-08: More typos fixed, thanks to Dan Alexandru and Mihai Niță.
 - 2007-01-21: Typos and obvious grammatical errors fixed, thanks to Mihai Niță.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

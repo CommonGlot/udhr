@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2012-02-18: Stage 4: complete XML contributed by Miguel Sousa.
 - 2012-02-18: The Veps [vep] translation is available for review, thanks to Miguel Sousa.
 - 2010-02-22: Stage 2: OHCHR identified as the source.

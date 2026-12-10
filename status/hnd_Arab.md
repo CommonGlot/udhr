@@ -44,7 +44,7 @@ PDF note: also at https://www.fli-online.org/site/wp-content/uploads/2018/01/Hin
 ## Contributors and history
 
 - 2026-12-06: Text from FLI's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2014-05-05: PDF of the Forum for Language Initiatives (FLI), Islamabad, `pdf/hnd_Arab.pdf` (https://www.fli-online.org/site/wp-content/uploads/2017/08/UN-HR-Translation-Hindko-.pdf).
 
 ## Changes to the text

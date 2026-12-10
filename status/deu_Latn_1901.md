@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2018-06-19: U+002D - HYPHEN-MINUS resolved to U+2010 ‐ HYPHEN.
 - 2018-06-19: File changed by Ivan Panchenko: U+002D replaced by U+2010
 - 2018-05-24: Removed an inserted comma that is not obligatory. Moved “gewährleistet” so that its position corresponds to the OHCHR translation in the PDF version. Thanks to Ivan Panchenko.

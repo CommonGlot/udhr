@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 1 units (see Changes to the text): Amir Hossein Kargaran.
 - 2010-02-25: Stage 4, thanks to Arthur Reutenauer.
 - 2010-02-22: Stage 2: OHCHR identified as the source.

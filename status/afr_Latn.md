@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2008-06-02: Missing space after a period
 - 2006-09-18: Created some notes, to document the representation of ’n; replaced the occurrences of U+0149 by <2019, 006E>, as well as the occurrences of U+2018 by <2019>.
 - 2006-09-10: [Eric Muller] replaced the occurrences of <', n> by U+0149 ŉ LATIN SMALL LETTER N PRECEDED BY APOSTROPHE (according the CLDR 1.4 examplar character set).

@@ -42,7 +42,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2009-01-31: Small corrections, thanks to Adobe Systems.
 - 2009-01-30: A few corrections to the Catalan-Valencian-Balear [cat] and Vietnamese [vie] translations, thanks to Adobe Systems.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

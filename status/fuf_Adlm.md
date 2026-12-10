@@ -30,7 +30,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-10-13: Stage 4: Contributed by Ibrahima Barry and Abdoulaye Barry.
 - 2017-10-13: File changed: [fuf_adlm] fix the markup.
 - 2017-10-13: File changed by Eric Muller: Issue #5: Pular [fuf] and Pular (Adlam) [fuf_adlm] translations.

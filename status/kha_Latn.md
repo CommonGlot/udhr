@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2021-03-31: File changed by Titus Wormer: Fix misclasified article body in title for `kha`
 - 2012-12-11: Stage 4: conversion to XML.
 - 2012-12-11: Stage 2: entered in the index, OHCHR identified as the source.

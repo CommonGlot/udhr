@@ -29,7 +29,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-09-04: Stage 1: entered in the index, no know source. Text of the first article provided by Arthur Reutenauer, created from the Cyrillic text.
 
 ## Missing text

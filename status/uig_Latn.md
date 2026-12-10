@@ -30,5 +30,5 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-09-07: Stage 4: provided by Jun Sugawara via the Language Observatory. This is reputed to be based on the original from the OHCHR, but the OHCHR currently has only an Arabic version.

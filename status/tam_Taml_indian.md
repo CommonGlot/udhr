@@ -46,7 +46,7 @@ Transcription confidence: high. Note: text layer in a legacy font; transcribed f
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2021-01-04: OHCHR's PDF `pdf/tam_Taml_indian.pdf`, translation by ICA University (as named by OHCHR).
 

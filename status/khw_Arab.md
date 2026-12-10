@@ -44,7 +44,7 @@ PDF note: a scan of the UN Office of Public Information's leaflet, reprinted Jun
 ## Contributors and history
 
 - 2026-12-06: Text from FLI's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2014-04-30: PDF of the Forum for Language Initiatives (FLI), Islamabad, `pdf/khw_Arab.pdf` (https://www.fli-online.org/site/wp-content/uploads/2018/01/Khowar1.pdf), translation by Farid Ahmad Raza, Booni, Chitral, president of the Mother Tongue Institute for Education and Research (as printed in the PDF).
 
 ## Changes to the text

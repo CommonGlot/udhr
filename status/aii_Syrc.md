@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2009-07-27: OHCHR's PDF `pdf/aii_Syrc.pdf`, translation by Journal of Assyrian Academic Studies, USA (Philimon Darmo) (as named by OHCHR).
 - 2009-03-27: Stage 4: full text provided by Miikka-Markus Alhonen.
 - 2007-01-21: Stage 3: first article provided by Arthur Reutenauer.

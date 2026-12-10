@@ -38,7 +38,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-02-09: Stage 4: thanks to Khun Lein (Sai La Minn) and Sai Zin Di Di Zone, via Sascha Brawer.
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.
 - 2002-12-06: OHCHR's PDF `pdf/shn_Mymr.pdf`, translation by United Nations Information Centre, Burma (as named by OHCHR).

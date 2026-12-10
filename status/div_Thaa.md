@@ -37,7 +37,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2025-04-28: File changed by Miguel Sousa: [div] Decode XML entities
 - 2009-05-17: Stage 4: the OHCHR now has a complete translation; conversion to XML thanks to Eric Muller.
 - 2008-09-11: OHCHR's PDF `pdf/div_Thaa.pdf`, translation by Human Rights Commission of the Maldives, Maldives (as named by OHCHR).

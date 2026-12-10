@@ -38,7 +38,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-11-07: Replaced the erroneous occurrences LATIN characters with their CYRILLIC look-alike; thanks to Arthur Reutenauer for providing this update.
 - 2006-09-06: Stage 4: full version provided by Chuluun Erdenebat and Ulziibat Batbaatar via the Language Observatory.
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.

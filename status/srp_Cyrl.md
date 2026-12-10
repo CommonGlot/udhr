@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2011-04-05: Restored many spaces, thanks to Jelena Prokic.
 - 2008-06-02: Removed an extraneous '.' in front of the first item of article 15.
 - 2006-11-07: Replaced the erroneous occurrences LATIN characters with their CYRILLIC look-alike; thanks to Arthur Reutenauer for providing this update.

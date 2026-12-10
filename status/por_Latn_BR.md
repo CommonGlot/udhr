@@ -30,5 +30,5 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-11-20: Stage 4: Nações Unidas no Brazil (onu-brasil.org.br) identified as the source. Thanks to Leandro Reis for pointing out this translation.

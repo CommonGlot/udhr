@@ -30,7 +30,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2007-04-24: Stage 4: http://www.cpce.gov.hk/eng/learning/hr_un_law.htm identified as the source.
 
 ## Alignment with English

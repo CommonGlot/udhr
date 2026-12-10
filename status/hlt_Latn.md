@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2012-12-11: Stage 4: conversion to XML.
 - 2012-12-11: Stage 2: entered in the index, OHCHR identified as the source.
 - 2012-12-11: The Huastec, Southeastern [hsf], Nga La [hlt], Khasi [kha], Mizo [lus], Saxon, Low [nds], and Naga, Ao [njo] translations are available for review, thanks to Eric Muller.

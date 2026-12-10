@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 4 units (see Changes to the text): Amir Hossein Kargaran.
 - 2024-09-06: File changed by Eric Muller: [tha] removal of extraneous spaces
 - 2009-01-02: OHCHR's PDF `pdf/tha_Thai.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).

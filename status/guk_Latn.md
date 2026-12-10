@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-12-28: Stage 4: Unicode text contributed.
 - 2022-12-28: Stage 2: OHCHR identified as the source.
 - 2022-12-28: New translations on the OHCHR site, converted to Unicode: Gumuz [027], Kafa [028], Sidamo [029], Kituba (2) [030], South Azerbaijani[032].

@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2019-04-24: OHCHR's PDF `pdf/mar_Deva.pdf`, translation by Dr. Arundhati Hoskeri (as named by OHCHR).
 - 2017-10-29: Replaced erroneous occurrences of U+003A COLON by U+0903 DEVANAGARI SIGN VISARGA, thanks to Sridatta A.
 - 2017-10-29: Fixes to the Hindi [hin], Marathi [mar] and Sanskrit [san] translations, thanks to Sridatta A.

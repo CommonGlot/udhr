@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-05-17: File changed by Denis Moyogo Jacquerye: csa: replace {u030E} by {u0308}, remove {u030D} on ɨ
 - 2023-05-17: File changed by Denis Moyogo Jacquerye: csa: replace † by ɨ
 - 2023-05-16: Fixes to the Ticuna [tca], Mazahua Central [maz] and Chinantec, Chiltepec [csa] translations, thanks to Denis Moyogo Jacquerye.

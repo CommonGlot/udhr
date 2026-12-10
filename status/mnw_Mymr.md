@@ -30,7 +30,7 @@ endangerment: "threatened"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-08-05: Corrections, thanks to Martin Jansche and Yin-May Oo.
 - 2017-05-28: Stage 4: thanks to Yin-May Oo, via Sascha Brawer.
 - Undated: Credited by the collection: Yin May Oo, for the Mon [mnw] translation.

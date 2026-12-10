@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-09-10: Stage 4: full translation, thanks to the Dzongkha Development Commission of Bhutan.
 - 2009-01-02: OHCHR's PDF `pdf/dzo_Tibt.pdf`, translation by United Nations Information Centre, India (as named by OHCHR).
 - 2007-12-31: Stage 3: first article provided by Arthur Reutenauer.

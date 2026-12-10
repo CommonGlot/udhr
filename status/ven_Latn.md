@@ -32,7 +32,7 @@ endangerment: "not endangered"
 ## Contributors and history
 
 - March 2, 20202: This translation is no longer available on the OHCHR site. It has been replaced and the new translation is available as [ven2].
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2009-08-17: Stage 4: XML version contributed by Emmanuel Vallois.
 - 2009-01-29: New translations via the OHCHR site, ready for review: Provençal [prv], (Forro) [007], Chokwe (Angola) [cjk_AO], Kabuverdianu [kea], Koongo (Angola) [kng_AO], Scots [sco], Tsonga (Mozambique) [tso_MZ], Venda [ven].
 - 2009-01-25: Stage 4: OHCHR identified as the source.

@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2021-03-07: Major corrections to the Croatian [hrv] translation, thanks to Rosetta Type.
 - 2020-06-03: File changed by Johannes Neumeier: Fixed various transcription errors for Croation xml files (mostly zcaron, ccaron and croation d bar)
 - 2020-03-07: Corrections provided via Github by Rosetta Type.

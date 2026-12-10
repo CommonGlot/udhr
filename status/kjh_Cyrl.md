@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-05-16: Fixes to the Bosnian (Cyrillic) [bos_cyrl], Adyghe [ady], Even [eve], Khakas [kjh], Orok [oaa] and Yukaghir [ykg] translations, thanks to Ivan Derzhanski.
 - 2023-05-16: File changed by Eric Muller: Khakas [kjh]: replace ‹Ј/ј› (U+0408/0458) by ‹Ӧ/ӧ› (U+04E6/04E7). Thanks to Ivan Derzhanski
 - 2016-01-29: The @number attribute was incorrectly encoded. Thanks to Kang Seonghoon for reporting this.

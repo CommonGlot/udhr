@@ -37,7 +37,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 1 units (see Changes to the text): Amir Hossein Kargaran.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2001-04-23: OHCHR's PDF `pdf/ido_Latn.pdf`, translation by International Language Ido, Germany (as named by OHCHR).

@@ -39,7 +39,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
 - 2010-04-25: Stage 4: conversion to XML.
 - 2010-04-25: The Chachi [cbi], Awa-Cuaiquer [kwi], Quichua, Chimborazo Highland [qug], Achuar-Shiwiar (1) [acu_1], Karelian [krl] and Otuho [lot] translations are available for review, thanks to Eric Muller.

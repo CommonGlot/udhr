@@ -30,7 +30,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-12-14: Stage 4: complete transliteration from the Latin to the Javanese script, thanks to Benny Lin.
 - 2017-12-14: The Javanese (Javanese) [jav_java] translation is available for review; thanks to Benny Lin.
 - 2017-12-14: File changed by Sascha Brawer: [jv-Java] Add Javanese in the Javanese script

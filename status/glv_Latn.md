@@ -37,7 +37,7 @@ ohchr_text_layer: "unverified"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-04-29: OHCHR's PDF `pdf/glv_Latn.pdf`, translation by Universal Human Rights Initiative (as named by OHCHR).
 - 2017-08-08: Fix inconsistencies between the attributes in index.xml and the XML version of the translations. Affected: [ami], [chr_uppercase], [flm], [fri], [glv], [hus], [hva], [lnc], [mly_arab], [mly_latn], [nep], [orh], [roh_sursilv], [tzc], [urd_2].
 - 2017-05-23: Stage 4: thanks to Christopher Lewin, via Sascha Brawer.

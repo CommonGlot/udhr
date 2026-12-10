@@ -40,7 +40,7 @@ PDF note: broken vowel-sign order and conjuncts.
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2013-07-31: OHCHR's PDF `pdf/raj_Deva.pdf`, translation by People’s Watch, India (as named by OHCHR).
 

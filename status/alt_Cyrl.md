@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2010-02-25: Stage 4, thanks to Arthur Reutenauer.
 - 2010-02-22: Stage 2: OHCHR identified as the source.
 - 2010-02-22: New translations via the OHCHR site, stage 2: Altai, Southern [alt], Belanda Viri [bvi], Shor [cjs], Evenki [evn], Khakas [kjh], Kurdish, Northern [kmr], Karelian [krl], Otuho [lot], Nganasan [nio], Nuer [nus], Yakut [sah], Shilluk [shk], Tuva [tyv], Veps [vep], Nenets [yrk].

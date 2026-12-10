@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-09-10: Replaced the occurrences of U+0049 I LATIN CAPITAL LETTER I and U+006C l LATIN SMALL LETTER L by U+04CF ӏ CYRILLIC SMALL LETTER PALOCHKA.
 - 2016-09-10: Replaced occurrences of latin charaters by the appropriate cyrillic charaters in the Kabardian [kbd], Nganasan [nio] and Yakut [sha] translations; thanks to Doug Felt for noticing those.
 - 2015-06-20: Stage 4: conversion to Unicode, thanks to Eric Muller.

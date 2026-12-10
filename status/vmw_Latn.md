@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2009-01-29: New translations via http://gddc.pt, ready for review: (Crioulo da Guiné) [008], (Kimbundo) [009], Makhuwa [vmw], (Tetum) [010], Umbundo [011].
 - 2009-01-25: Stage 4: http://gddc.pt/direitos-humanos/50anos-decl-univ-dh/MAKUA.html identified as the source. XML contributed by Eric Muller.
 - 2009-01-19: OHCHR's PDF `pdf/vmw_Latn.pdf`, translation by Procuradoria-Geral da Republica, Portugal (as named by OHCHR).

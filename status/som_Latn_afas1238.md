@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2025-04-03: OHCHR's PDF `pdf/som_Latn_afas1238.pdf`, translation by United Nations Mission in Somalia (as named by OHCHR).
 - 2024-09-06: New translations from the OHCHR site: Maay [057], Somali (Af Marka) [058], North Saami (2) [059], Inari Saami [060], Skolt Saami [061], Swahili (Chimwiini) [062], Swahili (Kibajuni) [063], Dabarra [064], Garre [065], Jiiddu [066], Finnish (2) [067], French(Welche) [068], Tamil (2) [069]. Thanks to Christopher Green and Evan Jones, for their help identifying the language of the Somali (Af Marka) [058] translation.
 - 2024-09-06: File changed by Eric Muller: new translations from the OHCHR site: Maay [057], Somali (Af Marka) [058], North Saami (2) [059], Inari Saami [060], Skolt Saami [061], Swahili (Chimwiini) [062], Swahili (Kibajuni) [063], Dabarra [064], Garre [065], Jiiddu [066], Finnish (2) [067], French(Welche) [068], Tamil (2) [069]

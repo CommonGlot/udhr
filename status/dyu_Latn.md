@@ -42,7 +42,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2021-12-27: Many corrections thanks to Boyd Kelly
 - 2021-12-27: File changed: Fixes to the Jula [dyu] translation
 - 2015-06-20: Stage 4: conversion to Unicode, thanks to Eric Muller.

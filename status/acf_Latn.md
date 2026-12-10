@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-06-15: New translations from the OHCHR site, available for review: Jamaican English Creole [055], Saint Lucian Creole French [056].
 - 2024-06-15: File changed by Eric Muller: New translations from the OHCHR: Jamaican Creole English [055], Saint Lucian Creole French [056]
 - 2023-12-05: OHCHR's PDF `pdf/acf_Latn.pdf`, translation by University of the West Indies (as named by OHCHR).

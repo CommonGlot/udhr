@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-09-10: [Eric Muller] repaired an encoding problm. The original U+0160 Š LATIN CAPITAL LETTER S WITH CARON (UTF-8 <C5, A0>) was munged in to <U+00C5, U+00A0>, and similarly for the lowercase.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2001-04-25: OHCHR's PDF `pdf/nso_Latn.pdf`, translation by Diffusion Multilingue des Droits de l'Homme, France, in cooperation with UNESCO (as named by OHCHR).

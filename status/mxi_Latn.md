@@ -37,6 +37,6 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2008-12-30: OHCHR's PDF `pdf/mxi_Latn.pdf`.
 - 2008-08-04: Stage 4: OHCHR identified as the source, complete XML contributed by Eric Muller.

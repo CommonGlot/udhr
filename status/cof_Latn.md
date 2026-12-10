@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 3 units (see Changes to the text): Amir Hossein Kargaran.
 - 2009-08-17: Stage 4: XML version contributed by Emmanuel Vallois.
 - 2009-01-29: New translations via the OHCHR site, stage 2: (Bai Coca) [001], (Chaa'pala) [002], (Pai Koka) [003], (Sapara Atupama) [004], (Shuar Chicham) [005], (Sia Pedee) [006], Waorani [auc], Colorado [cof], Cofán [con], Shuar [jiv], Awa-Cuaiquer [kwi], Quichua, Chimborazo Highland [qug].

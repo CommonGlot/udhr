@@ -45,7 +45,7 @@ Transcription confidence: medium-high. Note: text layer in visual order; letters
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2021-10-13: OHCHR's PDF `pdf/tpu_Khmr.pdf`, translation by Raoul Wallenberg Institute Cambodia (as named by OHCHR).
 

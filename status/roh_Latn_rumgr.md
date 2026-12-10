@@ -38,6 +38,6 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-07-12: Stage 4: OHCHR identified as the source. note that this a different translation than the [roh] translation, found at the same place in 2006.
 - 2012-01-11: OHCHR's PDF `pdf/roh_Latn_rumgr.pdf`, translation by NGO, Switzerland (as named by OHCHR).

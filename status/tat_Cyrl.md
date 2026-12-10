@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 37 units (see Changes to the text): Amir Hossein Kargaran.
 - 2009-01-02: OHCHR's PDF `pdf/tat_Cyrl.pdf`, translation by The Committee for the Protection of Human Rights, Republic of Tatarstan (as named by OHCHR).
 - 2006-12-31: Corrections provided by Arthur Reutenauer.

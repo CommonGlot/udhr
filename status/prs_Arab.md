@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-08-25: Now identified as 639-3 prs, BCP47 fa-AF, thanks to Shervin Afshar.
 - 2009-01-24: Stage 4, thanks to Behnam Esfahbod. Now identified as a Farsi, Western translation (used to be prd).
 - 2009-01-02: OHCHR's PDF `pdf/prs_Arab.pdf`, translation by Cooperation Centre for Afghanistan and UNDP/UNOCHA, Pakistan (as named by OHCHR).

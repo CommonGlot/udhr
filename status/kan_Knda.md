@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-11-19: Fixes to the [kan] translation, thanks to Prasad Subrahmanya.
 - 2026-11-19: File changed: [kan] 4 typos in the Kannada translation #144
 - 2017-12-05: Corrections thanks to Srinidhi A.

@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-09-12: The Maori (2) [069] translation is available for review, thanks to Simon Cozens. The existing Maori [mri] translation is the HTML version at the OHCHR, while this new one is the PDF version.
 - 2017-08-03: OHCHR's PDF `pdf/mri_Latn.pdf`, translation by New Zealand Human Rights Commission, New Zealand (as named by OHCHR).
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

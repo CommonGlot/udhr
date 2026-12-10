@@ -46,7 +46,7 @@ cis-lmu/udhr also had this translation as `kab_Latn_3`, transcribed from OHCHR's
 
 - 2026-12-06: Text corrected in 5 units (see Changes to the text): Amir Hossein Kargaran.
 - 2026-12-06: Duplicate `kab_Latn_3` removed, its OHCHR PDF moved here: Amir Hossein Kargaran.
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2025-03-20: OHCHR's PDF `pdf/kab_Latn_2.pdf`, translation by United Nations Information Centre, Algeria (as named by OHCHR).
 - 2025-03-18: The Kabyle [071] translation is available, thanks to ButterflyOfFire.
 - 2025-03-18: File changed by Eric Muller: Kabyle [071] translation, thanks to ButterflyOfFire.

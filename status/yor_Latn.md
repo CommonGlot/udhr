@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-05-24: OHCHR's PDF `pdf/yor_Latn.pdf`, translation by CDIAL AI (as named by OHCHR).
 - 2022-09-12: U+0323 instead of U+0329; thanks to Denis Moyogo Jacquerye.
 - 2022-09-12: File changed by Denis Moyogo Jacquerye: udhr_yor: U+0323 instead of U+0329

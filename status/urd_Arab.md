@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 2 units (see Changes to the text): Amir Hossein Kargaran.
 - 2016-06-25: Corrections, thanks to Saadat Mateen.
 - 2011-04-05: Stage 4: complete translation thanks to M Hasan Jowher and Werner Fröhlich.

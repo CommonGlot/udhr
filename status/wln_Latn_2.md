@@ -39,7 +39,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
 - 2023-05-21: Fixes to the Picard [pcd] tranlation, thanks to Denis Moyogo Jacquerye.
 - 2023-05-21: File changed by Denis Moyogo Jacquerye: pcd: replace e° by e̊

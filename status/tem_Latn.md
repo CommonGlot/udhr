@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2007-03-25: Replaced U+00E5 å LATIN SMALL LETTER A WITH RING ABOVE by U+028C ʌ LATIN SMALL LETTER TURNED V (and U+00C5 Å LATIN CAPITAL LETTER A WITH RING ABOVE by U+0245 Ʌ LATIN CAPITAL LETTER TURNED V), to align with the orthography described in [Hartell].
 - 2006-09-26: Patrick Hall observed that most of the occurrences of ɛ, ɔ and ə are actually the uppercase forms, when they should probably be lowercase; this is now fixed.
 - 2006-09-26: [Eric Muller] Replaced U+002D - HYPHEN-MINUS by U+2010 ‐ HYPHEN.

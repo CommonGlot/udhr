@@ -30,5 +30,5 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-05-03: Stage 4: thanks to Bivuti Chakma, via Sascha Brawer.

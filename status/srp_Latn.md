@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2011-04-05: Replaced many occurrences of “dj” with “đ”, thanks to Jelena Prokic.
 - 2010-07-16: Small typo fixed (U+0435 е CYRILLIC SMALL LETTER IE instead of U+0065 e LATIN SMALL LETTER E), thanks to Doug Ewell.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

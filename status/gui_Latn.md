@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
 - 2024-06-16: The Ayoreo [ayo], Tsimané [cas], Guarani, Western Bolivian [gnw], Wichí Lhamtés Nocten [mtp], Quechua, North Bolivian [qul], Sirionó [srq] and Tujia, Nothern [tji] translations are available for review.
 - 2024-06-16: File changed by Eric Muller: the Ayoreo [ayo], Tsimané [cas], Guarani, Western Bolivian [gnw], Wichí Lhamtés Nocten [mtp], Quechua, North Bolivian [qul], Sirionó [srq] and Tujia, Nothern [tji] translations are available for review.

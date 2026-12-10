@@ -41,7 +41,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-12-27: Fixes thanks to Konstantin “Thabit” Filimonov.
 - 2022-12-27: File changed: Fixes to the Chuvash [chv] translation
 - 2021-07-17: Stage 1: XML contributed.

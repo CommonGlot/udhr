@@ -44,7 +44,7 @@ ohchr_text_layer: "good"
 ## Contributors and history
 
 - 2026-12-06: Text corrected in 61 units (see Changes to the text): Amir Hossein Kargaran.
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2003-12-16: PDF of the Ministry of Education of Peru and Instituto Lingüístico de Verano, `pdf/yad_Latn.2.pdf` (https://web.archive.org/web/20240819104959/https://www.sil.org/system/files/reapdata/89/31/01/89310194645573230460062267228085689711/yagu_derech.pdf).
 - 2001-04-25: OHCHR's PDF `pdf/yad_Latn.pdf`, translation by Coordinadora Nacional de Derechos Humanos, Peru (as named by OHCHR).

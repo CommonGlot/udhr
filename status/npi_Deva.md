@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-08-08: Fix inconsistencies between the attributes in index.xml and the XML version of the translations. Affected: [ami], [chr_uppercase], [flm], [fri], [glv], [hus], [hva], [lnc], [mly_arab], [mly_latn], [nep], [orh], [roh_sursilv], [tzc], [urd_2].
 - 2015-06-27: ISO 639-3 nep covers a group of languages and has been changed to a macrolanguge. Switching to the most widely spoken language, npi, “Nepali”.
 - 2015-06-27: Aligned with changes to ISO 639-3. This affects those translations: [auv], [blu], [btb], [ccx], [flm], [fri], [hsf], [hva], [lnc], [mly_latn], [mly_arab], [nep], [raj], [tzc]. See their status and history for details.

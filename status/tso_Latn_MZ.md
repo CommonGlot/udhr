@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2009-01-29: New translations via the OHCHR site, ready for review: Provençal [prv], (Forro) [007], Chokwe (Angola) [cjk_AO], Kabuverdianu [kea], Koongo (Angola) [kng_AO], Scots [sco], Tsonga (Mozambique) [tso_MZ], Venda [ven].
 - 2009-01-19: OHCHR's PDF `pdf/tso_Latn_MZ.pdf`, translation by Procuradoria-Geral da Republica, Portugal (as named by OHCHR).
 - 2008-01-26: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

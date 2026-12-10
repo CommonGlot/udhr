@@ -38,7 +38,7 @@ ohchr_text_layer: ["good", "unverified", "unverified"]
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-10-22: Fixes to the Guinea Kpelle [gkp] translation, thanks to Denis Moyogo Jacquerye.
 - 2024-10-22: File changed by Denis Moyogo Jacquerye: [gkp] replace ĝ by ɠ
 - 2022-04-29: OHCHR's PDF `pdf/gkp_Latn.3.pdf`, translation by Universal Human Rights Initiative (as named by OHCHR).

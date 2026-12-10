@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 14 units (see Changes to the text): Amir Hossein Kargaran.
 - 2023-01-11: Fixed a couple of typos reported by Boaz Brickner.
 - 2023-01-11: Fixes to the Hebrew [heb] translation thanks to Boaz Brickner.

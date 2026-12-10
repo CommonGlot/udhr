@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2011-03-07: OHCHR's PDF `pdf/ita_Latn.pdf`, translation by United Nations Information Centre, Italy (as named by OHCHR).
 - 2006-11-04: One small correction: removed the extra “1” at the beginning of the first part of article 29. Thanks to Arthur Reutenauer.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

@@ -38,6 +38,6 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2018-01-12: OHCHR's PDF `pdf/kdh_Latn.pdf`, translation by Globalbility, Togo (as named by OHCHR).
 - 2017-05-13: Translation provided by Globalbility Togo.

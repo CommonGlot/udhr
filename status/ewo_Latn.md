@@ -40,7 +40,7 @@ ohchr_text_layer: "good"
 ## Contributors and history
 
 - 2026-12-08: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-06-27: ISO 639-3 btb has been retired, as it was a generic name. Switching to the most spoken language in the group, bum, “Bulu”.
 - 2015-06-27: Aligned with changes to ISO 639-3. This affects those translations: [auv], [blu], [btb], [ccx], [flm], [fri], [hsf], [hva], [lnc], [mly_latn], [mly_arab], [nep], [raj], [tzc]. See their status and history for details.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

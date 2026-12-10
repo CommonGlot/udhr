@@ -37,7 +37,7 @@ ohchr_text_layer: "unverified"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-04-29: OHCHR's PDF `pdf/chr_Cher_cased.pdf`, translation by Universal Human Rights Initiative (as named by OHCHR).
 - 2016-07-04: Stage 4: complete translation, thanks to John Ross, staff translator at the Cherokee Nation. Thanks to Sascha Brawer for his help.
 - 2016-07-04: The Cherokee (uppercase) [chr_uppercase] and the Cherokee (cased) [chr_cased] translations are available for review, thanks to John Ross (via Sascha Brawer).

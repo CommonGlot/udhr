@@ -44,7 +44,7 @@ Source note: OHCHR's current PDF (United Nations Development Programme, Timor-Le
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2018-10-11: OHCHR's PDF `pdf/tdt_Latn_2.pdf`, translation by United Nations Development Programme, Timor Leste (as named by OHCHR).
 - 2006-02-23: OHCHR's PDF `pdf/tdt_Latn_2.2.pdf`.

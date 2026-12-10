@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-09-09: Replaced U+0027 ' APOSTROPHE by U+02BC ' MODIFIER LETTER APOSTROPHE; fixed one U+0078 x LATIN SMALL LETTER X into U+0058 X LATIN CAPITAL LETTER X (first letter of one of the preamble article)
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2001-04-25: OHCHR's PDF `pdf/zam_Latn.pdf`, translation by United Nations Department of Public Information, NY, in cooperation with the Ministry of Education, Mexico (as named by OHCHR).

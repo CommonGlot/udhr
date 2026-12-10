@@ -47,7 +47,7 @@ PDF note: Bahdini Kurdish in Arabic script (old ة/ظ/ث spellings).
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2026-12-05: Language code, name and tag corrected (see Language code and name): Amir Hossein Kargaran.
 - 2021-05-29: OHCHR's PDF `pdf/kmr_Arab.pdf`, translation by Human Rights Office, United Nations Assistance Mission for Iraq (as named by OHCHR).

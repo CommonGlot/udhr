@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-08-25: Corrections, thanks to xekri.
 - 2022-08-24: File changed by sumi: fix japanese (osaka)
 - 2021-07-17: Stage 4: XML contributed.

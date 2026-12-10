@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 1 units (see Changes to the text): Amir Hossein Kargaran.
 - 2015-06-27: ISO 639-3 hsf has been retired and merged with hus. Language name changed to “Huastec (Sierra de Otontepec)”
 - 2015-06-27: Aligned with changes to ISO 639-3. This affects those translations: [auv], [blu], [btb], [ccx], [flm], [fri], [hsf], [hva], [lnc], [mly_latn], [mly_arab], [nep], [raj], [tzc]. See their status and history for details.

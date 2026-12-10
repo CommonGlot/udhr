@@ -38,6 +38,6 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2011-07-28: OHCHR's PDF `pdf/vai_Vaii.pdf`, translation by Sterling Memorial Library in Yale University (as named by OHCHR).
 - 2007-07-30: Stage 4: translation from the English and representation in Unicode done by Tombekai V. Sherman, coordinated by Charles Riley.

@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2008-08-31: Replaced all the occurrences of <U+06D4 ۔ ARABIC FULL STOP, U+0020 ‘ ’ SPACE, U+06D4 ۔ ARABIC FULL STOP> by a single U+06D4. Removed the extra "1." and "2." in the second article.
 - 2008-06-02: Replaced all the occurrences of U+066C ٬ ARABIC THOUSANDS SEPARATOR by U+060C ، ARABIC COMMA.
 - 2006-09-08: Stage 4: full version provided by Kumari Co Ltd. via the Language Observatory.

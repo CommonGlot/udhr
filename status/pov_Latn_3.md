@@ -44,7 +44,7 @@ Source note: OHCHR's current PDF, a different translation from the collection's 
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2024-10-28: OHCHR's PDF `pdf/pov_Latn_3.pdf`, translation by Procuradoria-Geral da Republica, Portugal (as named by OHCHR).
 

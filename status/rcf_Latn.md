@@ -42,7 +42,7 @@ The text is from the PDF's text layer (pdftotext).
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2026-06-16: OHCHR's PDF `pdf/rcf_Latn.pdf`, translation by Institut International Transcultura Paris (as named by OHCHR).
 

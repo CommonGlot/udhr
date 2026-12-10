@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2019-04-24: OHCHR's PDF `pdf/bho_Deva.pdf`, translation by Dr. Arundhati Hoskeri (as named by OHCHR).
 - 2015-06-27: Corrections thanks to Shree Devi Kumar and Steve White.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

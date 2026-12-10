@@ -1,11 +1,11 @@
 ---
 name: udhr
-description: Guide for working on GlotUDHR, the collection of Universal Declaration of Human Rights translations in this repository (github.com/CommonGlot/udhr, site commonglot.github.io/udhr, Hugging Face CommonGlot/udhr). Explains the files and units, how to propose a correction, how to correct OCR errors (learn the alphabet first, find suspects, get evidence, write the fix in the text's own form), how to read PDFs with open OCR models, how we decide a text, a fix, a gap or a language code is right, and where the evidence comes from (OHCHR, the Unicode UDHR collection, SIL, Wayback Machine, Wikipedia, Glottolog, GlotLID). Use when fixing a translation, checking a translation against its PDF, adding a missing text, or reviewing a pull request here.
+description: Guide for working on UDHR+, the collection of Universal Declaration of Human Rights translations in this repository (github.com/CommonGlot/udhr, site commonglot.github.io/udhr, Hugging Face CommonGlot/udhr). Explains the files and units, how to propose a correction, how to correct OCR errors (learn the alphabet first, find suspects, get evidence, write the fix in the text's own form), how to read PDFs with open OCR models, how we decide a text, a fix, a gap or a language code is right, and where the evidence comes from (OHCHR, the Unicode UDHR collection, SIL, Wayback Machine, Wikipedia, Glottolog, GlotLID). Use when fixing a translation, checking a translation against its PDF, adding a missing text, or reviewing a pull request here.
 ---
 
-# GlotUDHR
+# UDHR+
 
-GlotUDHR is a collection of translations of the Universal Declaration of Human Rights (UDHR), maintained by
+UDHR+ is a collection of translations of the Universal Declaration of Human Rights (UDHR), maintained by
 CommonGlot (Amir Hossein Kargaran).
 - 597 translations, 497 languages, 43 scripts (December 2026).
 - 531 translations come from the Unicode UDHR collection (unicode.org/udhr), 60 from PDFs of the UN Office of

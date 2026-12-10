@@ -42,7 +42,7 @@ Transcription confidence: high. Note: dots.ocr (open model) from the page images
 ## Contributors and history
 
 - 2026-12-06: Text from FLI's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2014-05-02: PDF of the Forum for Language Initiatives (FLI), Islamabad, `pdf/trw_Arab.pdf` (https://www.fli-online.org/site/wp-content/uploads/2017/08/UN-HR-Translation-Torwali.pdf).
 
 ## Changes to the text

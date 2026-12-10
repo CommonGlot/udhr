@@ -30,7 +30,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-08-25: Stage 4: Ministry of Foreign Affairs of The Kingdom of Thailand identified as the source, thanks to Sungsit Sawaiwan.
 
 ## Language code and name

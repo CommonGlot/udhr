@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-11-21: The text on the OHCHR site is the result of "ASCIIfying" the original text which was actually provided by Don Osborn; going back to that text.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2002-11-24: OHCHR's PDF `pdf/hau_Latn_NE.pdf`, translation by Diffusion Multilingue des Droits de l'Homme, France, in cooperation with l'Agence de Coopération Culturelle et Technique (as named by OHCHR).

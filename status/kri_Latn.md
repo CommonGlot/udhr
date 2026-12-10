@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-11-08: Replaced all occurrences of U+0267 LATIN SMALL LETTER HENG WITH HOOK with U+014B LATIN SMALL LETTER ENG. Thanks to Steve White for noticing the problem.
 - 2015-11-07: Correction to the Krio [kri] translation, thanks to Steve White.
 - 2008-06-02: Missing space after a period

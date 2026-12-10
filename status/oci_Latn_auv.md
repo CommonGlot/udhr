@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-07-23: File changed by Eric Muller: Add BCP47 subtag to Occitan translations.
 - 2024-10-02: Change the language of the [oci_1], [oci_2], [oci_3] and [oci_4] translations to 'Francoprovençal', ISO 639-3 frp; adjust coordinates for those, and for the Occitan translations ([prv], [auv], [lnc]).
 - 2015-06-27: ISO 639-3 auv has been retired, and merged into oci. Language name changed to “Occitan (Auvergnat)”

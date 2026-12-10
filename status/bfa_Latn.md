@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 10 units (see Changes to the text): Amir Hossein Kargaran.
 - 2023-11-27: Fixes to the Bari [bfa] translation, thanks to Denis Moyogo Jacquerye.
 - 2023-11-27: File changed by Denis Moyogo Jacquerye: udhr_bfa: update to orthography

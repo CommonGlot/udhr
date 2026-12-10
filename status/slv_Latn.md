@@ -41,7 +41,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2007-07-13: The OHCHR site has two versions: unhchr.ch/udhr/lang/slv.htm and unhchr.ch/udhr/lang/slv_print.htm (reachable from the first by following the “Print this” link in the top right corner). So far, we used the second, but Mojca Miklavec pointed out that it is full of typos, while the first is in good shape. So we are now switching to the first.
 - 2007-01-09: OHCHR's PDF `pdf/slv_Latn.pdf`.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

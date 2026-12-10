@@ -42,7 +42,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-05-16: Fixes to the Bosnian (Cyrillic) [bos_cyrl], Adyghe [ady], Even [eve], Khakas [kjh], Orok [oaa] and Yukaghir [ykg] translations, thanks to Ivan Derzhanski.
 - 2023-05-16: File changed by Eric Muller: On behalf of Ivan Derzhanski:
 - 2006-11-07: Replaced the erroneous occurrences LATIN characters with their CYRILLIC look-alike; thanks to Arthur Reutenauer for providing this update.

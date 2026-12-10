@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-09-10: Replaced a few occurrences of latin charaters by the appropriate cyrillic charaters.
 - 2010-02-25: Stage 4, thanks to Arthur Reutenauer.
 - 2010-02-22: Stage 2: OHCHR identified as the source.

@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 3 units (see Changes to the text): Amir Hossein Kargaran.
 - 2013-06-28: OHCHR's PDF `pdf/kir_Cyrl.pdf`, translation by Permanent Mission of the Kyrgyz Republic to the United Nations Office in Geneva (as named by OHCHR).
 - 2006-11-03: Stage 4: Unicode version provided by Arthur Reutenauer.

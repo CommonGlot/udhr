@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-11-15: Fixes to the Serer-Sine [srr] translation, thanks to Denis Moyogo Jacquerye.
 - 2023-11-14: File changed by Denis Moyogo Jacquerye: udhr_srr: replace ṕ by ƥ
 - 2009-03-27: Removal of “duplicate” combining marks, thanks to Denis Moyogo Jacquerye.

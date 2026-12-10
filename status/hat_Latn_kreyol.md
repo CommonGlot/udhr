@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text corrected in 50 units (see Changes to the text): Amir Hossein Kargaran.
 - 2016-10-21: OHCHR's PDF `pdf/hat_Latn_kreyol.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

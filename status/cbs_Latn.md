@@ -38,7 +38,7 @@ ohchr_text_layer: ["good", "unverified"]
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2021-03-08: The [prq] translation is a duplicate of the [cbs] translation and is retired; thanks to Ivan Derzhanski.
 - 2006-11-05: Stage 4: Unicode version provided by Eric Muller.
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.

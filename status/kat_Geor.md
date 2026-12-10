@@ -42,7 +42,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2020-02-26: Stage 5: Final revision of the text by Natia Bagbaia, addressing various language issues in the OHCHR text. Reviewed by Natia Burduli.
 - 2020-02-26: Major corrections to translation: Georgian [kat], thanks to Natia Bagbaia and Connie Bobroff.
 - 2019-11-30: File changed by Behnam Esfahbod: data: Updage Georgian to stage 5

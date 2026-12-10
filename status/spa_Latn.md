@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-01-28: Updated to match the text at un.org/es/about-us/universal-declaration-of-human-rights
 - 2023-01-28: The Spanish [spa] translation now matches the text at un.org/es/about-us/universal-declaration-of-human-rights. The new Spanish (resolution) [042] translation matches the text of the resolution adopting the declaration. Thanks to Vincent Chen for pointing out the differences.
 - 2023-01-28: File changed by Eric Muller: The Spanish [spa] translation now matches the text at <https://www.un.org/es/about-us/universal-declaration-of-human-rights>.

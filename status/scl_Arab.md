@@ -43,7 +43,7 @@ PDF note: translated by Amir Haider; https://www.fli-online.org/site/wp-content/
 ## Contributors and history
 
 - 2026-12-06: Text from FLI's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2018-01-30: PDF of the Forum for Language Initiatives (FLI), Islamabad, `pdf/scl_Arab.pdf` (https://www.fli-online.org/site/wp-content/uploads/2018/01/Shina.pdf), translation by Amir Haider (as printed in the PDF).
 
 ## Changes to the text

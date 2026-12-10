@@ -42,7 +42,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-11-07: Replaced the erroneous occurrences LATIN and GREEK characters with their CYRILLIC look-alike; thanks to Arthur Reutenauer for providing this update.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2001-04-25: OHCHR's PDF `pdf/mkd_Cyrl.pdf`, translation by Macedonian Board, Skopje (as named by OHCHR).

@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-03-01: OHCHR's PDF `pdf/fra_Latn.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).
 - 2011-03-01: Removed a couple of extraneous commas in the last article.
 - 2006-09-09: Stage 7.

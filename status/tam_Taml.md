@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-09-04: The previous version of this translation was mostly the Sri Lanka variant of the language. Updating with the India variant, thanks to Elango Cheran, via Sascha Brawer.
 - 2014-05-06: Corrections in spelling provided by Shriramana Sharma and Geetha Sambasivam.
 - 2010-02-08: OHCHR's PDF `pdf/tam_Taml.pdf`, translation by Human Rights Centre of the Sri Lanka Foundation, Sri Lanka (as named by OHCHR).

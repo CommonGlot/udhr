@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-03-06: OHCHR's PDF `pdf/hye_Armn.pdf`, translation by UNO/DPI Yerevan (as named by OHCHR).
 - 2007-07-10: Major update to fix many mistakes, thanks to Sahak Petrosyan.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

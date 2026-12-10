@@ -37,7 +37,7 @@ ohchr_text_layer: "unverified"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-04-29: OHCHR's PDF `pdf/tuk_Latn.pdf`, translation by Universal Human Rights Initiative (as named by OHCHR).
 - 2009-01-31: Stage 4: http://www.freewebs.com/turkmenweb/bmgninjarnamasy.htm identified as the source, located by Miikka-Markus Alhonen.
 - 2009-01-30: A few corrections to the Turkmen (Cyrillic) [tuk_latn] translation, thanks to Miikka-Markus Alhonen.

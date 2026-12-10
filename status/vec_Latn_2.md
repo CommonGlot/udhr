@@ -44,7 +44,7 @@ Source note: OHCHR's current PDF, a different translation from the collection's 
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2014-11-01: OHCHR's PDF `pdf/vec_Latn_2.pdf`, translation by Governo Nasionae Veneto (as named by OHCHR).
 

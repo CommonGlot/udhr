@@ -44,7 +44,7 @@ Transcription confidence: medium-high. Note: Latin-script Tamasheq only; the Tif
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2013-08-14: OHCHR's PDF `pdf/taq_Latn.pdf`, translation by Association Tagazt (as named by OHCHR).
 

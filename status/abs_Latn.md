@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-01-13: The Mirandese [044], Maasai [045], Malay, Papuan [046], Malay, Ambonese [047], Minangkabau (2) [048], Banjar [049], (Bataknese) [050], Morisyen [052], Hausa (2) [053] and Catalan (2) [054] translations are available for review.
 - 2024-01-12: File changed by Eric Muller: XML versions for [044]-[050] and [052]-[054]
 - 2023-12-05: OHCHR's PDF `pdf/abs_Latn.pdf`, translation by United Nations Information Centre, Indonesia (as named by OHCHR).

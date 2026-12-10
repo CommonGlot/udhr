@@ -43,7 +43,7 @@ Source note: OHCHR's current PDF, a different edition from `nde_Latn`, whose tex
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2019-03-20: OHCHR's PDF `pdf/nde_Latn_2.pdf`, translation by Nkululeko Innocent Dube (as named by OHCHR).
 

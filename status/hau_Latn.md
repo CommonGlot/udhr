@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2021-07-17: Stage 4: XML contributed.
 - 2021-07-17: Translations available for review: (Muzzi) [021], (Klau) [022], (Jinan) [023], (Bizisa) [025], Chuvash [chv], Montenegrin [cnr], Chinese, Mandarin (Beijing) [cmn_hans_beijing], Chinese, Mandarin (Guiyang) [cmn_hans_guiyang], Chinese, Mandarin (Harbin) [cmn_hans_harbin], Chinese, Mandarin (Nanjing) [cmn_hans_nanjing], Chinese, Mandarin (Tianjin) [cmn_hans_tianjin], Hausa [hau_3], Chinese, Xiang [hsn], Idoman [idu], Ijo, Southeast [ijs], Japanese (Osaka) [jpn_osaka], Japanese (Tokyo) [jpn_tokyo], Karakalpak [kaa], Salar [slr].
 - 2021-07-17: File changed by Eric Muller: Stage 4 for (Muzzi) [021], (Klau) [022], (Jinan) [023], (Bizisa) [025], Montenegrin [cnr] and Hausa [hau_3]

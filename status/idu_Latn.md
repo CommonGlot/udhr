@@ -38,7 +38,7 @@ ohchr_text_layer: "unverified"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-09-08: Fixes to the Idoma [idu] translation, thanks to Denis Moyogo Jacquerye.
 - 2023-09-08: File changed by Denis Moyogo Jacquerye: udhr_idu: replace peculiar characters
 - 2023-09-07: File changed by Denis Moyogo Jacquerye: udhr_idu: replace peculiar characters

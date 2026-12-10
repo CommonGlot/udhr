@@ -38,7 +38,7 @@ ohchr_text_layer: "unverified"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-04-29: OHCHR's PDF `pdf/fat_Latn.pdf`, translation by Universal Human Rights Initiative (as named by OHCHR).
 - 2017-06-10: Changed from ISO 639-3: ak, BCP 47: ak to ISO 639-3: fat, BCP 47: fat.
 - 2017-06-10: The [aka_akuapem] translation is now ISO 639-3: twi, BCP 47: tw-akuapem; the [aka_asante] translation is now ISO 639-3: twi, BCP 47: tw-asante; the [aka_fante] translation is now ISO 639-3: fat, BCP 47: fat. All three were previously ISO 639-3: ak, BCP 47: ak.

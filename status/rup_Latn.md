@@ -38,7 +38,7 @@ ohchr_text_layer: ["good", "unverified"]
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-04-29: OHCHR's PDF `pdf/rup_Latn.2.pdf`, translation by Universal Human Rights Initiative (as named by OHCHR).
 - 2015-06-21: The language of the [rmy] translation was incorrectly identified as “Romani, Vlax”. It is in fact “Aromanian”, ISO 639-3 rup, BCP 47 rup. Thanks to Kevin Scannell for reporting this error.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

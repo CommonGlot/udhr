@@ -36,7 +36,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2008-08-04: Stage 4: OHCHR identified as the source, complete XML contributed by Eric Muller.
 - 2008-03-03: OHCHR's PDF `pdf/gyr_Latn.pdf`.
 

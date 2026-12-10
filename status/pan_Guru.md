@@ -39,7 +39,7 @@ ohchr_text_layer: "garbled"
 ## Contributors and history
 
 - 2026-12-06: Text corrected in 3 units (see Changes to the text): Amir Hossein Kargaran.
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2008-08-11: Stage 4: converted to XML.
 - 2008-08-05: Stage 3: the OHCHR site now has the full text. First article retyped from it.
 - 2008-02-29: OHCHR's PDF `pdf/pan_Guru.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).

@@ -37,7 +37,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-01-14: The Trinitario [trn], Tacana [tna] and Yaracare [yuz] translations are available for review.
 - 2024-01-14: File changed by Eric Muller: the Trinitario [trn], Tacana [tna] and Yaracare [yuz] translations are available for review
 - 2017-08-06: Stage 2: entered in the index, OHCHR identified as the source.

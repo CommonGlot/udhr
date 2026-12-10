@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2021-11-09: OHCHR's PDF `pdf/mlt_Latn.pdf`, translation by Maltese University, Malta (as named by OHCHR).
 - 2010-03-12: Many corrections, thanks to Thomas Pace and the National Council for the Maltese Language (www.kunsilltalmalti.gov.mt).
 - 2010-03-06: Albrecht Dreiheller signals some obvious problems (e.g. the use of ŕ and ů).

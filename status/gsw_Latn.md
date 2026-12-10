@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2021-03-07: Stage 4: OHCHR identified as the source, XML contributed.
 - 2021-03-07: The Alemannisch (Elsassisch) [gsw1] translation is available for review.
 - 2021-03-07: File changed by Eric Muller: New translation: Alemannisch (Elsassisch) [gsw1]

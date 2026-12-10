@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-02-12: Correction of typo in the title, thanks to David Mediavilla.
 - 2022-02-12: File changed by Eric Muller: Fix a typo in the Asturian [ast] translation
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

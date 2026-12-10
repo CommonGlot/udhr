@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2022-12-12: Fixed a few typos, thanks to Ivan Derzhanski.
 - 2022-12-12: File changed by Eric Muller: Typos in the Bulgarian [bul] translation
 - 2009-11-30: OHCHR's PDF `pdf/bul_Cyrl.pdf`, translation by United Nations Information Centre, Bulgaria (as named by OHCHR).

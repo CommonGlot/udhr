@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2007-11-23: OHCHR's PDF `pdf/ukr_Cyrl.pdf`, translation by Ukrainian Union of Jurists, Ukraine (as named by OHCHR).
 - 2007-06-30: Corrections thanks to Євгеній Мещеряков (Eugeniy Meshcheryakov).
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

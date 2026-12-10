@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2021-03-08: Fixed the declaration and preamble title, thanks to Johannes Neumeier.
 - 2021-03-08: File changed: Fixed the Chinese, Wu [wuu] declaration and preamble title (issue #5)
 - 2017-08-06: Stage 4: available for review, thanks to Eric Muller.

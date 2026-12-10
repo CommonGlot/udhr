@@ -29,7 +29,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2008-02-20: Stage 1: Fragment found at asiafinest.com/forum/lofiversion/index.php/t50091.html.
 
 ## Missing text

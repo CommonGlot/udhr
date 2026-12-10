@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-05-17: Fixes to the Kazakh [kaz] and Kissi, Northern [kqs] translations, thanks to Denis Moyogo Jacquerye.
 - 2023-05-17: File changed by Denis Moyogo Jacquerye: kqs: replace ‘‘ONU’’ by “ONU”
 - 2023-05-17: File changed by Denis Moyogo Jacquerye: kqs: replace E, O by ɛ, ɔ when adequate

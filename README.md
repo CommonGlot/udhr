@@ -1,4 +1,4 @@
-# GlotUDHR
+# UDHR+
 
 The most complete collection of the Universal Declaration of Human Rights (UDHR).
 
@@ -15,7 +15,7 @@ The most complete collection of the Universal Declaration of Human Rights (UDHR)
 - Browse: https://commonglot.github.io/udhr/
 - Compare two translations, unit by unit: https://commonglot.github.io/udhr/compare.html?a=eng_Latn&b=fra_Latn
   (change `a` and `b` to any two ids).
-- Hugging Face: https://huggingface.co/datasets/CommonGlot/udhr (one config per id).
+- Hugging Face: https://huggingface.co/datasets/CommonGlot/udhr_plus (one config per id).
 
 ## Files
 
@@ -46,8 +46,8 @@ Contributions are welcome, as issues or pull requests.
 ## Citation
 
 ```bibtex
-@misc{kargaran2026glotudhr,
-  title        = {GlotUDHR: The Most Complete Collection of the Universal Declaration of Human Rights},
+@misc{kargaran2026udhr_plus,
+  title        = {UDHR+: The Most Complete Collection of the Universal Declaration of Human Rights},
   author       = {Kargaran, Amir Hossein},
   year         = {2026},
   howpublished = {\url{https://github.com/CommonGlot/udhr}}

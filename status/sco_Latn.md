@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2025-11-06: Encoding corrections to the Kabuverdianu [kea], Koongo (Angola) [kng_AO] and Scots [sco] translations, thanks to Jeff Quast.
 - 2025-11-06: File changed by Eric Muller: [sco] missing closing quote
 - 2025-11-06: File changed by Jeff Quast: Windows-1252 to UTF-8 Encoding Bug for 3 files

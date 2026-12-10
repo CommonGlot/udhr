@@ -44,7 +44,7 @@ Source note: OHCHR's current PDF, a different edition from `isl_Latn`, whose tex
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2008-12-22: OHCHR's PDF `pdf/isl_Latn_2.pdf`, translation by United Nations Information Centre, Denmark (as named by OHCHR).
 

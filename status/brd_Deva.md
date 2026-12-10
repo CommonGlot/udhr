@@ -44,7 +44,7 @@ Transcription confidence: medium-high. Note: two untranslated Nepali paragraphs 
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2014-03-27: OHCHR's PDF `pdf/brd_Deva.pdf`, translation by Nepal Baram Association (as named by OHCHR).
 

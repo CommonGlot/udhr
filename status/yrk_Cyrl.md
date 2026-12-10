@@ -42,7 +42,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-09-25: Fixes to the Bora [boa], Huastec (San Luis Potosi) [hva], Aguaruna [agr], Orok [oaa], Nenets [yrk], Zarma [043], Matsés [mcf], Chachi [cbi], Shipibo-Conibo [shp], Gaelic, Irish [gle], and Awa-Cuaiquer [kwi], thanks to Denis Moyogo Jacquerye.
 - 2024-09-25: File changed: “217 A (III)” is the resolution number, keep a Latin A for it. Remove a few doubled spaces.
 - 2024-09-24: File changed by Denis Moyogo Jacquerye: udhr_yrk: Replace Latin A, C by Cyrillic А, С

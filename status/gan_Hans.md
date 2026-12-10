@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-08-06: Stage 4: available for review, thanks to Eric Muller.
 - 2017-08-06: Stage 2: entered in the index, OHCHR identified as the source.
 - 2017-08-06: The Chinese, Jinyu [cjy], Chinese, Gan [gan], Chinese, Hakka [hak], Chinese, Min Nan [nan] and Chinese, Wu [wuu] translations are available for review.

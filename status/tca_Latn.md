@@ -37,7 +37,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-05-16: Fixes to the Ticuna [tca], Mazahua Central [maz] and Chinantec, Chiltepec [csa] translations, thanks to Denis Moyogo Jacquerye.
 - 2023-05-16: File changed by Denis Moyogo Jacquerye: tca: replace n{u035F}g by ng
 - 2023-05-16: File changed by Denis Moyogo Jacquerye: tca: replace U+035F by two U+0331 for vowels

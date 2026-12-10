@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2023-05-24: OHCHR's PDF `pdf/ibo_Latn.pdf`, translation by CDIAL AI (as named by OHCHR).
 - 2006-09-07: [Eric Muller] In addition to the problem resolved by Andrew, the document contains occurrences of a mark below b, h, s, t and space; the mark has been moved below the following vowel if there is one, removed otherwise. Also replaced all the occurrences of U+002D - HYPHEN-MINUS by U+2010 ‐ HYPHEN.
 - 2006-09-07: [Andrew Cunningham] The original document uses U+031F ◌̟ COMBINING PLUS SIGN BELOW and U+031D ◌̝ COMBINING UP TACK BELOW, while the standard orthography is to use U+0323 ◌̣ COMBINING DOT BELOW. This has been fixed, as well are removing erroneous sequences of multiple combining marks (probably hidden by incomplete layout engines).

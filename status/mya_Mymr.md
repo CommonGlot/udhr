@@ -38,7 +38,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-02-09: Typo correction thanks to Yin May Oo.
 - 2008-05-15: Fixed many typos, and changed to the representation of Unicode 5.1. Thanks to Wunna Ko Ko.
 - 2006-11-21: Fixed a number of representation problems. The order of the characters in a cluster now follows the order prescribed by Table 11-3 (Myanmar Syllabic Structure) in TUS 5.0. Thanks to Martin Hosken for his help.

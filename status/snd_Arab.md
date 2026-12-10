@@ -44,7 +44,7 @@ Source note: text layer.
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2018-02-07: OHCHR's PDF `pdf/snd_Arab.pdf`, translation by Sindh Literary Foundation, Pakistan (as named by OHCHR).
 

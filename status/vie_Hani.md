@@ -30,7 +30,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2015-08-25: Stage 4: 韋那威箕 identified as the source, thanks to c933103.
 - 2015-08-25: Vietnamese translation in the Han nom script [vie_han], from 韋那威箕, thanks to c933103.
 

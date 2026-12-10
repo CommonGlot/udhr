@@ -30,6 +30,6 @@ endangerment: "threatened"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-07-12: It seems that this translation has been replaced in 2008 by a different one, at the same URL on the OHCHR site. The newer translation is at [roh_rumgr].
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

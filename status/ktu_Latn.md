@@ -43,7 +43,7 @@ cis-lmu/udhr also had this translation as `kng_Latn`, labelled Koongo: OHCHR's P
 ## Contributors and history
 
 - 2026-12-06: Duplicate `kng_Latn` removed, its OHCHR PDF moved here: Amir Hossein Kargaran.
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-05-03: Replaced U+00A0 ‘ ’ NO-BREAK SPACE by U+0020 ‘ ’ SPACE.
 - 2017-05-03: Corrections to the Kituba [ktu], Panjabi, Western [png] translations, thanks to Daan van Esch and Theresa Breiner.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.

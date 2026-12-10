@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2011-12-29: Stage 4: OHCHR identified as the source, complete XML contributed by Eric Muller.
 - 2011-12-29: New translations via the OHCHR site, stage 4: Yanomamö [guu], Ladino [lad].
 - 2011-07-22: OHCHR's PDF `pdf/guu_Latn.pdf`, translation by International Institute of Mary Our Help of the Salesians of Don Bosco (as named by OHCHR).

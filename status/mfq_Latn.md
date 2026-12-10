@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2019-02-21: OHCHR's PDF `pdf/mfq_Latn.pdf`, translation by Globalbility Togo’s Moba members (as named by OHCHR).
 - 2019-02-17: Translation provided by Globalbility Togo.
 - 2019-02-17: File changed by Eric Muller: [mfq] full text in Moba

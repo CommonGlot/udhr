@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-08-08: Fix inconsistencies between the attributes in index.xml and the XML version of the translations. Affected: [ami], [chr_uppercase], [flm], [fri], [glv], [hus], [hva], [lnc], [mly_arab], [mly_latn], [nep], [orh], [roh_sursilv], [tzc], [urd_2].
 - 2017-08-05: Stage 4, thanks to Eric Muller.
 - 2017-08-05: The Kursish, Northern [kmr], Nanai [gld], Tsonga (Zimbabwe) [tso_ZW], Bamun [bax], Orogen [orh] and Orok [oaa] translations are available for review.

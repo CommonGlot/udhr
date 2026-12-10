@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-09-06: File changed by Eric Muller: [sme] align the language name with modern practice
 - 2019-09-26: File changed by AlsoScratch: Full Article 1 translation to Northern Sami
 - 2016-09-10: Stage 4: new translation, thanks to Audun Lona.

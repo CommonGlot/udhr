@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2024-01-12: File changed by Eric Muller: - the status file is now optional - simplify the language name for cat
 - 2009-01-30: A small number of typos corrected, thanks to Adobe Systems.
 - 2009-01-30: A few corrections to the Catalan-Valencian-Balear [cat] and Vietnamese [vie] translations, thanks to Adobe Systems.

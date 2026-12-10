@@ -31,7 +31,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-10-13: Stage 4: conversion to Unicode.
 - 2017-10-13: The Pular [fuf] and Pular (Adlam) [fuf_adlm] translations available for review; thanks to Ibrahima Barry and Abdoulaye Barry.
 - 2017-10-13: File changed by Eric Muller: Issue #5: Pular [fuf] and Pular (Adlam) [fuf_adlm] translations.

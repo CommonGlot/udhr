@@ -1,7 +1,7 @@
 name: Sync to Hugging Face
 
 # Run by hand (Actions > Sync to Hugging Face > Run workflow): copies this repository's data to
-# https://huggingface.co/datasets/CommonGlot/udhr as one commit. Needs the repository secret HF_TOKEN.
+# https://huggingface.co/datasets/CommonGlot/udhr_plus as one commit. Needs the repository secret HF_TOKEN.
 on:
   workflow_dispatch:
 
@@ -23,6 +23,6 @@ jobs:
           git init -q -b main
           git lfs install --local
           git add -A
-          git -c user.name=glot-builder -c user.email=commonglot@gmail.com commit -qm "GlotUDHR, from github.com/CommonGlot/udhr@${GITHUB_SHA::8}"
+          git -c user.name=glot-builder -c user.email=commonglot@gmail.com commit -qm "UDHR+, from github.com/CommonGlot/udhr@${GITHUB_SHA::8}"
           git -c credential.helper= -c credential.helper='!f() { echo username=glot-builder; echo "password=$HF_TOKEN"; }; f' \
-            push -f https://huggingface.co/datasets/CommonGlot/udhr main
+            push -f https://huggingface.co/datasets/CommonGlot/udhr_plus main

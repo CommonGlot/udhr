@@ -38,7 +38,7 @@ ohchr_text_layer: "image only"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2009-03-20: OHCHR's PDF `pdf/pes_Arab.pdf`, translation by United Nations Information Centre, Iran (as named by OHCHR).
 - 2009-01-24: Major corrections thanks to Behnam Esfahbod. Now identified as a Farsi, Western translation (used to be prs).
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.

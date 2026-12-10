@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2014-12-11: OHCHR's PDF `pdf/por_Latn_PT.pdf`, translation by United Nations Information Centre, Portugal (as named by OHCHR).
 - 2010-07-16: Replaced the text with that of Portuguese government (at http://www.portugal.gov.pt/pt/GC18/Portugal/SistemaPolitico/dudh/Pages/DeclaracaoUniversaldosDireitosHumanos.aspx); thanks to Miguel Sousa for providing it.
 - 2006-11-20: Spelling correction: replaced "Homen" by "Homem"; promotion to stage 7. Thanks to Leandro Reis for the proofreading.

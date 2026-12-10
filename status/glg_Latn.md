@@ -38,6 +38,6 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2006-09-04: Stage 4: OHCHR identified as the source, complete XML contributed by Adobe Systems.
 - 2001-04-24: OHCHR's PDF `pdf/glg_Latn.pdf`, translation by United Nations Information Centre, Spain, in cooperation with the Dirección Xeral de Política Lingnistica de la Consellería de Educación y Ordenación Universitaria de la Xunta de Galicia (as named by OHCHR).

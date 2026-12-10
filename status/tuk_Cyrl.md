@@ -38,7 +38,7 @@ ohchr_text_layer: "garbled"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2009-01-30: A few typos identified by Miikka-Markus Alhonen, who also located http://adamhukuklary.8m.net/cyr/index.htm
 - 2009-01-30: New translation: Turkmen (Latin), from http://www.freewebs.com/turkmenweb/bmgninjarnamasy.htm, found by Miikka-Markus Alhonen, who also provided some corrections. Code for the Turkmen (Cyrillic) translation changed from [tuk] to [tuk_cyrl].
 - 2006-11-03: Stage 4: Unicode version provided by Arthur Reutenauer.

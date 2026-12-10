@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2016-02-23: Corrections to the Latvian [lav] translation, thanks to Lane Schwartz.
 - 2015-02-23: Corrected a markup error (tag of title for article 25), thanks to Lane Schwartz.
 - 2008-12-02: OHCHR's PDF `pdf/lvs_Latn.pdf`, translation by Human Rights Institute of the University of Latvia (as named by OHCHR).

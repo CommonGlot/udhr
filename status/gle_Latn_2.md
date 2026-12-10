@@ -44,7 +44,7 @@ Source note: OHCHR's current PDF, a different edition from `gle_Latn`, whose tex
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF, its units and language code: Amir Hossein Kargaran.
 - 2018-05-23: OHCHR's PDF `pdf/gle_Latn_2.pdf`, translation by United Nations Department of Public Information, NY (as named by OHCHR).
 

@@ -31,7 +31,7 @@ endangerment: "not endangered"
 
 ## Contributors and history
 
-- 2026-12-06: Published in GlotUDHR by CommonGlot.
+- 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2017-02-09: Typo correction thanks to Matthias Bethke.
 - 2006-09-08: Stage 4: full version provided by Valaxay Dalaloy via the Language Observatory.
 - 2006-09-04: Stage 2: entered in the index, OHCHR identified as the source.
