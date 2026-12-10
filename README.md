@@ -1,6 +1,6 @@
 # UDHR+
 
-The most complete collection of the Universal Declaration of Human Rights (UDHR).
+The most complete parallel text collection of the Universal Declaration of Human Rights (UDHR).
 
 - 597 translations.
 - 497 languages, 43 scripts.
@@ -47,7 +47,7 @@ Contributions are welcome, as issues or pull requests.
 
 ```bibtex
 @misc{kargaran2026udhr_plus,
-  title        = {UDHR+: The Most Complete Collection of the Universal Declaration of Human Rights},
+  title        = {{UDHR+}: The Most Complete Parallel Text Collection of the Universal Declaration of Human Rights},
   author       = {Kargaran, Amir Hossein},
   year         = {2026},
   howpublished = {\url{https://github.com/CommonGlot/udhr}}
