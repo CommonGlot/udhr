@@ -51,4 +51,4 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `kng_Latn` (`iso639-3='kng'`), name "Koongo (Angola)" and BCP 47 `kg-AO`; the code, name and tag above are the corrected ones. Why: Fiote (Cabinda), closest to Yombe; not the Koongo of the other kng_Latn translation. OHCHR's record ('Fiote', https://searchlibrary.ohchr.org/record/17749) gives the alternate names Fioti, Kikongo. Of its words, 41% occur in Yombe (yom) Bible text against 21% for Koongo (kng) and 14% for San Salvador Kongo (kwy); Glottolog puts Iwoyo, also spoken in Cabinda, under San Salvador Kongo, so the code is the closest, not a certain one.
 
-Earlier subset name(s) in cis-lmu/udhr: `kng_Latn_AO`, `yom_Latn_fiote`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `kng_Latn_AO`, `yom_Latn_fiote`.

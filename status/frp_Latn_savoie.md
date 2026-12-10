@@ -48,4 +48,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `frp_Latn_oci_2`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `frp_Latn_oci_2`.

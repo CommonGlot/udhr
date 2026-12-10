@@ -46,7 +46,7 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `mfe_Latn_052`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `mfe_Latn_052`.
 
 ## Changes to the text
 

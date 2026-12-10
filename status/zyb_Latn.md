@@ -47,4 +47,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `zyb_Latn_ccx`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `zyb_Latn_ccx`.

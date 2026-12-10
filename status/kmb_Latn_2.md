@@ -36,4 +36,4 @@ endangerment: "not endangered"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `kmb_Latn_009`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `kmb_Latn_009`.

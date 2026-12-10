@@ -40,7 +40,7 @@ ohchr_text_layer: "unverified"
 
 `pdf/kab_Latn_2.2.pdf`: the United Nations in Algeria's trilingual edition (French, Kabyle, Arabic), 2020; the collection's file is from this edition.
 
-cis-lmu/udhr also had this translation as `kab_Latn_3`, transcribed from OHCHR's 2025 PDF; the differences were transcription errors. That duplicate was removed on 2026-12-06; its PDF and transcription are `pdf/kab_Latn_2.pdf` and `pdf/kab_Latn_2.ocr.txt`.
+CommonGlot/udhr_plus also had this translation as `kab_Latn_3`, transcribed from OHCHR's 2025 PDF; the differences were transcription errors. That duplicate was removed on 2026-12-06; its PDF and transcription are `pdf/kab_Latn_2.pdf` and `pdf/kab_Latn_2.ocr.txt`.
 
 ## Contributors and history
 
@@ -54,7 +54,7 @@ cis-lmu/udhr also had this translation as `kab_Latn_3`, transcribed from OHCHR's
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `kab_Latn_071`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `kab_Latn_071`.
 
 ## Changes to the text
 

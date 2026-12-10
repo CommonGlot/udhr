@@ -51,7 +51,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `und_Kore` (`iso639-3='und'`), name "(Yeonbyeon)" and BCP 47 `und`; the code, name and tag above are the corrected ones. Why: Korean of Yanbian (China). OHCHR's record ('Yeonbyeon', https://searchlibrary.ohchr.org/record/23167): Yeonbyeon is the Korean name of Yanbian. The text is Hangul only (3,088 syllables, no Hanja).
 
-Earlier subset name(s) in cis-lmu/udhr: `und_Kore_026`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `und_Kore_026`.
 
 ## Alignment with English
 

@@ -44,7 +44,7 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `pcd_Latn`, `wln_Latn_wln`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `pcd_Latn`, `wln_Latn_wln`.
 
 ## Alignment with English
 

@@ -36,7 +36,7 @@ endangerment: "not endangered"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `vie_Hani_han`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `vie_Hani_han`.
 
 ## Alignment with English
 

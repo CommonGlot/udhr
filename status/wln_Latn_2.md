@@ -51,7 +51,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `pcd_Latn` (`iso639-3='pcd'`), name "Picard" and BCP 47 `pcd`; the code, name and tag above are the corrected ones. Why: Walloon, not Picard. OHCHR names this text Picard (LangID frn2, from Diffusion Multilingue des Droits de l'Homme, Belgium), and the collection follows it, but the text is Walloon: Walloon spelling (å, dj) as in OHCHR's Walloon translation (frn1), and Walloon words (cisse, djins, todi, k'dûhance, cwèri; todi and cisse are entries of the DTW Walloon dictionary), with none of the Picard ech, ed, chés. A second Walloon translation next to udhr_wln.xml.
 
-Earlier subset name(s) in cis-lmu/udhr: `wln_Latn_pcd`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `wln_Latn_pcd`.
 
 ## Alignment with English
 

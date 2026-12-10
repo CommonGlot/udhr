@@ -37,7 +37,7 @@ endangerment: "not endangered"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `tdt_Latn_010`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `tdt_Latn_010`.
 
 ## Alignment with English
 

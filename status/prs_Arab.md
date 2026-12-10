@@ -46,4 +46,4 @@ ohchr_text_layer: "image only"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `prs_Arab_pes_2`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `prs_Arab_pes_2`.

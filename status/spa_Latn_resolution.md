@@ -37,4 +37,4 @@ endangerment: "not endangered"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `spa_Latn_042`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `spa_Latn_042`.

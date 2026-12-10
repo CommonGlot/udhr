@@ -50,7 +50,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `bum_Latn` (`iso639-3='bum'`), name "Bulu" and BCP 47 `bum`; the code, name and tag above are the corrected ones. Why: Ewondo, the Beti language of Yaoundé. OHCHR's PDF (btb.pdf, United Nations Information Centre, Cameroon, 2001) is titled only "Béti", the name of the group (Ewondo, Bulu, Eton, Fang); when ISO 639-3 retired btb in 2015 the collection chose Bulu (bum) as the group's most spoken language, without a check of the text. The text has Ewondo spelling and words: dz (40 per 1,000 words, no j), mod 'person', bod 'people', dzom and dzam 'thing', where Bulu writes j, môt, bôt and jôm. Of its words, 86% occur in Ewondo (ewo) text against 62% in Bulu (bum) Bible text; GlotLID labels 48 of its 58 lines Ewondo.
 
-Earlier subset name(s) in cis-lmu/udhr: `bum_Latn_btb`, `bum_Latn`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `bum_Latn_btb`, `bum_Latn`.
 
 ## Alignment with English
 

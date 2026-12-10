@@ -45,7 +45,7 @@ ohchr_text_layer: "image only"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `smn_Latn_060`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `smn_Latn_060`.
 
 ## Alignment with English
 

@@ -46,7 +46,7 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `mri_Latn_069`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `mri_Latn_069`.
 
 ## Alignment with English
 

@@ -39,4 +39,4 @@ endangerment: "not endangered"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `azb_Latn_032`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `azb_Latn_032`.

@@ -52,7 +52,7 @@ Transcription confidence: high. Note: the title says Magahi language (Dhanuk).
 
 OHCHR's name: "Dhanuk". Note on the code: Dhanuk, closest to Maithili. The PDF's header says "MAGAHI LANGUAGE (Dhanuk)", but the text has Maithili forms throughout (आ 66 times, लेल 13, भेलाक 5, verbs in -छै) and none of the Magahi ones (हइ, हथ, हल, और); GlotLID gives Maithili 0.879 for the whole text (55 of 87 units), Magahi 0.009. No ISO 639-3 code and no Glottolog entry of its own.
 
-Earlier subset name(s) in cis-lmu/udhr: `und_Deva_dhanuk`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `und_Deva_dhanuk`.
 
 ## Changes to the text
 

@@ -44,4 +44,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `rgn_Latn_eml`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `rgn_Latn_eml`.

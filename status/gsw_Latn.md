@@ -46,4 +46,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `gsw_Latn_gsw1`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `gsw_Latn_gsw1`.

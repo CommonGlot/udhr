@@ -49,7 +49,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `ibb_Latn` (`iso639-3='ibb'`), name "Ibibio" and BCP 47 `ibb`; the code, name and tag above are the corrected ones. Why: Efik, the written standard of the Efik-Ibibio cluster. OHCHR files the PDF (ibb.pdf, United Nations Department of Public Information, New York, 2001) under Ibibio, but its first page says "Translated into Efik-Ibibio by Eno Blankson Ikpe", and the text has the Efik forms owo 'person', enye and esie 'he, his', kpukpuru 'all' and ndomokiet where Ibibio has awo and anye. Of its words, 87% occur in Efik (efi) text against 52% in Ibibio (ibb) Bible text; GlotLID labels 66 of its 67 lines Efik.
 
-Earlier subset name(s) in cis-lmu/udhr: `ibb_Latn`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `ibb_Latn`.
 
 ## Changes to the text
 

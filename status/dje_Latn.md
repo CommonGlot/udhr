@@ -52,7 +52,7 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `dje_Latn_043`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `dje_Latn_043`.
 
 ## Alignment with English
 

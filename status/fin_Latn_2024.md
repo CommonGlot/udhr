@@ -45,4 +45,4 @@ ohchr_text_layer: "image only"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `fin_Latn_067`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `fin_Latn_067`.

@@ -47,7 +47,7 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `cfm_Latn_flm`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `cfm_Latn_flm`.
 
 ## Alignment with English
 

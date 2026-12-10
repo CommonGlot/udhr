@@ -49,4 +49,4 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `und_Latn` (`iso639-3='und'`), name "(Bataknese)" and BCP 47 `und`; the code, name and tag above are the corrected ones. Why: Toba Batak. OHCHR names it only 'Bataknese' (https://searchlibrary.ohchr.org/record/31294); the text has Toba Batak words and spelling.
 
-Earlier subset name(s) in cis-lmu/udhr: `und_Latn_050`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `und_Latn_050`.

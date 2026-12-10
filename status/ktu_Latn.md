@@ -38,7 +38,7 @@ ohchr_text_layer: "good"
 
 ## Source
 
-cis-lmu/udhr also had this translation as `kng_Latn`, labelled Koongo: OHCHR's PDF of it is "Kikongo ya L'Etat (Kikongo/Kituba)", and 60 of its 90 units were identical to this one, the collection's corrected copy. That duplicate was removed on 2026-12-06; its PDF is `pdf/ktu_Latn.pdf`.
+CommonGlot/udhr_plus also had this translation as `kng_Latn`, labelled Koongo: OHCHR's PDF of it is "Kikongo ya L'Etat (Kikongo/Kituba)", and 60 of its 90 units were identical to this one, the collection's corrected copy. That duplicate was removed on 2026-12-06; its PDF is `pdf/ktu_Latn.pdf`.
 
 ## Contributors and history
 

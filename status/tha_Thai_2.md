@@ -35,7 +35,7 @@ endangerment: "not endangered"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `tha_Thai_tha2`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `tha_Thai_tha2`.
 
 ## Alignment with English
 

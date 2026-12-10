@@ -46,4 +46,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `cri_Latn_007`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `cri_Latn_007`.

@@ -46,7 +46,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `nhn_Latn` (`iso639-3='nhn'`), name "Nahuatl, Central" and BCP 47 `nhn`; the code, name and tag above are the corrected ones. Why: Huasteca Nahuatl (Glottolog huas1257), not Central Nahuatl (nhn). OHCHR's page for this text (LangID nhn, from the United Nations Information Centre, Mexico; https://searchlibrary.ohchr.org/record/18102) has Huasteca forms (nojkia, pampa, ijkinoj). Closest: Central Huasteca (nch): GlotLID gives nch 0.997 for the whole text (89 of 90 units), and 74% of its words are in a Central Huasteca text in the same spelling; Eastern (nhe) and Western (nhw) Huasteca have only older-spelling texts to compare with, so they are not ruled out.
 
-Earlier subset name(s) in cis-lmu/udhr: `nhn_Latn`, `und_Latn_huas1257`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `nhn_Latn`, `und_Latn_huas1257`.
 
 ## Missing text
 

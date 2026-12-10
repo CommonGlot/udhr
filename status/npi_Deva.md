@@ -49,7 +49,7 @@ ohchr_text_layer: "image only"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `npi_Deva_nep`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `npi_Deva_nep`.
 
 ## Alignment with English
 

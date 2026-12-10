@@ -46,7 +46,7 @@ ohchr_text_layer: "image only"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `sme_Latn_059`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `sme_Latn_059`.
 
 ## Changes to the text
 

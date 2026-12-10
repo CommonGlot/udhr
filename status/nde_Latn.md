@@ -51,4 +51,4 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `nbl_Latn` (`iso639-3='nbl'`), name "Ndebele" and BCP 47 `nr`; the code, name and tag above are the corrected ones. Why: North (Zimbabwean) Ndebele, not South Ndebele. OHCHR's page for this text (LangID nel, 'AMALUNGELO OMUNTU WONKE EMHLABENI WONKE JIKELELE') gives the source as the United Nations Information Centre, Zimbabwe, and its library links the recording as udhr.audio ...?lng=nde; the collection names it only 'Ndebele'. The text has the North Ndebele words njalo and kumbe (about 100 per 10,000 words) and none of the South Ndebele begodu, ngombana, kodwana, namkha.
 
-Earlier subset name(s) in cis-lmu/udhr: `nbl_Latn`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `nbl_Latn`.

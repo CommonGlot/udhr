@@ -48,4 +48,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `gej_Latn_hna`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `gej_Latn_hna`.

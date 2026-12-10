@@ -43,6 +43,6 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `que_Latn_qud`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `que_Latn_qud`.
 
 `que`, not `qud`: the collection's file is `udhr_qud.xml`, but `qud` is Calderón Highland Quichua, one variety. The text is Unified Quichua, the standard written Kichwa of Ecuador (OHCHR: "Quichua", published in Ecuador). It has no ISO 639-3 code of its own, so it takes the macrolanguage code `que`; Glottolog has no languoid for it, so the closest group is given (Colombia-Ecuador Quechua).

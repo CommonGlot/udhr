@@ -45,7 +45,7 @@ ohchr_text_layer: "image only"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `gex_Latn_065`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `gex_Latn_065`.
 
 ## Missing text
 

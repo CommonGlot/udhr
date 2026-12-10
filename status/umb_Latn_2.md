@@ -37,7 +37,7 @@ endangerment: "not endangered"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `umb_Latn_011`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `umb_Latn_011`.
 
 ## Missing text
 

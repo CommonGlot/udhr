@@ -51,4 +51,4 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `krl_Latn` (`iso639-3='krl'`), name "Karelian" and BCP 47 `krl`; the code, name and tag above are the corrected ones. Why: Livvi (Olonets Karelian), not Karelian Proper. OHCHR lists the text (LangID krl, 'Ristikanzan oigevuksien yhtehine deklaratsii', OHCHR Russian Federation, 2009) only as 'Karelian' and notes that there is no standard Karelian, each writer using his own dialect; English Wikipedia's Karelian article quotes its article 1 as the sample of Olonets Karelian. Livvi words (oigevus, ristikanzu, as in Pyöli's Livvi grammar), -zen forms, and š at 4 per 1,000 words against about 250 in Karelian Proper text.
 
-Earlier subset name(s) in cis-lmu/udhr: `krl_Latn`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `krl_Latn`.

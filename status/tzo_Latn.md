@@ -50,7 +50,7 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `tzo_Latn_tzc`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `tzo_Latn_tzc`.
 
 ## Alignment with English
 

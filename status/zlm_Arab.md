@@ -38,4 +38,4 @@ endangerment: "not endangered"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `zlm_Arab_mly`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `zlm_Arab_mly`.

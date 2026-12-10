@@ -53,7 +53,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `und_Latn` (`iso639-3='und'`), name "(Bizisa)" and BCP 47 `und`; the code, name and tag above are the corrected ones. Why: Northern Tujia. OHCHR's library record of this text ('Bizisa', https://searchlibrary.ohchr.org/record/19833) gives the alternate name Bizika: Bizisa and Bizika are the Northern Tujia names of the language and its speakers; a second Northern Tujia translation next to tji_Latn.
 
-Earlier subset name(s) in cis-lmu/udhr: `und_Latn_025`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `und_Latn_025`.
 
 ## Alignment with English
 

@@ -49,4 +49,4 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `tzm_Latn` (`iso639-3='tzm'`), name "Tamazight, Central Atlas" and BCP 47 `tzm`; the code, name and tag above are the corrected ones. Why: Kabyle, not Central Atlas Tamazight. OHCHR's page for this text (LangID tzm, 'TIṢERRIḤT TAGRAGHLANT IZERFAN N WEMDAN') gives the source as the Observatoire National des Droits de l'Homme, Algeria (Central Atlas Tamazight is spoken in Morocco), and its article 1 is almost word for word the collection's Kabyle translation (udhr_071.xml): 'Imdanen, akken ma llan ttlalen d ilelliyen ... d yizerfan'. Also changed in cis-lmu/udhr-lid on a trusted suggestion.
 
-Earlier subset name(s) in cis-lmu/udhr: `tzm_Latn`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `tzm_Latn`.

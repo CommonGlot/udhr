@@ -47,7 +47,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `nba_Latn` (`iso639-3='nba'`), name "Nyemba" and BCP 47 `nba`; the code, name and tag above are the corrected ones. Why: Ngangela (Glottolog Ngangela-Nyemba, ngan1306), closest to Mbunda; not Nyemba. OHCHR's record ('Ngangela', https://searchlibrary.ohchr.org/record/18110) uses Ngangela as the cover name (Gangela, Nyemba, Nhemba). Of its words, 42% occur in Mbunda (mck) text against 17% for Nyemba (nba) and 16% for Luvale (lue); Luchazi (lch) could not be compared.
 
-Earlier subset name(s) in cis-lmu/udhr: `nba_Latn`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `nba_Latn`.
 
 ## Alignment with English
 

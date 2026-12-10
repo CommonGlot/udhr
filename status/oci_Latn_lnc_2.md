@@ -37,4 +37,4 @@ endangerment: "not endangered"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `oci_Latn_072`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `oci_Latn_072`.

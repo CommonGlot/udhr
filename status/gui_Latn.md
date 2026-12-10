@@ -50,7 +50,7 @@ ohchr_text_layer: "image only"
 
 Relabelled: the collection has code `gnw_Latn` (`iso639-3='gnw'`), name "Guarani, Western Bolivian" and BCP 47 `gnw`; the code, name and tag above are the corrected ones. Why: Eastern Bolivian Guarani (Chiriguano), not Western Bolivian Guarani: the text has ñande, oyapo and kuae, which do not occur in Western Bolivian Guarani (gnw) text.
 
-Earlier subset name(s) in cis-lmu/udhr: `gnw_Latn`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `gnw_Latn`.
 
 ## Alignment with English
 

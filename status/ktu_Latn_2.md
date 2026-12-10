@@ -47,4 +47,4 @@ ohchr_text_layer: "unverified"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `ktu_Latn_030`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `ktu_Latn_030`.

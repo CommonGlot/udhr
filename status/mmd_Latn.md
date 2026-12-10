@@ -50,7 +50,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `und_Latn` (`iso639-3='und'`), name "(Maiunan)" and BCP 47 `und`; the code, name and tag above are the corrected ones. Why: Maonan. OHCHR's library record of this text ('Maiunan', https://searchlibrary.ohchr.org/record/20284) gives the alternate names Ainan, Maonan.
 
-Earlier subset name(s) in cis-lmu/udhr: `und_Latn_014`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `und_Latn_014`.
 
 ## Missing text
 

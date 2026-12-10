@@ -50,4 +50,4 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `und_Latn` (`iso639-3='und'`), name "(Minjiang, written)" and BCP 47 `und`; the code, name and tag above are the corrected ones. Why: Mandarin (Sichuanese, Minjiang), in Latin script. OHCHR's record ('Minjiang', https://searchlibrary.ohchr.org/record/20287); Minjiang hua (岷江话) is a Sichuanese Mandarin variety. The written-form version.
 
-Earlier subset name(s) in cis-lmu/udhr: `und_Latn_017`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `und_Latn_017`.

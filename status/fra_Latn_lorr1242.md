@@ -47,4 +47,4 @@ ohchr_text_layer: "good"
 
 OHCHR's name: "Welche". Note on the code: Welche, the Lorrain Roman of the Vosges valleys of Alsace (Glottolog lorr1242), an oïl language with no ISO 639-3 code: Ethnologue counts it as French (fra), Glottolog as a dialect of Walloon. Coded as French, the closest by the texts: its character 4-grams share more with French (0.076) than with Walloon (0.065). GlotLID, which has no Lorrain, gives Francoprovençal (frp 0.633), from the phonetic spelling.
 
-Earlier subset name(s) in cis-lmu/udhr: `fra_Latn_068`, `und_Latn_lorr1242`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `fra_Latn_068`, `und_Latn_lorr1242`.

@@ -46,7 +46,7 @@ ohchr_text_layer: ["good", "unverified"]
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `rup_Latn_rmy`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `rup_Latn_rmy`.
 
 ## Missing text
 

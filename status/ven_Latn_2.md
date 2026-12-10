@@ -47,7 +47,7 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `ven_Latn_ven2`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `ven_Latn_ven2`.
 
 ## Missing text
 

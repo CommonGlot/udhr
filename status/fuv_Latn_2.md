@@ -53,7 +53,7 @@ ohchr_text_layer: ["good", "unverified"]
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `fuv_Latn_fuv2`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `fuv_Latn_fuv2`.
 
 ## Alignment with English
 

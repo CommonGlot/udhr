@@ -49,7 +49,7 @@ ohchr_text_layer: "image only"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `acu_Latn_1`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `acu_Latn_1`.
 
 ## Changes to the text
 

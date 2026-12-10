@@ -46,4 +46,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `hnj_Latn_blu`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `hnj_Latn_blu`.

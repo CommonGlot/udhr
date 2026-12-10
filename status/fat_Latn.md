@@ -47,7 +47,7 @@ ohchr_text_layer: "unverified"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `fat_Latn_aka_fante`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `fat_Latn_aka_fante`.
 
 ## Alignment with English
 

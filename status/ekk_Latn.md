@@ -44,4 +44,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `ekk_Latn_est`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `ekk_Latn_est`.

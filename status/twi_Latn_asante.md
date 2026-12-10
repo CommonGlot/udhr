@@ -46,4 +46,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `twi_Latn_aka_asante`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `twi_Latn_aka_asante`.

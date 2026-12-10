@@ -52,7 +52,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `und_Latn` (`iso639-3='und'`), name "(Muzzi)" and BCP 47 `und`; the code, name and tag above are the corrected ones. Why: Southern Tujia (probable). OHCHR's page for this text ('Muzzi', https://searchlibrary.ohchr.org/record/20195) places it in Luxi county, Hunan, with fewer than 2,000 speakers: the area and size of Southern Tujia.
 
-Earlier subset name(s) in cis-lmu/udhr: `und_Latn_021`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `und_Latn_021`.
 
 ## Alignment with English
 

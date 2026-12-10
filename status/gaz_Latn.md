@@ -44,4 +44,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `gaz_Latn_gax`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `gaz_Latn_gax`.

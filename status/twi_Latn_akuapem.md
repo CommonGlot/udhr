@@ -47,4 +47,4 @@ ohchr_text_layer: "unverified"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `twi_Latn_aka_akuapem`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `twi_Latn_aka_akuapem`.

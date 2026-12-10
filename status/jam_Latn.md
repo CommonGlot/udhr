@@ -45,4 +45,4 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `jam_Latn_055`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `jam_Latn_055`.

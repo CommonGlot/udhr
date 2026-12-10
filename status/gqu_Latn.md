@@ -52,4 +52,4 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `und_Latn` (`iso639-3='und'`), name "(Klau)" and BCP 47 `und`; the code, name and tag above are the corrected ones. Why: Qau Gelao. OHCHR's library record of this text ('Klau', https://searchlibrary.ohchr.org/record/20635) gives the alternate names Gelao, Qau, Hakei; Qau is Central Gelao-Qau (gqu), one of the codes ISO 639-3 split the old Gelao (gio) into in 2012.
 
-Earlier subset name(s) in cis-lmu/udhr: `und_Latn_022`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `und_Latn_022`.

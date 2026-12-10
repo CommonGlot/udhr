@@ -50,7 +50,7 @@ ohchr_text_layer: "good"
 
 Relabelled: the collection has code `und_Latn` (`iso639-3='und'`), name "(Mijisa)" and BCP 47 `und`; the code, name and tag above are the corrected ones. Why: Northern Tujia, Baojing dialect (Glottolog baoj1238). OHCHR's page for this text ('Mijisa', https://searchlibrary.ohchr.org/record/19854) names it a Tujia dialect of Baojing county, Hunan, where Northern Tujia is spoken.
 
-Earlier subset name(s) in cis-lmu/udhr: `und_Latn_013`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `und_Latn_013`.
 
 ## Alignment with English
 

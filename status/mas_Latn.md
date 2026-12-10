@@ -45,7 +45,7 @@ ohchr_text_layer: "good"
 
 ## Language code and name
 
-Earlier subset name(s) in cis-lmu/udhr: `mas_Latn_045`.
+Earlier subset name(s) in CommonGlot/udhr_plus: `mas_Latn_045`.
 
 ## Alignment with English
 
