@@ -378,7 +378,9 @@ FLI = "Forum for Language Initiatives (FLI), Islamabad"
 PUB = {FLI: ("FLI", "fli", "2026-12-06")}       # publisher of a translation's own PDF -> (short name, index source, date added)
 TRANSLATOR = {"scl_Arab": "Amir Haider", "khw_Arab": "Farid Ahmad Raza, Booni, Chitral, president of the Mother Tongue "
               "Institute for Education and Research",
-              "efi_Latn": "Eno Blankson Ikpe, into Efik-Ibibio"}       # as printed in the PDF
+              "efi_Latn": "Eno Blankson Ikpe, into Efik-Ibibio",
+              "rji_Deva": "Jiban Raji and Krishna Prasad Raji",
+              "khr_Deva": "Nerius Kullu and Remis Kandulna, St. Xavier's College, Ranchi"}       # as printed in the PDF
 RELAB_DATE = {"efi_Latn": "2026-12-08", "ewo_Latn": "2026-12-08", "tur_Latn_2": "2026-12-11"}      # relabels after the first edition (default 2026-12-05)
 HAND = {"kab_Latn_2": ("2026-12-06", "The collection's file comes from the text layer of the United Nations in Algeria's PDF "
         "(`pdf/kab_Latn_2.2.pdf`), which splits some words and moves or doubles some dots under letters. Each word was "
@@ -435,6 +437,9 @@ HAND.update({
         "choice of education; OHCHR's PDF of another edition, `pdf/lvs_Latn.pdf`, has no 26(3) either); the two items are "
         "joined into 26.i2 and 26.i3 is marked absent. No word is changed. Found by the UDHR+ audit against English.", MOVE[1]),
 })
+ADDED = {k: "2026-12-11" for k in ("vay_Deva", "rji_Deva", "kgg_Deva", "khr_Deva", "mid_Mand")}   # translations added after the first edition (date)
+CONVERTED = {**{k: "Preeti font" for k in ("vay_Deva", "rji_Deva", "kgg_Deva")}, "khr_Deva": "Kruti Dev font",
+             "mid_Mand": "Mandaic font that draws Arabic letters as Mandaic"}  # text layer in a legacy font, converted to Unicode (font name)
 UNVERIFIED = {  # texts made without a reader of the language: every unit marked not aligned, with this note
 }
 SRC_ERR = {   # errors of the print itself, kept: the unit is marked not aligned, with this note (2026-12-11 audit)
@@ -538,6 +543,7 @@ for f in sorted(glob.glob(f"{HF}/data-xml/*.jsonl") + glob.glob(f"{HF}/data-pdf/
     elif not from_xml:
         r0 = pdf_files[0][1] if pdf_files else None
         how = "the PDF's text layer (pdftotext)" if r0 and r0["text_layer"] in ("good", "unverified") and not r0["ocr_file"] else \
+              f"the PDF's text layer, in the legacy {CONVERTED[s]}, converted to Unicode (`pdf/{s}.ocr.txt`)" if s in CONVERTED else \
               f"a transcription of the PDF's page images (`pdf/{s}.ocr.txt`)"
         src += [f"The text is from {how}."]
         if s in notes and notes[s].get("source"): src += [f"Source note: {notes[s]['source']}."]
@@ -647,14 +653,14 @@ for f in sorted(glob.glob(f"{HF}/data-xml/*.jsonl") + glob.glob(f"{HF}/data-pdf/
     if web:
         ev.append((web["added"], f"Article 1 from Omniglot ({web['url']}), its unit and language code: {AUTHOR}."))
     elif not from_xml:                           # what this edition added that the collection does not have
-        ev.append((pub[2] if pub else UNVERIFIED[s][0] if s in UNVERIFIED else "2026-12-05", f"text from {pub[0] if pub else 'OHCHR'}'s PDF{' (transcription of the page images)' if any(r['ocr_file'] for _, r in pdf_files) else ''}, "
+        ev.append((pub[2] if pub else UNVERIFIED[s][0] if s in UNVERIFIED else ADDED.get(s, "2026-12-05"), f"text from {pub[0] if pub else 'OHCHR'}'s PDF{(' (its text layer converted from the ' + CONVERTED[s] + ')') if s in CONVERTED else ' (transcription of the page images)' if any(r['ocr_file'] for _, r in pdf_files) else ''}, "
                                  f"its units and language code: {AUTHOR}."))
     if relab: ev.append((RELAB_DATE.get(s, "2026-12-05"), f"language code, name and tag corrected (see Language code and name): {AUTHOR}."))
     if s in UNVERIFIED: ev.append((UNVERIFIED[s][0], f"text made by machine decipherment of the page images, not verified (see Changes to the text): {AUTHOR}."))
     if s in SRC_ERR: ev.append((SRC_ERR[s][0], f"units checked against English; an error of the source noted (see Changes to the text): {AUTHOR}."))
     if from_xml and changed: ev.append((HAND[s][0] if s in HAND else "2026-12-05", f"text corrected in {len(changed)} units (see Changes to the text): {AUTHOR}."))
     if s in DUP_OF: ev.append(("2026-12-06", f"duplicate `{DUP_OF[s][0]}` removed, its OHCHR PDF moved here: {AUTHOR}."))
-    ev.append((web["added"] if web else UNVERIFIED[s][0] if s in UNVERIFIED else "2026-12-06", "published in UDHR+ by CommonGlot."))
+    ev.append((web["added"] if web else UNVERIFIED[s][0] if s in UNVERIFIED else ADDED.get(s, "2026-12-06"), "published in UDHR+ by CommonGlot."))
     ev = list(dict.fromkeys(ev)); ev.sort(key=lambda x: x[0] or "0", reverse=True)
     seen = False                               # name Eric Muller once: in the oldest entry that has him
     for i in range(len(ev) - 1, -1, -1):

@@ -525,5 +525,118 @@
    7
   ],
   "note": 1
+ },
+ "hayu-wayu": {
+  "lang": "vay_Deva",
+  "path": "hayu.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "धारा\\s*[–\\-(]*\\s*[०-९]|[०-९]\\s*\\(धारा\\)",
+  "ohchr_code": "vay",
+  "numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "replace": [
+   [
+    " (नाक्यू गोत डिसेम्वर",
+    "\n(नाक्यू गोत डिसेम्वर"
+   ]
+  ],
+  "end": "^\\(नाक्यू गोत डिसेम्वर"
+ },
+ "raji": {
+  "lang": "rji_Deva",
+  "path": "raji.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "^धारा\\s",
+  "numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "ohchr_code": "rji",
+  "end": "^(१० डिसेम्बर १९४८|अनु[पव]ादक)"
+ },
+ "kusunda-kusanda": {
+  "lang": "kgg_Deva",
+  "path": "kusunda.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "धारा\\s*[–\\-]?\\s*\\(?\\s*(?P<n>[०-९]{1,2})",
+  "no_title": true,
+  "ohchr_code": "kgg",
+  "preamble_title": true
+ },
+ "kharia": {
+  "lang": "khr_Deva",
+  "path": "kharia.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "^अनुच्छेद\\s*\\((?P<n>\\d{1,2})\\)",
+  "note": 2,
+  "ohchr_code": "khr",
+  "end": "^नेरियुस कुल्लु"
+ },
+ "mandaic": {
+  "lang": "mid_Mand",
+  "dir": "rtl",
+  "path": "mandaic.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "^ࡁࡀࡁࡀ\\s*(?P<n>\\d{1,2})$",
+  "note": 1,
+  "preamble_title": true
  }
 }

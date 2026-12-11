@@ -146,5 +146,25 @@
  "ckb_Arab": {
   "source": "OHCHR's PDF (United Nations Development Programme, Iraq), image only; our transcription of its page images (added 2026-12-06), checked word by word against dots.ocr, dots.mocr and tesseract (Arabic script model): four words follow the readers' agreement. The print leaves out the fourth recital of the preamble (friendly relations between nations), so that row is empty. The footnote on the title (adoption by General Assembly resolution 217 A (III)) is `note.1`",
   "code": "OHCHR's page and file name say Kurmanji (`kur`), but the text is Central Kurdish (Sorani, ISO 639-3 `ckb`) in Arabic script. Letters as in the print, in the common encoding of FLORES-200 and the Sorani Bible: e is `ە` (U+06D5), h is `ه` (U+0647; the Kurdistan Region standard and Wikipedia use `ھ`, U+06BE), word-final k is `ك` (U+0643), read so by every OCR system (the standard is `ک`, U+06A9), Arabic-Indic digits. The Unicode collection's `ckb` file is Kurmanji in Latin script and is not used here"
+ },
+ "vay_Deva": {
+  "code": "OHCHR: Hayu (Wayu)",
+  "source": "text layer in the Preeti font (legacy Devanagari), converted to Unicode with npttf2utf; checked against tesseract (Nepali model) on the page images (word agreement 0.94). Letterhead and footer are images, left out"
+ },
+ "rji_Deva": {
+  "code": "OHCHR: Raji",
+  "source": "text layer in the Preeti font (legacy Devanagari), converted to Unicode with npttf2utf; checked against tesseract (Nepali model) on the page images (word agreement 0.95). The print names the translators Jiban Raji and Krishna Prasad Raji; the adoption note and the credits after article 30 are left out"
+ },
+ "kgg_Deva": {
+  "code": "OHCHR: Kusunda (Kusanda)",
+  "source": "text layer in the Preeti font (legacy Devanagari), converted to Unicode with npttf2utf; checked against tesseract (Nepali model) on the page images (word agreement 0.96). The print has two columns, Nepali (Khas) and Kusunda; only the Kusunda column is used. The Kusunda column has no title of its own"
+ },
+ "khr_Deva": {
+  "code": "OHCHR: Kharia",
+  "source": "text layer in the Kruti Dev font (legacy Devanagari), converted to Unicode with krutidev-unicode; checked against tesseract (Hindi model) on the page images: word agreement 0.70, 0.88 when ऽ, ञ, ङ and nasal signs are folded (the Hindi model misreads these letters of Kharia). The two paragraphs on the adoption of the UDHR before the preamble are `note.1`; the translators' credit after article 30 is left out"
+ },
+ "mid_Mand": {
+  "code": "OHCHR: Mandaic",
+  "source": "text layer with Arabic letters drawn by a Mandaic font, mapped one to one to Unicode Mandaic (ا ب ج د ه و ز ح ط ي ك ل م ن س ع ف ص ق ر ش ت in abjad order to U+0840–U+0855, ى to U+0856); the map was checked against the glyph shapes on the page and against Aramaic words in the text. Paragraphs follow the PDF's text blocks; a full stop that the right-to-left extraction put at the start of a line is moved back to its end, and item numbers are written \"N.\". The motto and \"United Nations\" lines above the title are left out; the preface before the preamble is `note.1`; its footnote on resolution 217 A (III) is left out (its numbers are out of order in the text layer)"
  }
 }

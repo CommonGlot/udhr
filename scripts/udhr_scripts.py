@@ -10,7 +10,7 @@ SCRIPTS = {"Adlm": "Adlam", "Arab": "Arabic", "Armn": "Armenian", "Beng": "Benga
            "Vaii": "Vai", "Yiii": "Yi"}
 SCRIPTS.update({"Avst": "Avestan", "Bali": "Balinese", "Bamu": "Bamum", "Bhks": "Bhaiksuki", "Bugi": "Buginese", "Copt": "Coptic",
                 "Dogr": "Dogra", "Geok": "Georgian (Khutsuri)", "Glag": "Glagolitic", "Goth": "Gothic",
-                "Hmng": "Pahawh Hmong", "Hmnp": "Nyiakeng Puachue Hmong", "Mtei": "Meitei Mayek", "Newa": "Newa",
+                "Hmng": "Pahawh Hmong", "Hmnp": "Nyiakeng Puachue Hmong", "Mand": "Mandaic", "Mtei": "Meitei Mayek", "Newa": "Newa",
                 "Nkoo": "N'Ko", "Orya": "Odia", "Osma": "Osmanya", "Phnx": "Phoenician", "Rohg": "Hanifi Rohingya",
                 "Runr": "Runic", "Shaw": "Shavian", "Sund": "Sundanese", "Sylo": "Syloti Nagri", "Wcho": "Wancho"})  # Omniglot, 2026-12-11
 SCRIPTS = dict(sorted(SCRIPTS.items()))

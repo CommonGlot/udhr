@@ -2,10 +2,10 @@
 
 The most complete parallel text collection of the Universal Declaration of Human Rights (UDHR).
 
-- 680 translations.
-- 562 languages, 55 scripts.
+- 685 translations.
+- 567 languages, 56 scripts.
 - 531 translations from the Unicode UDHR collection (unicode.org/udhr).
-- 60 translations from the PDFs of the UN Office of the High Commissioner for Human Rights (OHCHR).
+- 65 translations from the PDFs of the UN Office of the High Commissioner for Human Rights (OHCHR).
 - 6 translations from the PDFs of the Forum for Language Initiatives (FLI), Islamabad.
 - 83 texts of Article 1 only, from Omniglot (omniglot.com/udhr), for languages and scripts the other sources lack.
 - Texts are checked against OHCHR's PDFs. Errors are corrected.
