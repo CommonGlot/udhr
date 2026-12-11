@@ -1,90 +1,93 @@
-{"unit": "title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "preamble.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "preamble.recital.1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "preamble.recital.2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "preamble.recital.3", "text": null, "issue": "absent", "aligned": false}
-{"unit": "preamble.recital.4", "text": null, "issue": "absent", "aligned": false}
-{"unit": "preamble.recital.5", "text": null, "issue": "absent", "aligned": false}
-{"unit": "preamble.recital.6", "text": null, "issue": "absent", "aligned": false}
-{"unit": "preamble.recital.7", "text": null, "issue": "absent", "aligned": false}
-{"unit": "preamble.proclamation", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.1.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.1.p1", "text": "ဟီၣၲခိၣချၢ ပှၤကိးဂၤဒဲး အိၣၲဖဲျၣၲထီၣၲသဘ့ျဒီး ဒ်သိးသိးလၢ အသူးအသ့ၣ်ဒီး အခွဲးအယၥၲတဖၣၲလီၤႋ အဝဲသ့ၣ် ဘၣၲတၢၲဟ့ၣၲသါ အီၤ လတၢၲကူၣၲသ့သးဆးဒီး သးလၢအနီၤဖး တၢၲဂ့ၤဒီးတၢၲအၢအ ဆၢန့ၣၲလီၤႉ အဃိႇ တဂၤဒီးတဂၤ ြကၢးရ့လိၥၲမၣၲ လိၥၲအသး လၢ ဒီပုၢၲဝဲၢၲအသူၣၲအသးန့ၣၲလီၤႉ", "issue": null, "aligned": true}
-{"unit": "article.2.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.2.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.2.p2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.3.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.3.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.4.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.4.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.5.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.5.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.6.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.6.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.7.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.7.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.8.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.8.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.9.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.9.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.10.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.10.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.11.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.11.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.11.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.12.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.12.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.13.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.13.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.13.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.14.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.14.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.14.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.15.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.15.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.15.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.16.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.16.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.16.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.16.i3", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.17.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.17.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.17.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.18.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.18.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.19.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.19.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.20.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.20.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.20.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.21.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.21.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.21.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.21.i3", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.22.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.22.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.23.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.23.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.23.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.23.i3", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.23.i4", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.24.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.24.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.25.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.25.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.25.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.26.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.26.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.26.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.26.i3", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.27.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.27.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.27.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.28.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.28.p1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.29.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.29.i1", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.29.i2", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.29.i3", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.30.title", "text": null, "issue": "absent", "aligned": false}
-{"unit": "article.30.p1", "text": null, "issue": "absent", "aligned": false}
+{"unit": "title", "text": "ဟီၣ်ခိၣ်ဒီဘ့ၣ်အတၢ်ဘိးဘၣ်သ့ၣ်ညါ ဘၣ်ဃးဒီး “ပှၤအခွဲးအယၥ်”", "issue": null, "aligned": true}
+{"unit": "preamble.title", "text": "တၢ်ကတိၤလၢညါ", "issue": null, "aligned": true}
+{"unit": "preamble.recital.1", "text": "တၢ်တိၥ်နီၣ်ပၥ်ကဲ ပှၤဟီၣ်ခိၣ်ဖိကိးဂၤဒဲး အသူးအသ့ၣ် အတၢ် န့ၢ်သါဒီး တၢ်တီတၢ်လိၤ လၢအတၢ်ဒိးန့ၢ် အခွဲးအယၥ်တဖၣ်န့ၣ် မ့ၢ်တၢ်အခီၣ်ထံး လၢတၢ်တီတၢ်လိၤ, တၢ်သဘျ့ဒီး တၢ်မုၥ်တၢ်ခုၣ် လၢဟီၣ်ခိၣ်ချၢအံၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "preamble.recital.2", "text": "တၢ်ကွၢ်ကပၥ်ဒီး ဆိကမိၣ်ဆံး ပှၤအဂၤတဖၣ်အခွဲးအယၣ်န့ၣ် ဒုးကဲ ထီၣ်တၢ်မၤဆူၣ်မၤစီး လၢအမၤဘၣ်ဒိ, မၤသးအုး ပှၤဟီၣ်ခိၣ်ဖိ ကိးဂၤဒဲး အသူၣ်အသးန့ၣ်လီၤ. ဒီးတၢ်ကဲထီၣ်လၢ ဟီၣ်ခိၣ်ဖိကိးဂၤ ဒဲးသး အိၣ်ဒိးန့ၢ်ဘၣ် တၢ်သဘျ့လၢ တၢ်စံးတၢ်ကတိၤဒီး တၢ်စူၢ် တၢ်နၥ် စ့ၢ်ကီးဒီး တၢ်သဘျ့လၢကပူၤဖျဲးဒီး တၢ်ပျံၤတၢ်ဖုး, တၢ်ဘၣ် ယိၣ်ဘၣ်ဘှီဒီး တၢ်လိၣ်ဘၣ် အဲၣ်ဒိးတဖၣ်န့ၣ် ဘၣ်တၢ်ဘိးဘၣ် သ့ၣ်ညါ တဲဖျါထီၣ်အီၤ ဒ်အမ့ၢ် ပှၤဟီၣ်ခိၣ်ဖိခဲလၢၥ် အတၢ်အဲၣ်ဒိး အဒိၣ်အထီကတၢၢ်လံန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "preamble.recital.3", "text": "တၢ်အရ့ဒိၣ်လၢ ဒ်သိးတၢ်မၤဆူၣ်မၤစီး လၢပှၤကပူထီၣ်လီထီၣ်တၢ် ဒ်တၢ်မၤလၢခံကတၢၢ်အသိး သုတကဲထီၣ်အသး ထီဒါတၢ်ပၢ တၢ် ပြးအအၢလၢ ဆိီၣ်ဘံၣ်ဆီၣ်ဘၢတၢ်အဃိ ပှၤအခွဲးအယၥ်တဖၣ် ကဘၣ်တၢ်ကဟုကယၥ်က့ၤအီၤ လၢတၢ်သိၣ်တၢ်သီ အဖီလၥ်န့ၣ် လီၤ.", "issue": null, "aligned": true}
+{"unit": "preamble.recital.4", "text": "တၢ်အရ့ဒိၣ်စ့ၢ်ကီးလၢ တၢ်ကမၤဂ့ၤထီၣ်အါထီၣ် တၢ်ရ့လိၥ်မုၣ်လိၥ် လၢထံကီၢ်တဖၣ်အဘၢၣ်စၢၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "preamble.recital.5", "text": "ဟီၣ်ခိၣ်ထံကီၢ်တၢ်စၢဖှိၣ်ကရၢဖိတဖၣ် ပၥ်ဂၢၢ်ပၥ်ကျၢၤကဒီး အတၢ် စူၢ်တၢ်နၥ်လၢ ပှၤအခွဲးအယၥ် အခီၣ်ထံးတဖၣ် ဒီးလၢပှၤတဂၤ အသူးအသ့ၣ် အလုၢ်အပၠၤဒီး တၢ်ပှဲၤသိးသိး လၢတၢ်အခွဲးအယၣ် လၢပိၥ်မုၣ်ဒီးပိၥ်ခွါ, ဒီးပၥ်လီၤလံ အသးလၢ ကမၤဒိၣ်ထီၣ်ထီထီၣ် တၢ်အိၣ်မူ လၢကလဲၤထီၣ်ဆူညါဒီး ကမၤဂ့ၤဒိၣ်ထီၣ် သးသမူ အတီၤ ဖဲတၢ်သဘျ့လၢ အဒိၣ်ထီၣ်အါထီၣ်ဝဲန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "preamble.recital.6", "text": "ထံကီၢ်ကရၢဖိတဖၣ် အၢၣ်လီၤအီလီၤအသးစုၥ်စုၥ် လၢကမၤသကိး တၢ်ဒီး ထံကီၢ်ဖှိၣ်ကရၢမိၢ်ပှၢ် လၢကမၤန့ၢ် တၢ်လဲၤထီၣ်လဲၤထီ လၢ ဟီၣ်ခိၣ်ဒီဘ့ၣ်အတၢ်ပၥ်ကဲ ဒီးတိၥ်နီၣ်မၤထွဲဘၣ်ဃး ပှၤအခွဲးအယၥ် ဒီးတၢ်သဘျ့အခီၣ်ထံး တဖၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "preamble.recital.7", "text": "တၢ်သ့ၣ်ညါနၢ်ပၢၢ် ဒ်သိးသိးလၢ ပှၤကိးဂၤ တၢ်အခွဲးအယၥ်ဒီး တၢ် သဘျ့တဖၣ်အံၤန့ၣ် မ့ၢ်အရ့ဒိၣ်ကတၢၢ် လၢကမၤလၢပှဲၤ တၢ်အၢၣ် လီၤတဖၣ်အံၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "preamble.proclamation", "text": "ကရၢမိၢ်ပှၢ်အတၢ်အိၣ်ဖှိၣ် တၢ်ဒုးသ့ၣ်ညါ ဟီၣ်ခိၣ်ဒီဘ့ၣ်အတၢ်ဘိးဘၣ်သ့ၣ်ညါ ဘၣ်ဃး “ပှၤအခွဲးအယၥ်” အံၤ မ့ၢ်တၢ်တမံၤလၢ ပှၤကိးဂၤဒဲး လၢထံကီၢ် ကိးဘ့ၣ်ဒဲး အတၢ်ကျဲးစၢး အဃိသတးဒီး ပှၤတဂၤဒၣ်ဝဲမ့ၢ်ဂ့ၤ, ကရၢကရိတဖၣ်မ့ၢ်ဂ့ၤ, ကပၥ် အီၤထီဘိလၢ အသးကံၥ်ပူၤဒီး ကျဲးစၢး သိၣ်လိမၤနၢ်ပၢၢ်အီၤ တုၤပှၤ ကိးဂၤ ကသ့ပၥ်ကဲတၢ်အခွဲးအယၥ် ဒီးတၢ်သဘျ့တဖၣ်အံၤလီၤ. တကးဘၣ်, ခီဖျိ တၢ်သုးတၢ်ကျဲၤလၢ အထံအကီၢ်ဒၣ်ဝဲမ့ၢ်ဂ့ၤ, လၢ ထံကီၢ်အဂၤတဖၣ်မ့ၢ်ဂ့ၤ, ပှၤကိးဂၤဒဲး ကအၢၣ်လီၤတူၢ်လိၥ်ဒီး လူၤပိၥ် မၤထွဲအီၤ လၢကရၢဖိထံကီၢ်တဖၣ်အကျါမ့ၢ်ဂ့ၤ, လၢပှၤတဖၣ်လၢ အတၢ်ပၢအဖီလၥ် စ့ၢ်ကီးန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.1.title", "text": "နီၢ်ဂံၢ် (၁)", "issue": null, "aligned": true}
+{"unit": "article.1.p1", "text": "ဟီၣ်ခိၣ်ချၢ ပှၤကိးဂၤဒဲး အိၣ်ဖျဲၣ်ထီၣ်သဘျ့ဒီး ဒ်သိးသိးလၢ အသူးအသ့ၣ်ဒီး အခွဲးအယၥ်တဖၣ်လီၤ. အဝဲသ့ၣ် ဘၣ်တၢ်ဟ့ၣ်သါ အီၤ လၢတၢ်ကူၣ်သ့သးဆးဒီး သးလၢအနီၤဖး တၢ်ဂ့ၤဒီးတၢ်အၢအ ဆၢန့ၣ်လီၤ. အဃိ, တဂၤဒီးတဂၤ ကြၢးရ့လိၥ်မုၣ် လိၥ်အသး လၢ ဒီပုၢ်ဝဲၢ်အသူၣ်အသးန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.2.title", "text": "နီၢ်ဂံၢ် (၂)", "issue": null, "aligned": true}
+{"unit": "article.2.p1", "text": "ပှၤကိးဂၤ ကြၢးန့ၢ်ဘၣ် တၢ်အခွဲးအယၥ်တဖၣ်ဒီး တၢ်သဘျ့ ခဲလၢၥ် လၢအဘၣ်တၢ်ကွဲးဖျါလီၤအီၤ လၢတၢ်ဘိးဘၣ်သ့ၣ်ညါအံၤ တအိၣ်ဒီး တၢ်ပၥ်လီၤဆီ တမံၤဂ့ၤတမံၤဂ့ၤ ဒ်ပှၤကလုၥ်, အဖံးအ ညၣ်အလွဲၢ်ယပိၥ်မုၣ်ဒီး ပိၥ်ခွါ, တၢ်ကတိၤ, တၢ်ဘူၣ်တၢ်ဘါ, ထံဂ့ၢ် ကီၢ်ဂ့ၢ်, တၢ်ဆိကမိၣ်အတၢ်ထံၣ် တၢ်နၥ်တဖၣ်, တၢ်လီၤစၢၤလီၤ သွဲၣ်, တၢ်ထူးတၢ်တီၤ, တၢ်အိၣ်ဖျဲၣ်ထီၣ်ဒီး တၢ်အတီၤဖုၣ်ထီအဂ့ၤ တဖၣ်အဃိန့ၣ်လီၤ.", "issue": null, "aligned": false}
+{"unit": "article.3.title", "text": "နီၢ်ဂံၢ် (၃)", "issue": null, "aligned": true}
+{"unit": "article.3.p1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ်လၢ ကအိၣ်မူအိၣ်သဘျ့ဒီး တၢ် အုၣ်ခီၣ်သးလၢ အနီၢ်ခိနီၢ်ကစၢ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.4.title", "text": "နီၢ်ဂံၢ် (၄)", "issue": null, "aligned": true}
+{"unit": "article.4.p1", "text": "ပှၤတဂၤလၢ်လၢ် တဘၣ်တၢ်ဖီၣ်ဃးအီၤ ဒ်ကုၢ်ဒီး မၢကဲကုၢ် ကဲပှၤအီၤဘၣ်. ကုၢ်ဒီးတၢ်ဆါတၢ်ပၠၤကုၢ် တၢ်မၤလၢကျဲတဘိဂ့ၤ တဘိဂ့ၤန့ၣ် ဘၣ်တၢ်တြီ ဃၥ်အီၤလီၤ.", "issue": null, "aligned": true}
+{"unit": "article.5.title", "text": "နီၢ်ဂံၢ် (၅)", "issue": null, "aligned": true}
+{"unit": "article.5.p1", "text": "ပှၤတဂၤလၢ်လၢ် တဘၣ်တၢ်ဒုးတူၢ်အီၤ တၢ်မၤဆူးမၤဆါ တၢ် ဂၥ်သွံၣ်ဂၥ်စီၤ လၢတၢ်သးကညီၤ တအိၣ်ဘၣ်အပူၤ မ့တမ့ၢ် လၢအ တကြၢးလၢ ပှၤကညီ မ့တမ့ၢ် တၢ်မၤလၢအမၤဟးဂီၤ တၢ်လၤကပီၤ မ့တမ့ၢ် တၢ်စံၣ်ညီၣ်သိၣ်ဃီၣ်ဘၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.6.title", "text": "နီၢ်ဂံၢ် (၆)", "issue": null, "aligned": true}
+{"unit": "article.6.p1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် လၢတၢ်ကသ့ၣ်ညါ ပၥ်ကဲအီၤ လၢတၢ်လီၢ်ကိးပူၤဒဲး လၢတၢ်သိၣ် တၢ် သီအမဲၥ်ညါန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.7.title", "text": "နီၢ်ဂံၢ် (၇)", "issue": null, "aligned": true}
+{"unit": "article.7.p1", "text": "ပှၤကိးဂၤ မ့ၢ်တၢ်ဒ်သိးသိး လၢတၢ်သိၣ်တၢ်သီအ မဲၥ်ညါဒီး ကြၢးန့ၢ်ဘၣ် တၢ်ဒ်သိးသိး လၢတၢ်သိၣ် တၢ်သီအတၢ်ကဟုကယၥ် လၢတၢ်ကွၢ်မဲၥ်ဒီး တၢ်မၤလီၤဆီ တအိၣ်ဘၣ်အပူၤန့ၣ်လီၤ. ပှၤကိးဂၤ ကြၢးဒိးန့ၢ် တၢ်ကဟုကယၣ် ဒ်သိးသိး ထီဒါတၢ်နီၤဖးဒီး တၢ်ကွၢ် မဲၥ်လၢအလုၢ်သ့ၣ်ခါပတၥ် တၢ်ဘိးဘၣ်သ့ၣ်ညါအံၤဒီး ထီဒါ တၢ်မၤ သဆၣ်ထီၣ် ပှၤအခံလၢ ကမၤနီၤဖးကွၢ်မဲၥ်တၢ်အဂီၢ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.8.title", "text": "နီၢ်ဂံၢ် (၈)", "issue": null, "aligned": true}
+{"unit": "article.8.p1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် လၢကဒိးန့ၢ် ထံကီၢ် စံၣ်ညီၣ် ကွီၢ်တဖၣ် လၢအအိၣ်ဒီး စိကမီၤလၢ ကစံၣ်ညီၣ်တီလိၤအီၤ ဖဲတၢ် လုၢ်သ့ၣ်ခါပတၥ် တၢ်အခွဲးအယၥ်အခီၣ်ထံးတဖၣ် လၢအဘၣ်တၢ် ဟ့ၣ်အီၤ လၢထံကီၢ်တၢ်ဘျၢဒီးတၢ်သိၣ်တၢ်သီန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.9.title", "text": "နီၢ်ဂံၢ် (၉)", "issue": null, "aligned": true}
+{"unit": "article.9.p1", "text": "ပှၤတဂၤလၢ်လၢ် လၢတၢ်သိၣ်တၢ်သီ တအိၣ်ဘၣ်အပူၤ ဘၣ် တၢ်ဖီၣ်ဃၥ်အီၤ ဒုးဃၥ်ဒီး ဟီထီၣ်ကွံၥ်အီၤ လၢထံကီၢ်ပူၤ တသ့ဘၣ်.", "issue": null, "aligned": true}
+{"unit": "article.10.title", "text": "နီၢ်ဂံၢ် (၁၀)", "issue": null, "aligned": true}
+{"unit": "article.10.p1", "text": "ပှၤကိးဂၤ ကြၢးဒိးန့ၢ်တၢ် ဒ်သိးသိးဒီး တၢ်အကြၢးအဘၣ်လၢ တၢ်စံၣ်ညီၣ်အဂီၢ် လၢကမျၢၢ် အမဲၥ်ညါ ဖဲစံၣ်ညီၣ်ကွီၢ်တဖၣ် အိၣ်ဒီး တၢ်သဘျ့လၢ တကွၢ်တခီတၢ်ဒီးကဃုသ့ၣ်ညါ အတၢ်ခွဲးတၢ်ယၥ်ဒီး အမူဒါတဖၣ်ဒီးတၢ်ကမၣ် မ့ၢ်အိၣ်တမံၤမံၤ လၢအဖီခိၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.11.title", "text": "နီၢ်ဂံၢ် (၁၁)", "issue": null, "aligned": true}
+{"unit": "article.11.i1", "text": "ပှၤတဂၤဂၤ လၢအဘၣ်တၢ်လိၥ်ကွီၢ်အီၤ လၢတကမၣ်န့ၣ် အိၣ်ဒီးအခွဲးအယၣ်လၢ တၢ်ကဆိကမိၣ်အီၤ ဒ်အတၢ်ကမၣ် တအိၣ် တုၤလီၤတစုလၢ တၢ်မၤကွၢ် လၢအနဲၣ်ဖျါ အတၢ်ကမၣ် ဒ်တၢ်သိၣ် တၢ်သီအသိး အိၣ်ဝဲဖဲတၢ်သမံသမိးအီၤ လၢကမျၢၢ်အမဲၥ်ညါလၢ အိၣ်ဝဲဒီး တၢ်အုၣ်ခီၣ် လၢအလိၣ်တဖၣ်လၢ အတၢ်တြီဆၢအဂီၢ်န့ၣ် လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.11.i2", "text": "ပှၤတဂၤလၢ်လၢ် တဘၣ်တၢ်ပၥ်အီၤ လၢအိၣ်ဒီး တၢ်ကမၣ် လၢအဘၣ်ဃး တၢ်တမံၤလၢ အမၤဝဲမ့ၢ်ဂ့ၤ, လၢအပၥ်လၥ် ကွံၢ်အီၤ မ့ၢ်ဂ့ၤ, လၢတလၢပှဲၤလၢ ကကဲထီၣ်ဒံး တၢ်ကမၣ်လၢ ထံကီၢ် အတၢ်သိၣ်တၢ်သီမ့ၢ်ဂ့ၤ, လၢဟီၣ်ခိၣ်ဒီဘ့ၣ် အတၢ်သိၣ်တၢ်သီမ့ၢ် ဂ့ၤ, အဆၢကတီၢ် ဖဲအမၤ ကမၣ်တၢ်အခါလီၤ. တၢ်တဘၣ် ပၥ်လီၤ တၢ်စံၣ်ညီၣ် တၢ်ကမၣ်လၢအလိၤ ဃၢန့ၢ်ဒံး တၢ်ကမၣ်လၢ ဘၣ်တၢ် ဟ့ၣ်အီၤသ့ ဖဲဆၢကတီၢ် လၢတၢ်ကမၣ် မၤဝဲအခါန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.12.title", "text": "နီၢ်ဂံၢ် (၁၂)", "issue": null, "aligned": true}
+{"unit": "article.12.p1", "text": "ပှၤတဂၤလၢ်လၢ် တကြၢးဒိးန့ၢ် တၢ်မၤတံၥ်တၥ် လၢအတၢ် အိၣ်သဘျ့, အဒူၣ်အထၢ, အဟံၣ်အဃီ ဒီးအတၢ်ကွဲးလိၥ်သးတဖၣ် စ့ၢ်ကီး လၢကမၤဟးဂီၤ အသူးအသ့ၣ်, အလၤကပီၤဒီး အတၢ်မံၤဟူ သၣ်ဖျါတဖၣ် လၢတၢ်သိၣ်တၢ်သီ တအိၣ်ဘၣ်အပူၤန့ၣ်လီၤ. ပှၤကိး ဂၤ အိၣ်ဒီး အခွဲးအယၥ် လၢတၢ်ကဃုကယၥ်အီၤ လၢတၢ်သိၣ် တၢ်သီ ထီဒါတၢ်မၤတံၥ်တၥ်တဖၣ်အံၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.13.title", "text": "နီၢ်ဂံၢ် (၁၃)", "issue": null, "aligned": true}
+{"unit": "article.13.i1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် လၢတၢ်သဘျ့ လၢတၢ်လဲၤ တၢ် က့ၤ တၢ်အိၣ်တၢ်ဆိးအလီၢ်လၢကီၢ်ဆၢအပူၤ လၢထံကီၢ်ကိး ဘ့ၣ်ဒဲး န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.13.i2", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် လၢကဟးထီၣ်ကွံၥ် လၢထံကီၢ် တဘ့ၣ်လၢ်လၢ် ဃုၥ်ဒီး အထံအကီၢ်ဒၣ်ဝဲဒီး ဟဲက့ၤကဒါက့ၤ ဆူ အထံအကီၢ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.14.title", "text": "နီၢ်ဂံၢ် (၁၄)", "issue": null, "aligned": true}
+{"unit": "article.14.i1", "text": "ပှၤကိးဂၤဒဲး အိၣ်ဒီးအခွဲးအယၥ် လၢကဃုဒီး ဒိးန့ၢ် ထံဂၤ ကီၢ်ဂၤ အတၢ်အိၣ်တဒၢ လၢတၢ်မၤဖှီၣ်မၤယၣ်တဖၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.14.i2", "text": "တၢ်အခွဲးအယၥ်တဖၣ်အံၤ ဘၣ်တၢ် ပတံထီၣ်အီၤ တန့ၢ် ဘၣ် ဃးဒီး တၢ်မၤအၢမၤနးလၢ အကဲထီၣ် အသးနီၢ်နီၢ် လၢအတဘၣ် ဃးဒီး ထံဂ့ၢ်ကီၢ်ဂ့ၢ် တၢ်သရူးကမၣ်တဖၣ်ဒီး တၢ်ဖံးတၢ်မၤလၢ အထီဒါလိၥ်အသးဒီး ဟီၣ်ခိၣ်ဒီဘ့ၣ် ထံကီၢ်တဖၣ်အ တၢ်သိၣ်တၢ် သီတဖၣ်ဒီး အတၢ်ကွၢ်စိတဖၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.15.title", "text": "နီၢ်ဂံၢ် (၁၅)", "issue": null, "aligned": true}
+{"unit": "article.15.i1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ်လၢကဟံးန့ၢ် ထံကီၢ် တဘ့ၣ်ဘ့ၣ် အပှၤ ထံဖိကီၢ်ဖိလီၤ.", "issue": null, "aligned": true}
+{"unit": "article.15.i2", "text": "ပှၤတဂၤလၢ်လၢ် ဖဲတၢ်သိၣ်တၢ်သီ မ့ၢ်တအိၣ်ဘၣ်န့ၣ် တၢ်ဟံး န့ၢ်ကွံၥ် ထံဖိကီၢ်ဖိ အတၢ်န့ၢ်ဘၣ်လၢအီၤ တသ့ဘၣ်အမဲၥ်ညါ ဂ့ၢ်လိၥ်ကွံၥ် တၢ်အခွဲးအယၥ် လၢဆီၣ်တလဲကွံၥ် ထံဖိကီၢ်ဖိ အတၢ် န့ၢ်ဘၣ် တသ့ဘၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.16.title", "text": "နီၢ်ဂံၢ် (၁၆)", "issue": null, "aligned": true}
+{"unit": "article.16.i1", "text": "ပိၥ်မုၣ်ဒီးပိၥ်ခွါ လၢအသးပှဲၤထီၣ်လံတဖၣ် အိၣ်ဒီးအခွဲးအယၣ် လၢကဒိးတ့ဒိးဖျီ အသးဒီး သူၣ်ထီၣ်ဟံၣ်ဖိဃီဖိ ဖဲတၢ်တြီဃၥ် တအိၣ် ခီဖျိလၢအပှၤကလုၥ်, ထံဖိကီၢ်ဖိအဃိဒီး လၢတၢ်ဘူၣ်တၢ် ဘါအဃိဘၣ်န့ၣ်လီၤ. အဝဲသ့ၣ်တဖၣ် ကြၢးန့ၢ်ဘၣ် တၢ်ဒ်သိးသိး လၢ အခွဲးအယၥ် ဖဲအအိၣ်လၢတၢ်တ့တၢ်ဖျီ ဒ်နီၢ်ဒီမိဝၤအသိး ဒီးဖဲ တၢ်လီၤဖးကွံၥ်အခါန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.16.i2", "text": "ပိၥ်မုၣ်ဒီးပိၥ်ခွါ လၢအသးအိၣ် ဒိးတ့ဒိး ဖျီအသးတဖၣ်န့ၣ် ကဘၣ်မ့ၢ်ဝဲဒၣ်လၢ အသးအတၢ်အၢၣ်လီၤ လၢလၢပှဲၤပှဲၤ လၢတၢ် သဘျ့အပူၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.16.i3", "text": "ဒူၣ်ဖိထၢဖိမ့ၢ် န့ဆၢၣ်အလုၢ်အလၢ်ဒီး တၢ်အခီၣ်ထံး လၢကရူၢ် ဖိလၢ တၢ်ရ့လိၥ်မုၣ်လိၥ်ကရၢ တဖၣ်အဃိ ကြၢးန့ၢ်ဘၣ် တၢ်ဒီသဒၢ လၢကရၢကရိဒီးထံကီၢ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.17.title", "text": "နီၢ်ဂံၢ် (၁၇)", "issue": null, "aligned": true}
+{"unit": "article.17.i1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၣ် လၢကန့ၢ်ပၢဘၣ် အတၢ်စုလီၢ် ဟီၣ်ခိၣ် ထဲတဂၤဧိၤမ့ၢ်ဂ့ၤ, လၢတၢ်ပၥ်ဖှိၣ်အသးဒီး ပှၤဂၤတဖၣ် စ့ၢ်ကီးန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.17.i2", "text": "ပှၤတဂၤလၢ်လၢ် အတၢ်စုလီၢ်ဟီၣ်ခိၣ် တဘၣ်တၢ်ဟံးန့ၢ်ကွံၥ် လၢအီၤ လၢတၢ်သိၣ်တၢ်သီ တအိၣ်ဘၣ်အပူၤဘၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.18.title", "text": "နီၢ်ဂံၢ် (၁၈)", "issue": null, "aligned": true}
+{"unit": "article.18.p1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် လၢကအိၣ်ဒီး တၢ်သဘျ့လၢ တၢ်ဆိကမိၣ်ဒီး တၢ်နီၤဖး တၢ်ဂ့ၤဒီးတၢ်အၢအဆၢဒီး တၢ်ဘူၣ်တၢ် ဘါန့ၣ်လီၤ. အိၣ်စ့ၢ်ကီးဒီး တၢ်သဘျ့ လၢကလဲလိၥ်ကွံၥ် အတၢ်ဘူၣ် တၢ်ဘါဒီး အတၢ်စူၢ်တၢ်နၥ် ထဲတဂၤမ့ၢ်ဂ့ၤ, တပူၤဃီဒီးပှၤအဂၤ တဖၣ်မ့ၢ်ဂ့ၤ လၢပှၤအါဂၤအမဲၥ်ညါမ့ၢ်ဂ့ၤ, ထဲတဂၤဒၣ်ဝဲမ့ၢ်ဂ့ၤ န့ၣ် လီၤ. ကပၥ်ဖျါထီၣ်စ့ၢ်ကီး အတၢ်ဘူၣ်တၢ်ဘါ, အတၢ်စူၢ်တၢ်နၥ် လၢတၢ်သိၣ်လိ, တၢ်မၤလၢတၢ်ဘူၣ်တၢ်ဘါဒီး တၢ်တိၥ်နီၣ်ဖံးဃၣ် တဖၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.19.title", "text": "နီၢ်ဂံၢ် (၁၉)", "issue": null, "aligned": true}
+{"unit": "article.19.p1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် လၢတၢ်သဘျ့လၢ တၢ်နၥ်လၢ အသသးဒီး တၢ်တဲဖျါထီၣ်အသး တၢ်ဆိကမိၣ်တဖၣ်လီၤ. တၢ်အခွဲး အယၥ်တဖၣ်အံၤ ပၥ်ဃုၥ်ဒီး တၢ်ဟံးဃၥ်အတၢ်နၥ် လၢတၢ်မၤ တံၥ်တၥ် တအိၣ်ဒီးတၢ်ဃ့န့ၢ်ဒီး ဒိးန့ၢ်ဘၣ် ဒီးရၤလီၤ တၢ်သ့ၣ်ညါ နၢ်ပၢၤ တၢ်ဂ့ၢ်တၢ်ကျိၤ တၢ်ကစီၣ်တဖၣ် ခီဖျိ တၢ်ဘၢၣ်စၢၤ ကျဲတ ဘိဘိ လၢအဆၢတအိၣ်ဘၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.20.title", "text": "နီၢ်ဂံၢ် (၂၀)", "issue": null, "aligned": true}
+{"unit": "article.20.i1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ်လၢ ကစုရိအိၣ်ဖှိၣ်လိၥ်အသးလၢ တၢ်မုၥ်တၢ်ခုၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.20.i2", "text": "ပှၤတဂၤလၢ်လၢ် တဘၣ်တၢ်မၤဆူၣ်အီၤ လၢကၠုၥ်လီၤ လၢ ကရၢကရိတခါခါအပူၤဘၣ်.", "issue": null, "aligned": true}
+{"unit": "article.21.title", "text": "နီၢ်ဂံၢ် (၂၁)", "issue": null, "aligned": true}
+{"unit": "article.21.i1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် လၢကၠုၥ်လီၤမၤတၢ် လၢထံကီၢ် ပဒိၣ်ပပှၢ် အတၢ်ဖံးတၢ်မၤအပူၤ လၢအနီၢ်ကစၢ်ဒၣ်ဝဲမ့ၢ်ဂ့ၤ, ခီဖျိ ခၢၣ်စးလၢ အဘၣ်တၢ်ဃုထၢအီၤလၢ တၢ်သဘျ့အပူၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.21.i2", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် ဒ်သိးသိး လၢကမၤန့ၢ် ကမျၢၢ် အတၢ်မၤစၢၤ လၢထံကီၢ်အပူၤလီၤ.", "issue": null, "aligned": true}
+{"unit": "article.21.i3", "text": "ကမျၢၢ်အတၢ်အဲၣ်ဒိး ကဘၣ်မ့ၢ်တၢ်အခီၣ်ထံးခီၣ်ဘိ လၢပဒိၣ် ပပှၢ်တဖၣ် အစိကမီၤလီၤ. ကမျၢၢ်အတၢ်အဲၣ်ဒိးတဖၣ်အံၤ ကဘၣ် ပၥ်ဖျါထီၣ်အီၤ လၢအဆၢကတီၢ်ဒၣ်ဝဲ ခီဖျိတၢ်ဃုထၢထီၣ်လၢ အမ့ၢ် အတီ လၢပှၤကိးဂၤ လၢလီၢ်ကိးပူၤဒဲး အိၣ်ဒီးတၢ်ဒ်သိးသိးဒီး ကဘၣ် ဟ့ၣ် တၢ်ဖးလၢခူသူၣ်အပူၤ မ့တမ့ၢ် လၢတၢ်ဖံးတၢ်မၤအကျဲတမံၤမံၤ လၢအအိၣ်ဒီး တၢ်သဘျ့န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.22.title", "text": "နီၢ်ဂံၢ် (၁၂", "issue": null, "aligned": true}
+{"unit": "article.22.p1", "text": "ပှၤကိးဂၤ ဒ်အမ့ၢ်ဟီၣ်ခိၣ်ဖိ အဒူၣ်အထၢတဂၤအသိး အိၣ်ဒီး အခွဲးအယၣ် လၢကန့ၢ်ဘၣ် တၢ်ရ့လိၥ်အတၢ်ဘုၣ်ခီၣ်ကွၢ်ကဒါက့ၤ ဒီးမၤလၢပှဲၤထီၣ် အတၢ်လိၣ်ဒီးအီၤတဖၣ် ခီဖျိ ထံကီၢ်အတၢ် ဂုၢ်ကျဲး စၢးဃုၥ်ဒီး ထံကီၢ်အါဘ့ၣ် အတၢ်မၤစၢၤ ဒ်တၢ်ကူၣ်တၢ်ဖးဒီး တၢ်စု လီၢ်ခီၣ်ခိၣ် အိၣ်ဝဲအသိး ဒီး တၢ်ရ့လိၥ်မုၥ်လိၥ်ဒီး တၢ်ဆဲးတၢ်လၤ အခွဲးအယၣ်တဖၣ်", "issue": null, "aligned": false}
+{"unit": "article.22.p2", "text": "မ့ၢ်တၢ်လၢ", "issue": null, "aligned": false}
+{"unit": "article.22.p3", "text": "တအိၣ်တသ့", "issue": null, "aligned": false}
+{"unit": "article.22.p4", "text": "လိၣ်ဘၣ်ဝဲ", "issue": null, "aligned": false}
+{"unit": "article.22.p5", "text": "လၢတၢ်ပၥ်ကဲက့ၤ အနီၢ်ကစၢ်ဒီး အသူးအသ့ၣ် လၢကဟ့ၣ်အီၤ တၢ်သဘျ့ လၢကမၤဒိၣ်ထီၣ် ထီထီၣ်အသးန့ၣ်လီၤ.", "issue": null, "aligned": false}
+{"unit": "article.23.title", "text": "နီၢ်ဂံၢ် (၂၃)", "issue": null, "aligned": true}
+{"unit": "article.23.i1", "text": "ပှၤကိးဂၤ အိၣ်ဒီး အခွဲးအယၥ်တၢ်သဘျ့ လၢကဃုထၢ အတၢ် ဖံးတၢ်မၤ လၢအကြၢး အဘၣ်ဒီး ဂ့ၤလၢတၢ်ဖံးတၢ်မၤအဂီၢ်ဒီး ဒ်သိး ကမၤန့ၢ်တၢ်ဂၢၢ်တၢ်ကျၢၤ တၢ်ကဟုကယၥ် လၢအတၢ်ဖံးတၢ်မၤ အပူၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.23.i2", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် လၢကဒိးန့ၢ် တၢ်အဘူးအလဲ လၢတၢ်ဖံးတၢ်မၤ တမံၤဃီလၢ တၢ်ကွၢ်မဲၥ်တၢ်မၤလီၤဆီ တအိၣ်ဘၣ် အပူၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.23.i3", "text": "ပှၤကိးဂၤ လၢအဖံးအမၤတၢ်န့ၣ် အိၣ်ဒီးအခွဲးအယၥ် လၢ ကန့ၢ်ဘၣ် တၢ်အဘူးအလဲလၢ အကြၢးအဘၣ်ဒီး အတၢ်မၤလၢ ကသ့လုၢ်အီၣ် အသးဒီးအပှၤဟံၣ်ဖိ ဒ်အကြၢးအဘၣ်ဒီး ပှၤအသူး အသ့ၣ် တၢ်ပၥ်ကဲလီၤ သးဂီၢ်, ဒီးအလီၢ်မ့ၢ်အိၣ် ခီဖျိ တၢ်မၤစၢၤ လၢတၢ်ရ့လိၥ်မုၥ်လိၥ် အတၢ်ကဟုဘံၣ်ကယၣ်ဘၢန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.23.i4", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၣ် လၢကရၢကရိထီၣ်ဒီး ၠုၥ်လီၤဆူ ပနံၣ်တၢ်ကၤ တၢ်ကရၢတဖၣ်အပူၤ ဒ်သိး ကဟုကယၣ်က့ၤ အတၢ် ဘျုးတၢ်ဖှိၣ်တဖၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.24.title", "text": "နီၢ်ဂံၢ် (၂၄)", "issue": null, "aligned": true}
+{"unit": "article.24.p1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၣ် လၢကအိၣ်ဘှံးအိၣ်သါဒီး အိၣ်ချုး အိၣ်ဒး အဆၢကတီၢ်လီၤ. တၢ်ဖံးတၢ်မၤ အဆၢကတီၢ်နၣ်ရံၣ်တဖၣ် ကကြၢးဝဲဘၣ်ဝဲဒီး ကမၤန့ၢ် နံၤသဘျ့ တဘျီဘျီ ဃုၥ်ဒီး အဘူး အလဲန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.25.title", "text": "နီၢ်ဂံၢ် (၂၅)", "issue": null, "aligned": true}
+{"unit": "article.25.i1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၥ် လၢတၢ်အိၣ်မူအတီၤ လၢကလၢ ပှဲၤဝဲလၢ အတၢ်အိၣ်ဆူၣ်အိၣ်ချ့ဒီး တၢ်အိၣ်ဂ့ၤအိၣ်ဘၣ်လၢအဂီၢ်ဒီး အပှၤဟံၣ်ဖိသ့ၣ်တဖၣ်အဂီၢ်စ့ၢ်ကီး ဃုၥ်ဒီး တၢ်အီၣ်တၢ်အီ, တၢ်ကူ တၢ်ကၤ, ဟံၣ်ဃီဒီး ကသံၣ်ကသီ တၢ်လိၣ်တဖၣ်ဒီး တၢ်ရ့လိၥ် တၢ်မၤစၢၤ လၢအလိၣ်ဝဲတဖၣ်လီၤ. အိၣ်စ့ၢ်ကီးဒီး အခွဲးအယၥ် လၢကဒိးန့ၢ် တၢ်ကဟုဘံၣ် ကယၣ်ဘၢအခ့အခါ ဆဲတၢ်လီၤမၢ် လၢတၢ်ဖံးတၢ်မၤ, တၢ်ဆူးတၢ်ဆါ, ဖဲမၤတၢ် တသ့လၢၤ, ကဲထီၣ် မုၣ်ကမဲ, ကဲထီၣ် သူၣ်က့သးပှၢ် ဒီးတၢ်ဂ့ၢ်အဂၤတဖၣ် ဖဲတၢ် တလၢ တပှဲၤအိၣ်ထီၣ် လၢတၢ်လုၢ်အီၣ် အသးသမူအဂီၢ် ဖဲတၢ်မၤအသးလၢ တၢ်သ့တၢ်ဘၣ် တအိၣ်ဒီးအီၤ လၢၤဘၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.25.i2", "text": "မိၢ်ဒီးဖိသၣ်တဖၣ် ကြၢးဒိးန့ၢ် တၢ်ကွၢ်လီၤဆီဒီး တၢ်မၤစၢၤလီၤ. ဖိသၣ်ကိးဂၤဒဲး လၢအအိၣ် ဖျဲၣ်ထီၣ်လၢမိၢ်ပၢ်တၢ်တ့တၢ်ဖျီ တအိၣ် သနၥ်က့ ကဒိးန့ၢ်ဘၣ် တၢ်ဒ်သိးသိး လၢတၢ်ရ့လိၥ် အတၢ်ကဟု ကယၥ်အတၢ်မၤစၢၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.26.title", "text": "နီၢ်ဂံၢ် (၂၆)", "issue": null, "aligned": true}
+{"unit": "article.26.i1", "text": "ပှၤကိးဂၤဒဲး အိၣ်ဒီးအခွဲးအယၣ် လၢတၢ်ကူၣ်ဘၣ်ကူၣ်သ့လီၤ. တၢ်ကူၣ်ဘၣ်ကူၣ်သ့ ကဘၣ် တၢ်မၤန့ၢ်ကလီအီၤ စးထီၣ်လၢ တီၤဖိ သၣ်ဒီး တီၤခီၣ်ထံး သ့ၣ်တဖၣ်န့ၣ်လီၤ. ဖိသၣ်တၢ်ကူၣ် ဘၣ်ကူၣ်သ့န့ၣ် ကဘၣ်မ့ၢ်လၢ ပှၤကိးဂၤအဂီၢ်လီၤ. စဲးဖီဒီး တၢ်ဖံး အီၣ်မၤအီၤ တၢ်ကူၣ် ဘၣ်ကူၣ်သ့တဖၣ်န့ၣ် ကဘၣ်တၢ်အိးထီၣ်အီၤ လၢပှၤကိးဂၤအဂီၢ်ဒီး တၢ်ကူၣ်သ့လၢ အထီတဖၣ်န့ၣ် ပှၤကိးဂၤ အခွဲးအိၣ်လၢ ပှၤကိးဂၤအဂီၢ် လၢကဟံးန့ၢ် မၤလိအီၤ ဖဲအတီၤထီၣ် ဘးအခါန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.26.i2", "text": "တၢ်ဘူၣ်ဘၣ်ကူၣ်သ့ ကဘၣ်တၢ်ကျဲၤအီၤ ဒ်သိးကဒုးကဲထီၣ် လၢလၢပှဲၤပှဲၤ ပှၤတဂၤ အတၢ်သကဲးပဝၥ် အလုၢ်အလၢ် ဒီးဒ်သိး ကမၤကျၢၤထီၣ် တၢ်ပၥ်ကဲလၢ ပှၤအခွဲးအယၣ်ဒီး တၢ်သဘျ့ အခီၣ် ထံးတဖၣ်လီၤ. ကဘၣ်မၤဂ့ၤထီၣ် တၢ်သ့ၣ်ညါနၢ်ပၢၢ် တၢ်ဝံသးစူၤဒီး တၢ်ရံ လိၥ်မုၥ်လိၥ် လၢထံကီၢ်ကီဘ့ၣ်ဒဲး, ဒီးလၢပှၤကလုၥ်တဖၣ်ဒီး တၢ်ဘူၣ်တၢ်ဘါကရၢတဖၣ် အဘၢၣ်စၢၤဒီး ကမၤဒိၣ်ထီၣ် တၢ်ဖံး တၢ်မၤ လၢဟီၣ်ခိၣ်ကရၢမိၢ်ပှၢ် မၤဝဲလၢတၢ်ကွၢ်က့ၤ ဟီၣ်ခိၣ်ချၢ အတၢ်မုၥ်တၢ်ခုၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.26.i3", "text": "မိၢ်ပၢ်တဖၣ် အိၣ်ဒီးတၢ်ဒိးန့ၢ်ဆိ အခွဲးအယၣ် လၢကဃုထၢ ထီၣ် တၢ်ကူၣ်ဘၣ်ကူၣ်သ့ တမံၤတခါ လၢကဘၣ်တၢ်သိၣ်လိအီၤ လၢအဖိအလံၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.27.title", "text": "နီၢ်ဂံၢ် (၂၇)", "issue": null, "aligned": true}
+{"unit": "article.27.i1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအခွဲးအယၣ်တၢ်သဘျ့ လၢကမၤသကိးတၢ် လၢပှၤအဂၤဘၣ်ဃး တၢ်ဆဲးတၢ်လၤ, တၢ်ဖံးတၢ်မၤတဖၣ် လၢအ တၢ်အိၣ်တၢ်ဆိးအလီၢ်ပူၤ ဒ်သိး ကဒိးန့ၢ်ဘၣ် တၢ်သးဖှံ, တၢ်သးမုၥ် လၢတၢ်သ့တၢ်ဘၣ်တဖၣ်ဒီး ဟ့ၣ်နီၤလီၤ တၢ်လၢစါအ့ၣ် အတၢ်လဲၤ ထီၣ် လဲၤထီအတၢ်ဘျုးတၢ်ဖှိၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.27.i2", "text": "ပှၤကိးဂၤ အၣ်ဒီးအခွဲးအယၣ် လၢကဟုကယၥ် တၢ်ကြၢးတၢ် ဘၣ်ဒီး တၢ်ဘျုးတၢ်ဖှိၣ်တဖၣ် လၢအကဲထီၣ်ဝဲ ခီဖျိအတၢ်မၤကဲထီၣ် လၢစါအ့ၣ်တၢ်မၤမ့ၢ်ဂ့ၤ, လၢတၢ်ကွဲးလံၥ်ကွဲးလဲၢ်ဒီး တၢ်သ့တၢ်ဘၣ် အတၢ်ဖံးတၢ်မၤတခါခါမ့ၢ်ဂ့ၤ လၢအဖံးမၤဝဲ လၢအနီၢ်ကစၢ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.28.title", "text": "နီၢ်ဂံၢ် (၂၈)", "issue": null, "aligned": true}
+{"unit": "article.28.p1", "text": "(၁) ပှၤကိးဂၤ ကြၢးဒိးန့ၢ် တၢ်ရ့လိၥ်မုၥ်လိၣ်ဒီးထံကီၢ်တဖၣ် အတၢ် ကရၢကရိ ဖဲတၢ်အခွဲး အယၣ်ဒီး တၢ်သဘျ့တဖၣ် ဘၣ်တၢ်ကွဲး လီၤအီၤ လၢတၢ်ဘိးဘၣ်သ့ၣ်ညါအံၤ ဘၣ်တၢ်မၤန့ၢ်အီၤ သ့လၢလၢ ပှဲၤပှဲၤန့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.29.title", "text": "နီၢ်ဂံၢ် (၂၉)", "issue": null, "aligned": true}
+{"unit": "article.29.i1", "text": "ပှၤကိးဂၤ အိၣ်ဒီးအမူဒါ လၢတၢ်အိၣ်ဆိးအလီၢ် လၢအမ့ၢ် တၢ်လီၢ်တခါလၢ အဟ့ၣ်အီၤ တၢ်သဘျ့ အလၢအပှဲၤ လၢကလုၢ်ဒိၣ် ထီၣ်အီၤ လၢတၢ်သကဲၥ်ပဝးဒီးအလုၢ်အလၢ်တဖၣ် သ့ဝဲဒၣ်အဃိလီၤ.", "issue": null, "aligned": true}
+{"unit": "article.29.i2", "text": "ပှၤကိးဂၤ လၢသူထီၣ်တၢ်သဘျ့ဒီး အခွဲးအယၥ်တဖၣ်အဂ့ၢ်န့ၣ် ကဘၣ်အိၣ်လၢ တၢ်တြီဃၥ် အဖီလၥ် ဒ်တၢ်သိၣ်တၢ်သီ ပၥ်လီၤဝဲ ဒ်အဆိကမိၣ်ဝဲ အလိၣ်လၢ တၢ်ကတိၥ်နီၣ်ပၥ်ကဲ ပှၤဂၤအခွဲးအယၥ် ဒီး တၢ်သဘျ့တဖၣ်ဒီး တၢ်လိၣ်လၢ တၢ်တီတၢ်လိၤ လၢတၢ်သကဲၥ် ပဝး ကမျၢၢ်အတၢ်ဒိကနၣ်ဒီး တၢ်အိၣ်မုၥ်အိၣ်ပၢၤ လၢဒံၣ်မိၣ်ကရ့ၣ် စံၣ် အတၢ်ကရၢကရိ အတၢ်အိၣ်တၢ်ဆိးတဖၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.29.i3", "text": "တၢ်အခွဲးအယၥ်ဒီး တၢ်သဘျ့တဖၣ်အံၤ တၢ်တဘၣ်သူအီၤ လ့ၤ တက့ၢ်ထီဒါ ထံကီၢ်စၢဖှိၣ်အတၢ်သိၣ်တၢ်သီမိၢ်ပှၢ်တဖၣ် ဒီးအတၢ် ကွၢ်စိတဖၣ်ဘၣ်န့ၣ်လီၤ.", "issue": null, "aligned": true}
+{"unit": "article.30.title", "text": "နီၢ်ဂံၢ် (၃၀)", "issue": null, "aligned": true}
+{"unit": "article.30.p1", "text": "တၢ်ဘိးဘၣ်သ့ၣ်ညါ ခဲလၢၥ်တဖၣ် တၢ်တဘၣ်န့ၢ်ကျိးအီၤ ဒ်အပၥ်ဖျါထီၣ် ထံကီၢ်တဘ့ၣ်ဂ့ၤ တဘ့ၣ်ဂ့ၤ, ပှၤတဖု မ့တမ့ၢ် ပှၤ တဂၤမ့ၢ်ဂ့ၤ, တၢ်အခွဲးအယၣ် လၢကမၤသကိးတၢ်မၤတမံၤလၢ်လၢ် မ့တမ့ၢ် ဒ်သိးကမၤဝံၤ တၢ်ဖံးတၢ်မၤတမံၤလၢ်လၢ် အိၣ်ဒီးတၢ်မုၢ်လၢ် ကွၢ်စိ လၢကမၤဟးဂီၤ တၢ်အခွဲးအယၣ်ဒီး တၢ်သဘျ့တမံၤလၢ်လၢ် လၢအဘၣ်တၢ်ကွဲးလီၤအီၤ ဖဲအံၤန့ၣ်လီၤ.", "issue": null, "aligned": true}

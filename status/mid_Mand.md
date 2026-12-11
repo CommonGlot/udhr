@@ -59,6 +59,12 @@ Why this code: OHCHR: Mandaic.
 
 The units were cut from the text by one script for all translations from PDFs: article headings found by their numbers, the title and the preamble before article 1, line-end hyphens joined when the joined word occurs elsewhere in the text, page numbers and web addresses dropped, no other change to the words (no normalization).
 
+Settings for this translation:
+
+- the 1 line(s) after the title are a note (`note.1`), not preamble text
+- the line after the title is the preamble's heading
+- article headings: lines matching `^ࡁࡀࡁࡀ\s*(?P<n>\d{1,2})$`
+
 ## Alignment with English
 
 Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `article.2`, `article.12`, `article.24`.

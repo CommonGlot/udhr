@@ -315,7 +315,7 @@ kra_Deva	Kumal (Kumhali)	kra_Deva	kra	Deva	kra	ltr	ohchr	https://www.ohchr.org/s
 krc_Cyrl	Karachay-Balkar	krc_Cyrl	krc	Cyrl	krc-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				43.56	42.26	kara1465	Turkic	Eurasia	threatened
 kri_Latn	Krio	kri_Latn	kri	Latn	kri	ltr	unicode	udhr_kri.xml	4	98	3	30	0.806		0	kri_Latn.pdf	10.88	-14.32	krio1253	Indo-European	Africa	not endangered
 krr_Khmr	Krung	krr_Khmr	krr	Khmr	krr-Khmr	ltr	omniglot	https://www.omniglot.com/udhr/austroasiatic.htm	1	90	89	1	0.011				13.57	106.76	krun1240	Austroasiatic	Eurasia	threatened
-ksw_Mymr	S'gaw Karen	ksw_Mymr	ksw	Mymr	ksw-Mymr	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				17.99	97.71	sgaw1245	Sino-Tibetan	Eurasia	not endangered
+ksw_Mymr	S'gaw Karen	ksw_Mymr	ksw	Mymr	ksw	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/ksw.pdf	0	93	0	30	0.935			ksw_Mymr.pdf	17.99	97.71	sgaw1245	Sino-Tibetan	Eurasia	not endangered
 ktu_Latn	Kituba	ktu_Latn	ktu	Latn	ktu	ltr	unicode	udhr_ktu.xml	4	90	0	30	1.0		0	ktu_Latn.pdf	-2.30	17.15	kitu1246	Atlantic-Congo	Africa	not endangered
 ktu_Latn_2	Kituba (2)	ktu_Latn	ktu	Latn	ktu	ltr	unicode	udhr_030.xml	4	90	0	30	1.0		0	ktu_Latn_2.pdf	-2.30	17.15	kitu1246	Atlantic-Congo	Africa	not endangered
 kwi_Latn	Awa-Cuaiquer	kwi_Latn	kwi	Latn	kwi	ltr	unicode	udhr_kwi.xml	4	97	4	29	0.784		0	kwi_Latn.pdf	1.22	-78.34	awac1239	Barbacoan	South America	threatened

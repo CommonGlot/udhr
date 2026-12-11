@@ -437,9 +437,10 @@ HAND.update({
         "choice of education; OHCHR's PDF of another edition, `pdf/lvs_Latn.pdf`, has no 26(3) either); the two items are "
         "joined into 26.i2 and 26.i3 is marked absent. No word is changed. Found by the UDHR+ audit against English.", MOVE[1]),
 })
-ADDED = {k: "2026-12-11" for k in ("vay_Deva", "rji_Deva", "kgg_Deva", "khr_Deva", "mid_Mand")}   # translations added after the first edition (date)
+ADDED = {k: "2026-12-11" for k in ("vay_Deva", "rji_Deva", "kgg_Deva", "khr_Deva", "mid_Mand", "ksw_Mymr")}   # translations added after the first edition (date)
 CONVERTED = {**{k: "Preeti font" for k in ("vay_Deva", "rji_Deva", "kgg_Deva")}, "khr_Deva": "Kruti Dev font",
-             "mid_Mand": "Mandaic font that draws Arabic letters as Mandaic"}  # text layer in a legacy font, converted to Unicode (font name)
+             "mid_Mand": "Mandaic font that draws Arabic letters as Mandaic",
+             "ksw_Mymr": "Karen font laid out like the Win Innwa Burmese font"}  # text layer in a legacy font, converted to Unicode (font name)
 UNVERIFIED = {  # texts made without a reader of the language: every unit marked not aligned, with this note
 }
 SRC_ERR = {   # errors of the print itself, kept: the unit is marked not aligned, with this note (2026-12-11 audit)

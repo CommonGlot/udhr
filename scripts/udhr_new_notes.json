@@ -166,5 +166,9 @@
  "mid_Mand": {
   "code": "OHCHR: Mandaic",
   "source": "text layer with Arabic letters drawn by a Mandaic font, mapped one to one to Unicode Mandaic (ا ب ج د ه و ز ح ط ي ك ل م ن س ع ف ص ق ر ش ت in abjad order to U+0840–U+0855, ى to U+0856); the map was checked against the glyph shapes on the page and against Aramaic words in the text. Paragraphs follow the PDF's text blocks; a full stop that the right-to-left extraction put at the start of a line is moved back to its end, and item numbers are written \"N.\". The motto and \"United Nations\" lines above the title are left out; the preface before the preamble is `note.1`; its footnote on resolution 217 A (III) is left out (its numbers are out of order in the text layer)"
+ },
+ "ksw_Mymr": {
+  "code": "OHCHR: Karen (S'gaw)",
+  "source": "text layer in a legacy Karen font (codes laid out as in the Win Innwa Burmese font, with Karen tone marks), converted to Unicode with a map built for this PDF; the map was set from Article 1, which is the same translation as Omniglot's Unicode text (16 of 19 words the same; the 3 others are errors in Omniglot's text: ့ and ျ swapped, a lost ၢ, ြ before its consonant). Every character of the result is a Myanmar letter or mark used by S'gaw Karen. The page numbers and the title repeated on the back cover are left out. The preamble is one paragraph in the print; it is cut at its sentences (each recital ends in န့ၣ်လီၤ.; English recital 2 is two sentences). This full text replaces the Article 1 text from Omniglot added on 2026-12-11"
  }
 }
