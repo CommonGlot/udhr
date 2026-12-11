@@ -76,8 +76,8 @@
 {"unit": "article.25.i2", "text": "Mātēm un bērniem ir tiesības uz īpašu aizsardzību un palīdzību. Visiem bērniem, laulībā un ārlaulībā dzimušajiem, ir jābauda vienāda sociālā aizsardzība.", "issue": null, "aligned": true}
 {"unit": "article.26.title", "text": "26. pants", "issue": null, "aligned": true}
 {"unit": "article.26.i1", "text": "Ikvienam ir tiesības uz izglītību. Izglītībai, vismaz pamata un vispārējai izglītībai, ir jābūt bezmaksas. Pamatizglītībai ir jābūt obligātai. Tehniskajai un profesionālajai izglītībai ir jābūt vispār pieejamai, un augstākajai izglītībai jābūt vienādi pieejamai visiem atbilstoši spējām.", "issue": null, "aligned": true}
-{"unit": "article.26.i2", "text": "Izglītības mērķim jābūt pilnīgai personības attīstībai, kā arī cilvēka tiesību un pamatbrīvību respektēšanas stiprināšanai.", "issue": null, "aligned": true}
-{"unit": "article.26.i3", "text": "Izglītībai ir jāsekmē saprašanās, iecietība un draudzība starp visām tautām, rasu vai reliģiskajām grupām un jāsekmē Apvienoto Nāciju Organizācijas miera uzturēšanas pasākumi.", "issue": null, "aligned": true}
+{"unit": "article.26.i2", "text": "Izglītības mērķim jābūt pilnīgai personības attīstībai, kā arī cilvēka tiesību un pamatbrīvību respektēšanas stiprināšanai. Izglītībai ir jāsekmē saprašanās, iecietība un draudzība starp visām tautām, rasu vai reliģiskajām grupām un jāsekmē Apvienoto Nāciju Organizācijas miera uzturēšanas pasākumi.", "issue": null, "aligned": true}
+{"unit": "article.26.i3", "text": null, "issue": "absent", "aligned": false}
 {"unit": "article.27.title", "text": "27. pants", "issue": null, "aligned": true}
 {"unit": "article.27.i1", "text": "Ikvienam ir tiesības brīvi piedalīties sabiedrības kultūras dzīvē, baudīt mākslu, piedalīties zinātnes progresā un izmantot tā labumus.", "issue": null, "aligned": true}
 {"unit": "article.27.i2", "text": "Ikvienam ir tiesības uz morālo un materiālo interešu aizsardzību, kas izriet no zinātniskajiem, literārajiem vai mākslas darbiem, kuru autors viņš ir.", "issue": null, "aligned": true}

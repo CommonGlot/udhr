@@ -15,7 +15,7 @@ ohchr: "kra"
 articles: "30 / 30"
 units: 82
 units_without_text: 0
-aligned_with_english: "98%"
+aligned_with_english: "96%"
 pdf: "pdf/kra_Deva.pdf"
 jsonl: "jsonl/kra_Deva.jsonl"
 latitude: "27.83"
@@ -44,6 +44,7 @@ Transcription confidence: high.
 
 ## Contributors and history
 
+- 2026-12-11: Units checked against English; an error of the source noted (see Changes to the text): Amir Hossein Kargaran.
 - 2026-12-06: Published in UDHR+ by CommonGlot.
 - 2026-12-05: Text from OHCHR's PDF (transcription of the page images), its units and language code: Amir Hossein Kargaran.
 - 2015-08-18: OHCHR's PDF `pdf/kra_Deva.pdf`, translation by Indigenous Media Foundation (Nepal) (as named by OHCHR).
@@ -54,6 +55,11 @@ The units were cut from the text by one script for all translations from PDFs: a
 
 Also: transcription.
 
+
+### Error of the source, kept
+
+Article 13(2) of the print (`pdf/kra_Deva.ocr.txt`) is the text of 14(2) (non-political crimes), printed twice; the right to leave and return is not printed. Kept as printed; 13.i2 is marked not aligned with English.
+
 ## Alignment with English
 
-Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `preamble`, `article.2`.
+Not aligned with the English paragraphs and list items (the translation merges or splits them here, or the parts could not be told apart): `preamble`, `article.2`, `article.13`.

@@ -43,12 +43,12 @@
 {"unit": "article.14.i1", "text": "प्रताड़ना से बचे खातिर दोसर देश में संरक्षण प्राप्त करें के अधिकार हई।", "issue": null, "aligned": true}
 {"unit": "article.14.i2", "text": "लेकिन इ अधिकार के उपयोग ओइसन प्रताड़ना में ना कएल जा सक हई जे गैर राजनीतिक अपराध तथा संयुक्त राष्ट्र के उद्देश्य और सिद्धांत के खिलाफ कएल गेल काम के लेल मिलल रहल होए।", "issue": null, "aligned": true}
 {"unit": "article.15.title", "text": "अनुच्छेद 15", "issue": null, "aligned": true}
-{"unit": "article.15.i1", "text": "जाति, राष्ट्रीयता और धर्म के बंधन से मुक्त कौनो भी बालिग आदमी और औरत के शादी और परिवार बसावे के अधिकार हई। दुनू के शादी के समय, गृहस्थ जीवन के दौरान और शादी टूटे के बादो बराबरी के अधिकार हई। शादी दुनू के मर्जी और सहमति से ही संभव हई।", "issue": null, "aligned": true}
-{"unit": "article.15.i2", "text": "परिवार समाज के एक प्राकृतिक और मौलिक इकाई हए। साथ ही ओकरा समाज और राज्य से पूरा संरक्ष्ण प्राप्त करे के अतिधकार हई।", "issue": null, "aligned": true}
+{"unit": "article.15.i1", "text": null, "issue": "absent", "aligned": false}
+{"unit": "article.15.i2", "text": null, "issue": "absent", "aligned": false}
 {"unit": "article.16.title", "text": "अनुच्छेद 16", "issue": null, "aligned": true}
-{"unit": "article.16.i1", "text": null, "issue": "placeholder", "aligned": false}
-{"unit": "article.16.i2", "text": null, "issue": "placeholder", "aligned": false}
-{"unit": "article.16.i3", "text": null, "issue": "placeholder", "aligned": false}
+{"unit": "article.16.i1", "text": "जाति, राष्ट्रीयता और धर्म के बंधन से मुक्त कौनो भी बालिग आदमी और औरत के शादी और परिवार बसावे के अधिकार हई। दुनू के शादी के समय, गृहस्थ जीवन के दौरान और शादी टूटे के बादो बराबरी के अधिकार हई।", "issue": null, "aligned": true}
+{"unit": "article.16.i2", "text": "शादी दुनू के मर्जी और सहमति से ही संभव हई।", "issue": null, "aligned": true}
+{"unit": "article.16.i3", "text": "परिवार समाज के एक प्राकृतिक और मौलिक इकाई हए। साथ ही ओकरा समाज और राज्य से पूरा संरक्ष्ण प्राप्त करे के अतिधकार हई।", "issue": null, "aligned": true}
 {"unit": "article.17.title", "text": "अनुच्छेद 17", "issue": null, "aligned": true}
 {"unit": "article.17.i1", "text": "कोइयो अकेले अथवा केकरो साथ मिल के संपत्ति अर्जित कर सक हई।", "issue": null, "aligned": true}
 {"unit": "article.17.i2", "text": "केकेरो के भी ओकर संपत्ति से बेदखल ना कएल जा सक हई।", "issue": null, "aligned": true}
@@ -86,7 +86,7 @@
 {"unit": "article.28.p1", "text": "सब के इ घोषण में निर्धारित सब अधिकार और आजादी के सामाजिक और अन्तर्राष्ट्रीय स्तर पर पावे के अधिकार हई।", "issue": null, "aligned": true}
 {"unit": "article.29.title", "text": "अनुच्छेद 29", "issue": null, "aligned": true}
 {"unit": "article.29.i1", "text": "सब के अपन समुदाय के प्रति कर्त्तव्य हई। जेकरा पूरा करके ही ओकर व्यक्तित्व के स्वतंत्रा और संपूर्ण विकास संभव हई।", "issue": null, "aligned": true}
-{"unit": "article.29.i2", "text": "अपन अधिकार और आजादी के उपयोग कानून द्वारा तक कएल गेल सीमा के अन्तर्गत ही होना चाही ताकि हम दोसरो के अधिकार और आजादी के भी उचित सम्मान करि सकियै।", "issue": null, "aligned": true}
-{"unit": "article.29.i3", "text": "एकरा से एक लोकतांत्रािक, समाज में नैतिक, कानून और व्यवस्था तथा जन-कल्याण के तथा जरूरत के हम पूरा कर सक हीये।", "issue": null, "aligned": true}
+{"unit": "article.29.i2", "text": "अपन अधिकार और आजादी के उपयोग कानून द्वारा तक कएल गेल सीमा के अन्तर्गत ही होना चाही ताकि हम दोसरो के अधिकार और आजादी के भी उचित सम्मान करि सकियै। एकरा से एक लोकतांत्रािक, समाज में नैतिक, कानून और व्यवस्था तथा जन-कल्याण के तथा जरूरत के हम पूरा कर सक हीये।", "issue": null, "aligned": true}
+{"unit": "article.29.i3", "text": null, "issue": "absent", "aligned": false}
 {"unit": "article.30.title", "text": "अनुच्छेद 30", "issue": null, "aligned": true}
 {"unit": "article.30.p1", "text": "ई घोषणा में लीखल कोई भी अनुच्छेद के मतलब इ ना हई, कि कोई राज्य समूह या व्यक्ति कोनो ऐसन गतिविधि में शरीक होए या कोई ऐसन काम करे जइसे अई में लिखल अधिकार और स्वतंत्रता ही नष्ट हो जाए।", "issue": null, "aligned": true}
