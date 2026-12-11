@@ -20,7 +20,10 @@ ame_Latn	Yaneshaʼ	ame_Latn	ame	Latn	ame	ltr	unicode	udhr_ame.xml	4	94	0	30	0.87
 amh_Ethi	Amharic	amh_Ethi	amh	Ethi	am	ltr	unicode	udhr_amh.xml	4	82	0	30	0.988		0	amh_Ethi.pdf	11.71	39.54	amha1245	Afro-Asiatic	Africa	not endangered
 ami_Latn	Amis	ami_Latn	ami	Latn	ami	ltr	unicode	udhr_ami.xml	4	90	0	30	1.0		0	ami_Latn.pdf	23.5	121.5	amis1246	Austronesian	Papunesia	threatened
 amr_Latn	Amarakaeri	amr_Latn	amr	Latn	amr	ltr	unicode	udhr_amr.xml	4	94	0	30	0.872		0	amr_Latn.pdf	-12.49	-70.55	amar1274	Harakmbut	South America	shifting
+ang_Latn	Old English	ang_Latn	ang	Latn	ang-Latn	ltr	omniglot	https://www.omniglot.com/udhr/germanic.htm	1	90	89	1	0.011				51.06	-1.31	olde1238	Indo-European	Eurasia	extinct
+anp_Deva	Angika	anp_Deva	anp	Deva	anp-Deva	ltr	omniglot	https://www.omniglot.com/udhr/indoiranian.htm	1	90	89	1	0.011				26.00	85.53	angi1238	Indo-European	Eurasia	threatened
 arb_Arab	Arabic, Standard	arb_Arab	arb	Arab	ar	rtl	unicode	udhr_arb.xml	4	92	0	30	0.891		0		27.96	43.85	stan1318	Afro-Asiatic	Eurasia	not endangered
+arg_Latn	Aragonese	arg_Latn	arg	Latn	an-Latn	ltr	omniglot	https://www.omniglot.com/udhr/romance.htm	1	90	89	1	0.011				42.47	-0.01	arag1245	Indo-European	Eurasia	shifting
 arl_Latn	Arabela	arl_Latn	arl	Latn	arl	ltr	unicode	udhr_arl.xml	4	92	0	30	0.978		0	arl_Latn.pdf	-1.96	-75.06	arab1268	Zaparoan	South America	nearly extinct
 arn_Latn	Mapudungun	arn_Latn	arn	Latn	arn	ltr	unicode	udhr_arn.xml	4	91	0	30	0.901		0	arn_Latn.pdf	-38.74	-71.28	mapu1245	Araucanian	South America	shifting
 asm_Beng	Assamese	asm_Beng	asm	Beng	asm	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/asm.pdf	0	91	0	30	0.978			asm_Beng.pdf	26.09	91.29	assa1263	Indo-European	Eurasia	not endangered
@@ -29,9 +32,12 @@ auc_Latn	Waorani	auc_Latn	auc	Latn	auc	ltr	unicode	udhr_auc.xml	4	90	0	30	0.989	
 awa_Deva	Awadhi	awa_Deva	awa	Deva	awa	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/awa.pdf	0	90	0	30	0.978			awa_Deva.pdf	27.59	82.47	awad1243	Indo-European	Eurasia	not endangered
 ayo_Latn	Ayoreo	ayo_Latn	ayo	Latn	ayo	ltr	unicode	udhr_ayo.xml	4	68	0	30	0.676		4	ayo_Latn.pdf	-18.00	-62.00	ayor1240	Zamucoan	South America	shifting
 ayr_Latn	Aymara, Central	ayr_Latn	ayr	Latn	ay	ltr	unicode	udhr_ayr.xml	4	90	0	30	1.0		0	ayr_Latn.pdf	-17.00	-68.50	cent2142	Aymaran	South America	threatened
+azb_Arab	South Azerbaijani, Arabic script	azb_Arab	azb	Arab	azb-Arab	rtl	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				36.51	48.43	sout2697	Turkic	Eurasia	not endangered
 azb_Latn	South Azerbaijani	azb_Latn	azb	Latn	azb	ltr	unicode	udhr_032.xml	4	96	0	30	0.938		0		36.51	48.43	sout2697	Turkic	Eurasia	not endangered
 azj_Cyrl	Azerbaijani, North (Cyrillic)	azj_Cyrl	azj	Cyrl	az-Cyrl	ltr	unicode	udhr_azj_cyrl.xml	4	90	0	30	1.0		0	azj_Cyrl.pdf	40.98	46.47	nort2697	Turkic	Eurasia	not endangered
 azj_Latn	Azerbaijani, North (Latin)	azj_Latn	azj	Latn	az-Latn	ltr	unicode	udhr_azj_latn.xml	4	90	0	30	1.0		0	azj_Latn.pdf;azj_Latn.2.pdf	40.98	46.47	nort2697	Turkic	Eurasia	not endangered
+bak_Cyrl	Bashkir	bak_Cyrl	bak	Cyrl	ba-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				53.60	56.56	bash1264	Turkic	Eurasia	threatened
+bal_Arab	Balochi	bal_Arab	bal	Arab	bal-Arab	rtl	omniglot	https://www.omniglot.com/udhr/indoiranian.htm	1	90	89	1	0.011									
 bam_Latn	Bamanankan	bam_Latn	bam	Latn	bm	ltr	unicode	udhr_bam.xml	4	90	1	30	0.989		0	bam_Latn.pdf	12.04	-9.99	bamb1269	Mande	Africa	not endangered
 ban_Latn	Bali	ban_Latn	ban	Latn	ban	ltr	unicode	udhr_ban.xml	4	91	0	30	0.989		0	ban_Latn.pdf	-8.36	115.08	bali1278	Austronesian	Papunesia	not endangered
 bap_Deva	Bantawa rai	bap_Deva	bap	Deva	bap	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/bap.pdf	0	89	0	30	0.899			bap_Deva.pdf	27.12	87.05	bant1281	Sino-Tibetan	Eurasia	shifting
@@ -58,10 +64,12 @@ bos_Latn	Bosnian (Latin)	bos_Latn	bos	Latn	bs-Latn	ltr	unicode	udhr_bos_latn.xml
 brd_Deva	Baram	brd_Deva	brd	Deva	brd	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/brd.pdf	0	90	0	30	0.911			brd_Deva.pdf	28.38	85.06	bara1357	Sino-Tibetan	Eurasia	nearly extinct
 bre_Latn	Breton	bre_Latn	bre	Latn	br	ltr	unicode	udhr_bre.xml	4	91	0	30	0.989		0	bre_Latn.pdf	48.25	-3.79	bret1244	Indo-European	Eurasia	not endangered
 brx_Deva	Meche (Bodo)	brx_Deva	brx	Deva	brx	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/brx.pdf	0	88	0	30	0.909			brx_Deva.pdf	26.10	92.00	bodo1269	Sino-Tibetan	Eurasia	threatened
+brx_Latn	Bodo, Latin	brx_Latn	brx	Latn	brx-Latn	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				26.10	92.00	bodo1269	Sino-Tibetan	Eurasia	threatened
 buc_Latn	Bushi	buc_Latn	buc	Latn	buc	ltr	unicode	udhr_buc.xml	4	89	0	30	0.921		0	buc_Latn.pdf	-12.97	45.14	bush1250	Austronesian	Africa	threatened
 bug_Latn	Bugis	bug_Latn	bug	Latn	bug	ltr	unicode	udhr_bug.xml	4	91	0	30	0.989		0	bug_Latn.pdf	-0.25	119.25	bugi1244	Austronesian	Papunesia	not endangered
 bul_Cyrl	Bulgarian	bul_Cyrl	bul	Cyrl	bg	ltr	unicode	udhr_bul.xml	4	90	0	30	1.0		0	bul_Cyrl.pdf	43.36	25.05	bulg1262	Indo-European	Eurasia	not endangered
 bvi_Latn	Belanda Viri	bvi_Latn	bvi	Latn	bvi	ltr	unicode	udhr_bvi.xml	4	99	0	30	0.828		0	bvi_Latn.pdf	7.41	27.70	bela1255	Atlantic-Congo	Africa	not endangered
+bxr_Cyrl	Buryat	bxr_Cyrl	bxr	Cyrl	bxr-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/mongolic.htm	1	90	89	1	0.011				50.85	105.56	russ1264	Mongolic-Khitan	Eurasia	shifting
 byh_Deva	Bhujel (Gharti)	byh_Deva	byh	Deva	byh	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/byh.pdf	0	86	1	30	0.907			byh_Deva.pdf	28.01	84.51	bujh1238	Sino-Tibetan	Eurasia	threatened
 cab_Latn	Garifuna	cab_Latn	cab	Latn	cab	ltr	unicode	udhr_cab.xml	4	94	0	30	0.872		0	cab_Latn.pdf	15.35	-86.91	gari1256	Arawakan	North America	not endangered
 cak_Latn	Kaqchikel, Central	cak_Latn	cak	Latn	cak	ltr	unicode	udhr_cak.xml	4	89	0	30	1.0		0	cak_Latn.pdf	14.47	-90.99	kaqc1270	Mayan	North America	threatened
@@ -69,6 +77,7 @@ cas_Latn	Tsimané	cas_Latn	cas	Latn	cas	ltr	unicode	udhr_cas.xml	4	78	0	30	0.564
 cat_Latn	Catalan	cat_Latn	cat	Latn	ca	ltr	unicode	udhr_cat.xml	4	91	0	30	0.989		0	cat_Latn.pdf	41.45	1.57	stan1289	Indo-European	Eurasia	threatened
 cat_Latn_valencian	Catalan (2)	cat_Latn	cat	Latn	cat	ltr	unicode	udhr_054.xml	4	91	0	30	0.989		0	cat_Latn_valencian.pdf	41.45	1.57	stan1289	Indo-European	Eurasia	threatened
 cbi_Latn	Chachi	cbi_Latn	cbi	Latn	cbi	ltr	unicode	udhr_cbi.xml	4	94	0	30	0.947		13	cbi_Latn.pdf;cbi_Latn.2.pdf	0.71	-79.05	chac1249	Barbacoan	South America	shifting
+cbk_Latn	Chavacano of Zamboanga	cbk_Latn	cbk	Latn	cbk-Latn	ltr	omniglot	https://www.omniglot.com/udhr/creoles.htm	1	90	89	1	0.011				7.44	122.19	chav1241	Indo-European	Papunesia	threatened
 cbr_Latn	Cashibo-Cacataibo	cbr_Latn	cbr	Latn	cbr	ltr	unicode	udhr_cbr.xml	4	90	0	30	1.0		0	cbr_Latn.pdf	-8.70	-75.42	cash1251	Pano-Tacanan	South America	shifting
 cbs_Latn	Cashinahua	cbs_Latn	cbs	Latn	cbs	ltr	unicode	udhr_cbs.xml	4	76	0	30	0.816		0	cbs_Latn.pdf;cbs_Latn.2.pdf	-9.72	-71.17	cash1254	Pano-Tacanan	South America	shifting
 cbt_Latn	Chayahuita	cbt_Latn	cbt	Latn	cbt	ltr	unicode	udhr_cbt.xml	4	92	0	30	0.891		0	cbt_Latn.pdf	-5.64	-76.83	chay1248	Cahuapanan	South America	threatened
@@ -83,6 +92,8 @@ chj_Latn	Chinantec, Ojitlán	chj_Latn	chj	Latn	chj	ltr	unicode	udhr_chj.xml	4	90
 chk_Latn	Chuukese	chk_Latn	chk	Latn	chk	ltr	unicode	udhr_chk.xml	4	90	0	30	1.0		0	chk_Latn.pdf	7.34	151.60	chuu1238	Austronesian	Papunesia	not endangered
 chr_Cher_cased	Cherokee (cased)	chr_Cher	chr	Cher	chr	ltr	unicode	udhr_chr_cased.xml	4	90	0	30	0.911		0	chr_Cher_cased.pdf	35.47	-83.16	cher1273	Iroquoian	North America	shifting
 chr_Cher_uppercase	Cherokee (uppercase)	chr_Cher	chr	Cher	chr	ltr	unicode	udhr_chr_uppercase.xml	4	90	0	30	0.911		0	chr_Cher_uppercase.pdf	35.47	-83.16	cher1273	Iroquoian	North America	shifting
+chu_Cyrl	Old Church Slavonic	chu_Cyrl	chu	Cyrl	cu-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/slavic.htm	1	90	89	1	0.011				43.72	22.84	chur1257	Indo-European	Eurasia	extinct
+chu_Glag	Old Church Slavonic, Glagolitic	chu_Glag	chu	Glag	cu-Glag	ltr	omniglot	https://www.omniglot.com/udhr/slavic.htm	1	90	89	1	0.011				43.72	22.84	chur1257	Indo-European	Eurasia	extinct
 chv_Cyrl	Chuvash	chv_Cyrl	chv	Cyrl	cv	ltr	unicode	udhr_chv.xml	1	82	34	19	0.451		0	chv_Cyrl.pdf	55	47	chuv1255	Turkic	Eurasia	threatened
 cic_Latn	Chickasaw	cic_Latn	cic	Latn	cic	ltr	unicode	udhr_cic.xml	4	93	0	30	0.882		0	cic_Latn.pdf	33.95	-97.13	chic1270	Muskogean	North America	shifting
 cjk_Latn	Chokwe	cjk_Latn	cjk	Latn	cjk	ltr	unicode	udhr_cjk.xml	4	90	1	30	0.9		0	cjk_Latn.pdf	-9.66	21.40	chok1245	Atlantic-Congo	Africa	not endangered
@@ -105,13 +116,16 @@ cni_Latn	Asháninka	cni_Latn	cni	Latn	cni	ltr	unicode	udhr_cni.xml	4	92	0	30	0.8
 cnr_Latn	Montenegrin	cnr_Latn	cnr	Latn	cnr	ltr	unicode	udhr_cnr.xml	4	91	0	30	0.989		0	cnr_Latn.pdf	42.78	19.47	mont1282	Indo-European	Eurasia	not endangered
 cof_Latn	Colorado	cof_Latn	cof	Latn	cof	ltr	unicode	udhr_cof.xml	4	91	0	30	0.989		3	cof_Latn.pdf	-0.21	-79.23	colo1256	Barbacoan	South America	shifting
 con_Latn	A'ingae	con_Latn	con	Latn	con	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/ccc.pdf	0	90	0	30	0.8			con_Latn.pdf	0.28	-77.06	cofa1242	isolate	South America	threatened
+cor_Latn	Cornish (Standard Written Form)	cor_Latn	cor	Latn	kw-Latn	ltr	omniglot	https://www.omniglot.com/udhr/celtic.htm	1	90	89	1	0.011				50.52	-4.19	corn1251	Indo-European	Eurasia	extinct
 cos_Latn	Corsican	cos_Latn	cos	Latn	co	ltr	unicode	udhr_cos.xml	4	90	0	30	1.0		0	cos_Latn.pdf	41.70	9.26	cors1241	Indo-European	Eurasia	not endangered
 cot_Latn	Caquinte	cot_Latn	cot	Latn	cot	ltr	unicode	udhr_cot.xml	4	91	0	30	0.989		0	cot_Latn.pdf	-11.48	-73.45	caqu1242	Arawakan	South America	threatened
 cpu_Latn	Ashéninka, Pichis	cpu_Latn	cpu	Latn	cpu	ltr	unicode	udhr_cpu.xml	4	92	0	30	0.891		0	cpu_Latn.pdf	-10.47	-74.60	pich1237	Arawakan	South America	shifting
+crh_Cyrl	Crimean Tatar, Cyrillic	crh_Cyrl	crh	Cyrl	crh-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				45.00	34.08	crim1257	Turkic	Eurasia	threatened
 crh_Latn	Crimean Tatar	crh_Latn	crh	Latn	crh	ltr	unicode	udhr_crh.xml	4	91	0	30	0.989		0	crh_Latn.pdf	45.00	34.08	crim1257	Turkic	Eurasia	threatened
 cri_Latn	Sãotomense	cri_Latn	cri	Latn	cri	ltr	unicode	udhr_007.xml	4	91	0	30	0.989		0	cri_Latn.pdf	6.68	0.33	saot1239	Indo-European	Africa	shifting
 crs_Latn	Seselwa Creole French	crs_Latn	crs	Latn	crs	ltr	unicode	udhr_crs.xml	4	90	0	30	1.0		0	crs_Latn.pdf	-4.62	55.45	sese1246	Indo-European	Africa	not endangered
 csa_Latn	Chinantec, Chiltepec	csa_Latn	csa	Latn	csa	ltr	unicode	udhr_csa.xml	4	96	0	30	0.854		0	csa_Latn.pdf	18.06	-96.22	chil1282	Otomanguean	North America	threatened
+csb_Latn	Kashubian	csb_Latn	csb	Latn	csb-Latn	ltr	omniglot	https://www.omniglot.com/udhr/slavic.htm	1	90	89	1	0.011				54.30	18.62	kash1274	Indo-European	Eurasia	threatened
 csw_Cans	Cree, Swampy	csw_Cans	csw	Cans	csw	ltr	unicode	udhr_csw.xml	4	90	20	23	0.667		0	csw_Cans.pdf	56.00	-95.00	swam1239	Algic	North America	threatened
 ctd_Latn	Chin, Tedim	ctd_Latn	ctd	Latn	ctd	ltr	unicode	udhr_ctd.xml	4	90	0	30	1.0		0	ctd_Latn.pdf	23.61	93.52	tedi1235	Sino-Tibetan	Eurasia	not endangered
 cym_Latn	Welsh	cym_Latn	cym	Latn	cy	ltr	unicode	udhr_cym.xml	4	95	0	30	0.863		0	cym_Latn.pdf	52.00	-4.00	wels1247	Indo-European	Eurasia	threatened
@@ -125,9 +139,11 @@ dga_Latn	Dagaare, Southern	dga_Latn	dga	Latn	dga	ltr	unicode	udhr_dga.xml	4	90	0
 dhi_Deva	Dhimal (Dhemal)	dhi_Deva	dhi	Deva	dhi	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/dhi.pdf	0	92	6	28	0.783			dhi_Deva.pdf	26.63	88.38	dhim1246	Sino-Tibetan	Eurasia	shifting
 dhw_Deva	Danuwar	dhw_Deva	dhw	Deva	dhw	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/dhw.pdf	0	89	0	30	0.82			dhw_Deva.pdf	27.09	85.91	koch1253	Indo-European	Eurasia	shifting
 dip_Latn	Dinka, Northeastern	dip_Latn	dip	Latn	dip	ltr	unicode	udhr_dip.xml	4	90	0	30	0.911		3	dip_Latn.pdf	9.28	31.84	nort2815	Nilotic	Africa	not endangered
+diq_Latn	Zazaki	diq_Latn	diq	Latn	diq-Latn	ltr	omniglot	https://www.omniglot.com/udhr/indoiranian.htm	1	90	89	1	0.011				38.61	39.64	diml1238	Indo-European	Eurasia	threatened
 div_Thaa	Maldivian	div_Thaa	div	Thaa	dv	rtl	unicode	udhr_div.xml	4	91	0	30	0.956		0	div_Thaa.pdf	3.83	73.07	dhiv1236	Indo-European	Eurasia	not endangered
 dje_Latn	Zarma	dje_Latn	dje	Latn	dje	ltr	unicode	udhr_043.xml	4	88	0	30	0.977		0	dje_Latn.pdf	12.86	2.41	zarm1239	Songhay	Africa	not endangered
 dry_Deva	Darai	dry_Deva	dry	Deva	dry	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/dry.pdf	0	89	0	30	0.899			dry_Deva.pdf	27.86	84.14	dara1250	Indo-European	Eurasia	shifting
+dtp_Latn	Kadazandusun	dtp_Latn	dtp	Latn	dtp-Latn	ltr	omniglot	https://www.omniglot.com/udhr/austronesian.htm	1	90	89	1	0.011				6.03	116.68	cent2100	Austronesian	Papunesia	threatened
 duu_Latn	Drung	duu_Latn	duu	Latn	duu	ltr	unicode	udhr_020.xml	4	91	0	30	0.879		0	duu_Latn.pdf	28	98	drun1238	Sino-Tibetan	Eurasia	threatened
 dyo_Latn	Jola-Fonyi	dyo_Latn	dyo	Latn	dyo	ltr	unicode	udhr_dyo.xml	4	89	0	30	0.989		0	dyo_Latn.pdf	12.76	-15.74	jola1263	Atlantic-Congo	Africa	not endangered
 dyu_Latn	Jula	dyu_Latn	dyu	Latn	dyu	ltr	unicode	udhr_dyu.xml	4	90	0	30	1.0		0	dyu_Latn.pdf	10.45	-4.72	dyul1238	Mande	Africa	not endangered
@@ -138,6 +154,7 @@ ell_Grek_monotonic	Greek (monotonic)	ell_Grek	ell	Grek	el-monoton	ltr	unicode	ud
 ell_Grek_polytonic	Greek (polytonic)	ell_Grek	ell	Grek	el-polyton	ltr	unicode	udhr_ell_polytonic.xml	4	91	0	30	0.989		0		42.32	24.87	mode1248	Indo-European	Eurasia	not endangered
 emk_Latn	Maninkakan, Eastern	emk_Latn	emk	Latn	man	ltr	unicode	udhr_emk.xml	4	90	0	30	0.911		0	emk_Latn.pdf	9.33	-10.54	east2426	Mande	Africa	not endangered
 eng_Latn	English	eng_Latn	eng	Latn	en	ltr	unicode	udhr_eng.xml	4	90	0	30	1.0		0	eng_Latn.pdf	53.00	-1.00	stan1293	Indo-European	Africa;Eurasia;South America	not endangered
+eng_Shaw	English, Shavian	eng_Shaw	eng	Shaw	en-Shaw	ltr	omniglot	https://www.omniglot.com/udhr/alternative.htm	1	90	89	1	0.011				53.00	-1.00	stan1293	Indo-European	Africa;Eurasia;South America	not endangered
 epo_Latn	Esperanto	epo_Latn	epo	Latn	eo	ltr	unicode	udhr_epo.xml	4	91	0	30	0.989		0	epo_Latn.pdf	49.33	2.81	espe1235	Artificial Language	Eurasia	not endangered
 ese_Latn	Ese Ejja	ese_Latn	ese	Latn	ese	ltr	unicode	udhr_ese.xml	4	68	0	30	0.75		2	ese_Latn.pdf	-11.00	-66.00	esee1248	Pano-Tacanan	South America	threatened
 eus_Latn	Basque	eus_Latn	eus	Latn	eu	ltr	unicode	udhr_eus.xml	4	90	0	30	1.0		0	eus_Latn.pdf	43.28	-1.32	basq1248	isolate	Eurasia	threatened
@@ -145,6 +162,7 @@ eve_Cyrl	Even	eve_Cyrl	eve	Cyrl	eve	ltr	unicode	udhr_eve.xml	4	80	0	30	0.938		0	
 evn_Cyrl	Evenki	evn_Cyrl	evn	Cyrl	evn	ltr	unicode	udhr_evn.xml	4	90	0	30	0.911		0	evn_Cyrl.pdf	53.85	108.63	even1259	Tungusic	Eurasia	shifting
 ewe_Latn	Éwé	ewe_Latn	ewe	Latn	ee	ltr	unicode	udhr_ewe.xml	4	90	0	30	1.0		0	ewe_Latn.pdf	6.46	0.81	ewee1241	Atlantic-Congo	Africa	not endangered
 ewo_Latn	Ewondo	ewo_Latn	ewo	Latn	ewo	ltr	unicode	udhr_btb.xml	4	90	0	30	0.911	yes	0	ewo_Latn.pdf	4.21	11.94	ewon1239	Atlantic-Congo	Africa	not endangered
+ext_Latn	Extremaduran	ext_Latn	ext	Latn	ext-Latn	ltr	omniglot	https://www.omniglot.com/udhr/romance.htm	1	90	89	1	0.011				39.19	-6.10	extr1243	Indo-European	Eurasia	shifting
 fao_Latn	Faroese	fao_Latn	fao	Latn	fo	ltr	unicode	udhr_fao.xml	4	90	0	30	1.0		0	fao_Latn.pdf	62.07	-6.88	faro1244	Indo-European	Eurasia	threatened
 fat_Latn	Fante	fat_Latn	fat	Latn	ak	ltr	unicode	udhr_aka_fante.xml	4	92	0	30	0.891		0	fat_Latn.pdf	6.35	-1.33	fant1241	Atlantic-Congo	Africa	not endangered
 fat_Latn_2	Fante	fat_Latn	fat	Latn	fat	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/tws3.pdf	0	85	0	30	0.941			fat_Latn_2.pdf	6.35	-1.33	fant1241	Atlantic-Congo	Africa	not endangered
@@ -159,6 +177,7 @@ frp_Latn_fribourg	Francoprovençal (Fribourg)	frp_Latn	frp	Latn	frp	ltr	unicode	
 frp_Latn_savoie	Francoprovençal (Savoie)	frp_Latn	frp	Latn	frp	ltr	unicode	udhr_oci_2.xml	4	92	0	30	0.978		0	frp_Latn_savoie.pdf	45.59	6.76	fran1260	Indo-European	Eurasia	shifting
 frp_Latn_valais	Francoprovençal (Valais)	frp_Latn	frp	Latn	frp	ltr	unicode	udhr_oci_4.xml	4	92	0	30	0.978		0	frp_Latn_valais.pdf	46.18	7.40	fran1260	Indo-European	Eurasia	shifting
 frp_Latn_vaud	Francoprovençal (Vaud)	frp_Latn	frp	Latn	frp	ltr	unicode	udhr_oci_3.xml	4	91	0	30	0.989		0	frp_Latn_vaud.pdf	46.36	7.08	fran1260	Indo-European	Eurasia	shifting
+frr_Latn	North Frisian (Mooring)	frr_Latn	frr	Latn	frr-Latn	ltr	omniglot	https://www.omniglot.com/udhr/germanic.htm	1	90	89	1	0.011				54.64	8.58	nort2626	Indo-European	Eurasia	shifting
 fry_Latn	Frisian, Western	fry_Latn	fry	Latn	fy	ltr	unicode	udhr_fri.xml	4	91	0	30	0.989		0	fry_Latn.pdf	53.14	5.86	west2354	Indo-European	Eurasia	not endangered
 fuf_Adlm	Pular (Adlam)	fuf_Adlm	fuf	Adlm	fuf-Adlm	rtl	unicode	udhr_fuf_adlm.xml	4	90	0	30	1.0		0		12.18	-12.73	pula1262	Atlantic-Congo	Africa	not endangered
 fuf_Latn	Pular	fuf_Latn	fuf	Latn	fuf	ltr	unicode	udhr_fuf.xml	4	90	0	30	1.0		0		12.18	-12.73	pula1262	Atlantic-Congo	Africa	not endangered
@@ -167,12 +186,16 @@ fuv_Latn	Fulfulde, Nigerian	fuv_Latn	fuv	Latn	fuv	ltr	unicode	udhr_fuv.xml	4	90	
 fuv_Latn_2	Fulfulde, Nigerian (2)	fuv_Latn	fuv	Latn	fuv	ltr	unicode	udhr_fuv2.xml	4	84	0	30	0.976		0	fuv_Latn_2.pdf;fuv_Latn_2.2.pdf	11.00	11.12	nige1253	Atlantic-Congo	Africa	not endangered
 fvr_Latn	Fur	fvr_Latn	fvr	Latn	fvr	ltr	unicode	udhr_fvr.xml	4	89	0	30	0.921		0		13.00	25.00	furr1244	Furan	Africa	not endangered
 gaa_Latn	Ga	gaa_Latn	gaa	Latn	gaa	ltr	unicode	udhr_gaa.xml	4	90	0	30	1.0		0	gaa_Latn.pdf	5.65	-0.19	gaaa1244	Atlantic-Congo	Africa	not endangered
+gag_Cyrl	Gagauz, Cyrillic	gag_Cyrl	gag	Cyrl	gag-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				44.60	28.03	gaga1249	Turkic	Eurasia	threatened
 gag_Latn	Gagauz	gag_Latn	gag	Latn	gag	ltr	unicode	udhr_gag.xml	4	95	0	30	0.863		0	gag_Latn.pdf	44.60	28.03	gaga1249	Turkic	Eurasia	threatened
 gan_Hans	Chinese, Gan	gan_Hans	gan	Hans	gan	ltr	unicode	udhr_gan.xml	4	90	0	30	1.0		0	gan_Hans.pdf	28.00	105.00	ganc1239	Sino-Tibetan	Eurasia	not endangered
 gaz_Latn	Oromo, Borana-Arsi-Guji	gaz_Latn	gaz	Latn	om	ltr	unicode	udhr_gax.xml	4	91	0	30	0.989		0	gaz_Latn.pdf	1.06	37.88	west2721	Afro-Asiatic	Africa	not endangered
 gbm_Deva	Garhwali	gbm_Deva	gbm	Deva	gbm	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/gbm.pdf	0	90	0	30	1.0			gbm_Deva.pdf	30.51	78.72	garh1243	Indo-European	Eurasia	threatened
+gcf_Latn	Guadeloupean Creole	gcf_Latn	gcf	Latn	gcf-Latn	ltr	omniglot	https://www.omniglot.com/udhr/creoles.htm	1	90	89	1	0.011				16.30	-61.41	guad1242	Indo-European	North America	not endangered
+gcr_Latn	French Guianese Creole	gcr_Latn	gcr	Latn	gcr-Latn	ltr	omniglot	https://www.omniglot.com/udhr/creoles.htm	1	90	89	1	0.011				4.95	-52.73	guia1246	Indo-European	South America	not endangered
 gej_Latn	Gen	gej_Latn	gej	Latn	gej	ltr	unicode	udhr_hna.xml	4	90	0	30	1.0		0	gej_Latn.pdf	6.26	1.68	genn1243	Atlantic-Congo	Africa	not endangered
 gex_Latn	Garre	gex_Latn	gex	Latn	gex	ltr	unicode	udhr_065.xml	4	81	19	30	0.765		0	gex_Latn.pdf	2.30	44.69	garr1259	Afro-Asiatic	Africa	threatened
+gez_Ethi	Geez	gez_Ethi	gez	Ethi	gez-Ethi	ltr	omniglot	https://www.omniglot.com/udhr/afroasiatic.htm	1	90	89	1	0.011				10.13	40.68	geez1241	Afro-Asiatic	Africa	extinct
 gjn_Latn	Gonja	gjn_Latn	gjn	Latn	gjn	ltr	unicode	udhr_gjn.xml	4	90	0	30	1.0		0	gjn_Latn.pdf	8.49	-0.73	gonj1241	Atlantic-Congo	Africa	not endangered
 gkp_Latn	Kpelle, Guinea	gkp_Latn	gkp	Latn	gkp	ltr	unicode	udhr_gkp.xml	4	89	0	30	0.989		0	gkp_Latn.pdf;gkp_Latn.2.pdf;gkp_Latn.3.pdf	7.93	-8.99	guin1254	Mande	Africa	not endangered
 gla_Latn	Gaelic, Scottish	gla_Latn	gla	Latn	gd	ltr	unicode	udhr_gla.xml	4	97	0	30	0.928		0	gla_Latn.pdf	56.76	-5.24	scot1245	Indo-European	Eurasia	shifting
@@ -181,7 +204,9 @@ gle_Latn	Gaelic, Irish	gle_Latn	gle	Latn	ga	ltr	unicode	udhr_gle.xml	4	88	0	30	0
 gle_Latn_2	Irish Gaelic	gle_Latn	gle	Latn	gle	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/gli1.pdf	0	84	0	30	0.917			gle_Latn_2.pdf	53.22	-7.62	iris1253	Indo-European	Eurasia	shifting
 glg_Latn	Galician	glg_Latn	glg	Latn	gl	ltr	unicode	udhr_glg.xml	4	90	0	30	1.0		0	glg_Latn.pdf	42.24	-7.53	gali1258	Indo-European	Eurasia	not endangered
 glv_Latn	Manx	glv_Latn	glv	Latn	gv	ltr	unicode	udhr_glv.xml	4	90	0	30	1.0		0	glv_Latn.pdf	54.23	-4.85	manx1243	Indo-European	Eurasia	extinct
+gmh_Latn	Middle High German	gmh_Latn	gmh	Latn	gmh-Latn	ltr	omniglot	https://www.omniglot.com/udhr/germanic.htm	1	90	89	1	0.011				48.25	10.60	midd1343	Indo-European	Eurasia	extinct
 gno_Deva	Gondi, Northern	gno_Deva	gno	Deva	gno	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/gno.pdf	0	92	0	30	0.87			gno_Deva.pdf	18.16	81.38	nort2702	Dravidian	Eurasia	threatened
+got_Goth	Gothic	got_Goth	got	Goth	got-Goth	ltr	omniglot	https://www.omniglot.com/udhr/germanic.htm	1	90	89	1	0.011				46.93	29.98	goth1244	Indo-European	Eurasia	extinct
 gqu_Latn	Qau Gelao	gqu_Latn	gqu	Latn	gqu	ltr	unicode	udhr_022.xml	4	90	0	30	1.0	yes	0	gqu_Latn.pdf	26.16	106.16	qaua1234	Tai-Kadai	Eurasia	moribund
 gsw_Latn	Alemannisch (Elsassisch)	gsw_Latn	gsw	Latn	gsw	ltr	unicode	udhr_gsw1.xml	4	90	0	30	1.0		0	gsw_Latn.pdf	48.61	7.49	swis1247	Indo-European	Eurasia	threatened
 guc_Latn	Wayuu	guc_Latn	guc	Latn	guc	ltr	unicode	udhr_guc.xml	4	91	0	30	0.989		0	guc_Latn.pdf	10.23	-71.81	wayu1243	Arawakan	South America	threatened
@@ -206,6 +231,7 @@ heb_Hebr	Hebrew	heb_Hebr	heb	Hebr	he	rtl	unicode	udhr_heb.xml	4	89	0	30	1.0		14	
 hil_Latn	Hiligaynon	hil_Latn	hil	Latn	hil	ltr	unicode	udhr_hil.xml	4	89	0	30	1.0		0	hil_Latn.pdf	10.40	122.97	hili1240	Austronesian	Papunesia	not endangered
 hin_Deva	Hindi	hin_Deva	hin	Deva	hi	ltr	unicode	udhr_hin.xml	4	92	0	30	0.978		0	hin_Deva.pdf	25.00	77.00	hind1269	Indo-European	Eurasia	not endangered
 hlt_Latn	Chin, Matu	hlt_Latn	hlt	Latn	hlt	ltr	unicode	udhr_hlt.xml	4	93	2	30	0.86		0	hlt_Latn.pdf	23.31	92.83	ngal1291	Sino-Tibetan	Eurasia	not endangered
+hmr_Latn	Hmar	hmr_Latn	hmr	Latn	hmr-Latn	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				24.75	93.55	hmar1241	Sino-Tibetan	Eurasia	threatened
 hms_Latn	Hmong, Southern Qiandong	hms_Latn	hms	Latn	hms	ltr	unicode	udhr_hms.xml	4	92	0	30	0.891		0	hms_Latn.pdf	25.66	108.53	sout2754	Hmong-Mien	Eurasia	not endangered
 hnd_Arab	Hindko	hnd_Arab	hnd	Arab	hnd	rtl	fli	https://www.fli-online.org/site/wp-content/uploads/2017/08/UN-HR-Translation-Hindko-.pdf	0	93	0	30	0.828			hnd_Arab.pdf	33.21	72.17	sout2668	Indo-European	Eurasia	not endangered
 hne_Deva	Chhattisgarhi	hne_Deva	hne	Deva	hne	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/hne.pdf	0	92	0	30	0.891			hne_Deva.pdf	20.36	82.05	chha1249	Indo-European	Eurasia	not endangered
@@ -222,12 +248,14 @@ hus_Latn_hsf	Huastec (Sierra de Otontepec)	hus_Latn	hus	Latn	hus	ltr	unicode	udh
 hus_Latn_hva	Huastec (San Luís Potosí)	hus_Latn	hus	Latn	hus	ltr	unicode	udhr_hva.xml	4	90	0	30	0.989		0	hus_Latn_hva.pdf	21.62	-98.50	huas1242	Mayan	North America	shifting
 huu_Latn	Huitoto, Murui	huu_Latn	huu	Latn	huu	ltr	unicode	udhr_huu.xml	4	91	1	30	0.978		0	huu_Latn.pdf	-1.14	-73.83	muru1274	Huitotoan	South America	shifting
 hye_Armn	Armenian	hye_Armn	hye	Armn	hy	ltr	unicode	udhr_hye.xml	4	103	0	30	0.874		0	hye_Armn.pdf	40.00	45.00	nucl1235	Indo-European	Eurasia	not endangered
+hyw_Armn	Western Armenian	hyw_Armn	hyw	Armn	hyw-Armn	ltr	omniglot	https://www.omniglot.com/udhr/ie-other.htm	1	90	89	1	0.011				40.19	44.48	homs1234	Indo-European	Eurasia	threatened
 ibo_Latn	Igbo	ibo_Latn	ibo	Latn	ig	ltr	unicode	udhr_ibo.xml	4	90	0	30	1.0		0	ibo_Latn.pdf	4.63	7.23	nucl1417	Atlantic-Congo	Africa	not endangered
 ido_Latn	Ido	ido_Latn	ido	Latn	io	ltr	unicode	udhr_ido.xml	4	93	4	30	0.935		1	ido_Latn.pdf	-75	20	idoo1234	Artificial Language	Eurasia	
 idu_Latn	Idoma	idu_Latn	idu	Latn	idu	ltr	unicode	udhr_idu.xml	4	84	1	30	0.964		0	idu_Latn.pdf	7.19	8.15	idom1241	Atlantic-Congo	Africa	not endangered
 iii_Yiii	Nuosu	iii_Yiii	iii	Yiii	ii	ltr	unicode	udhr_iii.xml	4	89	0	30	0.921		0	iii_Yiii.pdf	28.19	102.12	sich1238	Sino-Tibetan	Eurasia	not endangered
 ijs_Latn	Ijo, Southeast	ijs_Latn	ijs	Latn	ijs	ltr	unicode	udhr_ijs.xml	4	83	1	30	0.976		1	ijs_Latn.pdf	5.03	6.33	sout2774	Ijoid	Africa	threatened
 ike_Cans	Inuktitut, Eastern Canadian	ike_Cans	ike	Cans	iu	ltr	unicode	udhr_ike.xml	4	90	20	23	0.667		0	ike_Cans.pdf	62.17	-75.61	east2534	Eskimo-Aleut	North America	threatened
+ile_Latn	Interlingue	ile_Latn	ile	Latn	ie-Latn	ltr	omniglot	https://www.omniglot.com/udhr/ials.htm	1	90	89	1	0.011						inte1260	Artificial Language		
 ilo_Latn	Ilocano	ilo_Latn	ilo	Latn	ilo	ltr	unicode	udhr_ilo.xml	4	89	0	30	1.0		0	ilo_Latn.pdf	15.94	120.99	ilok1237	Austronesian	Papunesia	not endangered
 ina_Latn	Interlingua	ina_Latn	ina	Latn	ia	ltr	unicode	udhr_ina.xml	4	91	0	30	0.989		0	ina_Latn.pdf	48.20	2.62	inte1239	Artificial Language	Eurasia	
 ind_Latn	Indonesian	ind_Latn	ind	Latn	id	ltr	unicode	udhr_ind.xml	4	90	0	30	1.0		0	ind_Latn.pdf	-7.33	109.72	indo1316	Austronesian	Papunesia	not endangered
@@ -237,16 +265,20 @@ ita_Latn	Italian	ita_Latn	ita	Latn	it	ltr	unicode	udhr_ita.xml	4	91	0	30	0.989		
 jam_Latn	Jamaican Creole English	jam_Latn	jam	Latn	jam	ltr	unicode	udhr_055.xml	4	90	0	30	1.0		0	jam_Latn.pdf	18.13	-77.26	jama1262	Indo-European	North America	not endangered
 jav_Java	Javanese (Javanese)	jav_Java	jav	Java	jv-Java	ltr	unicode	udhr_jav_java.xml	4	91	0	30	0.989		0		-0.57	110.89	java1254	Austronesian	Papunesia	not endangered
 jav_Latn	Javanese (Latin)	jav_Latn	jav	Latn	jv	ltr	unicode	udhr_jav.xml	4	91	0	30	0.989		0	jav_Latn.pdf	-0.57	110.89	java1254	Austronesian	Papunesia	not endangered
+jbo_Latn	Lojban	jbo_Latn	jbo	Latn	jbo-Latn	ltr	omniglot	https://www.omniglot.com/udhr/ials.htm	1	90	89	1	0.011						lojb1234	Artificial Language	North America	
 jii_Latn	Jiiddu	jii_Latn	jii	Latn	jii	ltr	unicode	udhr_066.xml	4	83	0	30	0.94		0	jii_Latn.pdf	1.84	44.13	jiid1238	Afro-Asiatic	Africa	threatened
 jiv_Latn	Shuar	jiv_Latn	jiv	Latn	jiv	ltr	unicode	udhr_jiv.xml	4	94	0	30	0.872		3	jiv_Latn.pdf	-3.45	-78.19	shua1257	Chicham	South America	threatened
 jpn_Jpan	Japanese	jpn_Jpan	jpn	Jpan	ja	ltr	unicode	udhr_jpn.xml	4	91	0	30	0.901		0	jpn_Jpan.pdf	35.00	135.00	nucl1643	Japonic	Eurasia	not endangered
 jpn_Jpan_osaka	Japanese (Osaka)	jpn_Jpan	jpn	Jpan	ja	ltr	unicode	udhr_jpn_osaka.xml	4	90	0	30	1.0		0	jpn_Jpan_osaka.pdf	34.69	135.50	nucl1643	Japonic	Eurasia	not endangered
 jpn_Jpan_tokyo	Japanese (Tokyo)	jpn_Jpan	jpn	Jpan	ja	ltr	unicode	udhr_jpn_tokyo.xml	4	90	0	30	1.0		0	jpn_Jpan_tokyo.pdf	35.68	139.68	nucl1643	Japonic	Eurasia	not endangered
+jra_Latn	Jarai	jra_Latn	jra	Latn	jra-Latn	ltr	omniglot	https://www.omniglot.com/udhr/austronesian.htm	1	90	89	1	0.011				13.62	107.81	jara1266	Austronesian	Eurasia	not endangered
 kaa_Cyrl	Karakalpak	kaa_Cyrl	kaa	Cyrl	kaa	ltr	unicode	udhr_kaa.xml	4	91	0	30	0.989		0	kaa_Cyrl.pdf	42.47	59.6	kara1467	Turkic	Eurasia	not endangered
+kaa_Latn	Karakalpak, Latin	kaa_Latn	kaa	Latn	kaa-Latn	ltr	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				39.98	63.32	kara1467	Turkic	Eurasia	not endangered
 kab_Latn	Kabyle	kab_Latn	kab	Latn	kab	ltr	unicode	udhr_tzm.xml	4	91	0	30	0.989	yes	0	kab_Latn.pdf	36.41	4.76	kaby1243	Afro-Asiatic	Africa	threatened
 kab_Latn_2	Kabyle	kab_Latn	kab	Latn	kab	ltr	unicode	udhr_071.xml	4	90	0	30	1.0		5	kab_Latn_2.pdf;kab_Latn_2.2.pdf	36.41	4.76	kaby1243	Afro-Asiatic	Africa	threatened
 kal_Latn	Inuktitut, Greenlandic	kal_Latn	kal	Latn	kl	ltr	unicode	udhr_kal.xml	4	91	1	30	0.89		0	kal_Latn.pdf	69.38	-52.86	kala1399	Eskimo-Aleut	North America	threatened
 kan_Knda	Kannada	kan_Knda	kan	Knda	kn	ltr	unicode	udhr_kan.xml	4	89	0	30	1.0		0	kan_Knda.pdf	13.59	76.12	nucl1305	Dravidian	Eurasia	not endangered
+kas_Arab	Kashmiri	kas_Arab	kas	Arab	ks-Arab	rtl	omniglot	https://www.omniglot.com/udhr/indoiranian.htm	1	90	89	1	0.011				34.17	74.33	kash1277	Indo-European	Eurasia	not endangered
 kat_Geor	Georgian	kat_Geor	kat	Geor	ka	ltr	unicode	udhr_kat.xml	4	90	0	30	1.0		0	kat_Geor.pdf	39.37	45.81	nucl1302	Kartvelian	Eurasia	not endangered
 kaz_Cyrl	Kazakh	kaz_Cyrl	kaz	Cyrl	kk	ltr	unicode	udhr_kaz.xml	4	90	0	30	1.0		5	kaz_Cyrl.pdf	41.87	65.77	kaza1248	Turkic	Eurasia	not endangered
 kbd_Cyrl	Kabardian	kbd_Cyrl	kbd	Cyrl	kbd	ltr	unicode	udhr_kbd.xml	4	87	0	30	0.931		0	kbd_Cyrl.pdf	43.51	43.39	kaba1278	Abkhaz-Adyge	Eurasia	threatened
@@ -279,7 +311,10 @@ kor_Hang_yanbian	Korean (Yanbian)	kor_Hang	kor	Kore	ko	ltr	unicode	udhr_026.xml	
 kqn_Latn	Kaonde	kqn_Latn	kqn	Latn	kqn	ltr	unicode	udhr_kqn.xml	4	90	0	30	1.0		0	kqn_Latn.pdf	-12.41	25.76	kaon1241	Atlantic-Congo	Africa	not endangered
 kqs_Latn	Kissi, Northern	kqs_Latn	kqs	Latn	kqs	ltr	unicode	udhr_kqs.xml	4	89	0	30	0.989		0	kqs_Latn.pdf	9.183333	-10.1	nort2765	Atlantic-Congo	Africa	not endangered
 kra_Deva	Kumal (Kumhali)	kra_Deva	kra	Deva	kra	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kra.pdf	0	82	0	30	0.976			kra_Deva.pdf	27.83	84.14	kumh1238	Indo-European	Eurasia	shifting
+krc_Cyrl	Karachay-Balkar	krc_Cyrl	krc	Cyrl	krc-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				43.56	42.26	kara1465	Turkic	Eurasia	threatened
 kri_Latn	Krio	kri_Latn	kri	Latn	kri	ltr	unicode	udhr_kri.xml	4	98	3	30	0.806		0	kri_Latn.pdf	10.88	-14.32	krio1253	Indo-European	Africa	not endangered
+krr_Khmr	Krung	krr_Khmr	krr	Khmr	krr-Khmr	ltr	omniglot	https://www.omniglot.com/udhr/austroasiatic.htm	1	90	89	1	0.011				13.57	106.76	krun1240	Austroasiatic	Eurasia	threatened
+ksw_Mymr	S'gaw Karen	ksw_Mymr	ksw	Mymr	ksw-Mymr	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				17.99	97.71	sgaw1245	Sino-Tibetan	Eurasia	not endangered
 ktu_Latn	Kituba	ktu_Latn	ktu	Latn	ktu	ltr	unicode	udhr_ktu.xml	4	90	0	30	1.0		0	ktu_Latn.pdf	-2.30	17.15	kitu1246	Atlantic-Congo	Africa	not endangered
 ktu_Latn_2	Kituba (2)	ktu_Latn	ktu	Latn	ktu	ltr	unicode	udhr_030.xml	4	90	0	30	1.0		0	ktu_Latn_2.pdf	-2.30	17.15	kitu1246	Atlantic-Congo	Africa	not endangered
 kwi_Latn	Awa-Cuaiquer	kwi_Latn	kwi	Latn	kwi	ltr	unicode	udhr_kwi.xml	4	97	4	29	0.784		0	kwi_Latn.pdf	1.22	-78.34	awac1239	Barbacoan	South America	threatened
@@ -289,12 +324,17 @@ lao_Laoo	Lao	lao_Laoo	lao	Laoo	lo	ltr	unicode	udhr_lao.xml	4	93	0	30	0.968		0		1
 lat_Latn	Latin	lat_Latn	lat	Latn	la	ltr	unicode	udhr_lat.xml	4	90	0	30	1.0		0	lat_Latn.pdf	41.90	12.45	lati1261	Indo-European	Eurasia	extinct
 lat_Latn_2	Latin (1)	lat_Latn	lat	Latn	la	ltr	unicode	udhr_lat_1.xml	4	91	0	30	0.989		0	lat_Latn_2.pdf	41.90	12.45	lati1261	Indo-European	Eurasia	extinct
 lep_Deva	Lepcha (Nünpa, Rong, Rongpa)	lep_Deva	lep	Deva	lep	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/lep.pdf	0	88	0	30	0.545			lep_Deva.pdf	27.09	88.57	lepc1244	Sino-Tibetan	Eurasia	moribund
+lfn_Cyrl	Lingua Franca Nova, Cyrillic	lfn_Cyrl	lfn	Cyrl	lfn-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/ials.htm	1	90	89	1	0.011						ling1267	Artificial Language	North America	
+lfn_Latn	Lingua Franca Nova	lfn_Latn	lfn	Latn	lfn-Latn	ltr	omniglot	https://www.omniglot.com/udhr/ials.htm	1	90	89	1	0.011						ling1267	Artificial Language	North America	
 lia_Latn	Limba, West-Central	lia_Latn	lia	Latn	lia	ltr	unicode	udhr_lia.xml	4	91	12	30	0.769		0	lia_Latn.pdf	9.52	-12.31	west2450	Atlantic-Congo	Africa	not endangered
 lij_Latn	Ligurian	lij_Latn	lij	Latn	lij	ltr	unicode	udhr_lij.xml	4	90	0	30	1.0		0	lij_Latn.pdf	44.08	7.91	ligu1248	Indo-European	Eurasia	shifting
 lin_Latn	Lingala	lin_Latn	lin	Latn	ln	ltr	unicode	udhr_lin.xml	4	90	0	30	0.911		0	lin_Latn.pdf	1.40	19.78	ling1263	Atlantic-Congo	Africa	not endangered
 lin_Latn_tones	Lingala (tones)	lin_Latn	lin	Latn	ln	ltr	unicode	udhr_lin_tones.xml	4	87	0	30	0.943		0		1.40	19.78	ling1263	Atlantic-Congo	Africa	not endangered
 lit_Latn	Lithuanian	lit_Latn	lit	Latn	lt	ltr	unicode	udhr_lit.xml	4	90	0	30	1.0		0	lit_Latn.pdf	55.14	23.96	lith1251	Indo-European	Eurasia	not endangered
+liv_Latn	Livonian	liv_Latn	liv	Latn	liv-Latn	ltr	omniglot	https://www.omniglot.com/udhr/uralic.htm	1	90	89	1	0.011				57.57	22.03	livv1244	Uralic	Eurasia	extinct
+ljp_Latn	Lampung Api	ljp_Latn	ljp	Latn	ljp-Latn	ltr	omniglot	https://www.omniglot.com/udhr/austronesian.htm	1	90	89	1	0.011				-5.73	105.04	lamp1243	Austronesian	Papunesia	threatened
 lld_Latn	Ladin	lld_Latn	lld	Latn	lld	ltr	unicode	udhr_lld.xml	4	91	0	30	0.989		0	lld_Latn.pdf	46.61	11.89	ladi1250	Indo-European	Eurasia	shifting
+lmo_Latn	Lombard	lmo_Latn	lmo	Latn	lmo-Latn	ltr	omniglot	https://www.omniglot.com/udhr/romance.htm	1	90	89	1	0.011				45.88	9.40	lomb1257	Indo-European	Eurasia	not endangered
 lns_Latn	Lamnso'	lns_Latn	lns	Latn	lns	ltr	unicode	udhr_lns.xml	4	89	0	30	0.989		0	lns_Latn.pdf	6.40	11.07	lamn1239	Atlantic-Congo	Africa	not endangered
 lob_Latn	Lobi	lob_Latn	lob	Latn	lob	ltr	unicode	udhr_lob.xml	4	89	0	30	1.0		0	lob_Latn.pdf	9.96	-3.34	lobi1245	Atlantic-Congo	Africa	not endangered
 lot_Latn	Otuho	lot_Latn	lot	Latn	lot	ltr	unicode	udhr_lot.xml	4	90	31	29	0.556		40	lot_Latn.pdf	4.16	32.66	otuh1238	Nilotic	Africa	not endangered
@@ -327,27 +367,35 @@ men_Latn	Mende	men_Latn	men	Latn	men	ltr	unicode	udhr_men.xml	4	95	0	30	0.863		0
 mfe_Latn	Morisyen	mfe_Latn	mfe	Latn	mfe	ltr	unicode	udhr_052.xml	4	91	0	30	0.989		20	mfe_Latn.pdf	-20.26	57.55	mori1278	Indo-European	Africa	not endangered
 mfq_Latn	Moba	mfq_Latn	mfq	Latn	mfq	ltr	unicode	udhr_mfq.xml	4	90	0	30	0.911		0	mfq_Latn.pdf	8.00	1.00	moba1244	Atlantic-Congo	Africa	not endangered
 mgp_Deva	Magar (Dhut)	mgp_Deva	mgp	Deva	mgp	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/ma2.pdf	0	88	0	30	0.898			mgp_Deva.pdf	27.41	87.06	east2352	Sino-Tibetan	Eurasia	shifting
+mhr_Cyrl	Meadow Mari	mhr_Cyrl	mhr	Cyrl	mhr-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/uralic.htm	1	90	89	1	0.011				55.83	48.41	east2328	Uralic	Eurasia	threatened
 mic_Latn	Micmac	mic_Latn	mic	Latn	mic	ltr	unicode	udhr_mic.xml	4	89	0	30	1.0		0	mic_Latn.pdf	45.99	-65.58	mikm1235	Algic	North America	shifting
+min_Arab	Minangkabau, Jawi	min_Arab	min	Arab	min-Arab	rtl	omniglot	https://www.omniglot.com/udhr/austronesian.htm	1	90	89	1	0.011				-0.90	100.44	mina1268	Austronesian	Papunesia	threatened
 min_Latn	Minangkabau	min_Latn	min	Latn	min	ltr	unicode	udhr_min.xml	4	91	0	30	0.989		1	min_Latn.pdf	-0.90	100.44	mina1268	Austronesian	Papunesia	threatened
 min_Latn_2023	Minangkabau (2)	min_Latn	min	Latn	min	ltr	unicode	udhr_048.xml	4	90	0	30	1.0		0	min_Latn_2023.pdf	-0.90	100.44	mina1268	Austronesian	Papunesia	threatened
 miq_Latn	Mískito	miq_Latn	miq	Latn	miq	ltr	unicode	udhr_miq.xml	4	83	1	30	0.964		0	miq_Latn.pdf	15.16	-84.29	misk1235	Misumalpan	North America	not endangered
+mjw_Latn	Karbi	mjw_Latn	mjw	Latn	mjw-Latn	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				25.73	93.05	karb1241	Sino-Tibetan	Eurasia	not endangered
 mkd_Cyrl	Macedonian	mkd_Cyrl	mkd	Cyrl	mk	ltr	unicode	udhr_mkd.xml	4	91	0	30	0.989		0	mkd_Cyrl.pdf	41.60	21.79	mace1250	Indo-European	Eurasia	not endangered
 mlt_Latn	Maltese	mlt_Latn	mlt	Latn	mt	ltr	unicode	udhr_mlt.xml	4	91	0	30	0.989		0	mlt_Latn.pdf	35.89	14.45	malt1254	Afro-Asiatic	Eurasia	not endangered
 mmd_Latn	Maonan	mmd_Latn	mmd	Latn	mmd	ltr	unicode	udhr_014.xml	4	91	1	30	0.89	yes	0	mmd_Latn.pdf	25.02	108.02	maon1241	Tai-Kadai	Eurasia	shifting
 mni_Beng	Manipuri	mni_Beng	mni	Beng	mni	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/bpy.pdf	0	86	6	28	0.756			mni_Beng.pdf	24.44	93.34	mani1292	Sino-Tibetan	Eurasia	threatened
+mni_Mtei	Manipuri, Meitei Mayek	mni_Mtei	mni	Mtei	mni-Mtei	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				24.44	93.34	mani1292	Sino-Tibetan	Eurasia	threatened
 mnw_Mymr	Mon	mnw_Mymr	mnw	Mymr	mnw	ltr	unicode	udhr_mnw.xml	4	90	0	30	0.978		0		10.0	100	monn1252	Austroasiatic	Eurasia	threatened
 mor_Latn	Moro	mor_Latn	mor	Latn	mor	ltr	unicode	udhr_mor.xml	4	90	0	30	1.0		0		11.00	30.00	moro1285	Heibanic	Africa	threatened
 mos_Latn	Mòoré	mos_Latn	mos	Latn	mos	ltr	unicode	udhr_mos.xml	4	89	1	30	0.91		0	mos_Latn.pdf	10.45	-1.17	moss1236	Atlantic-Congo	Africa	not endangered
 mri_Latn	Maori	mri_Latn	mri	Latn	mi	ltr	unicode	udhr_mri.xml	4	91	1	30	0.879		0	mri_Latn.pdf	-38.29	176.54	maor1246	Austronesian	Papunesia	shifting
 mri_Latn_2	Maori (2)	mri_Latn	mri	Latn	mi	ltr	unicode	udhr_069.xml	4	88	0	30	0.989		0	mri_Latn_2.pdf	-38.29	176.54	maor1246	Austronesian	Papunesia	shifting
+mrw_Latn	Maranao	mrw_Latn	mrw	Latn	mrw-Latn	ltr	omniglot	https://www.omniglot.com/udhr/austronesian.htm	1	90	89	1	0.011				7.79	124.17	mara1404	Austronesian	Papunesia	threatened
 mto_Latn	Mixe, Totontepec	mto_Latn	mto	Latn	mto	ltr	unicode	udhr_mto.xml	4	82	1	30	0.988		1	mto_Latn.pdf	17.22	-96.02	toto1305	Mixe-Zoque	North America	shifting
 mtp_Latn	Wichí Lhamtés Nocten	mtp_Latn	mtp	Latn	mtp	ltr	unicode	udhr_mtp.xml	4	78	1	30	0.885		0	mtp_Latn.pdf	-22.00	-64.00	wich1262	Mataguayan	South America	threatened
 mwl_Latn	Mirandese	mwl_Latn	mwl	Latn	mwl	ltr	unicode	udhr_044.xml	4	90	0	30	1.0		0	mwl_Latn.pdf	41.54	-6.38	mira1251	Indo-European	Eurasia	threatened
+mww_Latn	Hmong Daw	mww_Latn	mww	Latn	mww-Latn	ltr	omniglot	https://www.omniglot.com/udhr/hmong.htm	1	90	89	1	0.011				21.55	103.16	hmon1333	Hmong-Mien	Eurasia	not endangered
 mxi_Latn	Mozarabic	mxi_Latn	mxi	Latn	mxi	ltr	unicode	udhr_mxi.xml	4	90	0	30	1.0		0	mxi_Latn.pdf	37.88	-1.80	moza1249	Indo-European	Eurasia	extinct
 mxv_Latn	Mixtec, Metlatónoc	mxv_Latn	mxv	Latn	mxv	ltr	unicode	udhr_mxv.xml	4	94	0	30	0.862		0	mxv_Latn.pdf	17.05	-98.35	metl1238	Otomanguean	North America	threatened
 mya_Mymr	Burmese	mya_Mymr	mya	Mymr	my	ltr	unicode	udhr_mya.xml	4	91	0	30	0.901		0	mya_Mymr.pdf	20.79	93.97	nucl1310	Sino-Tibetan	Eurasia	not endangered
 mzi_Latn	Mazatec, Ixcatlán	mzi_Latn	mzi	Latn	mzi	ltr	unicode	udhr_mzi.xml	4	99	1	30	0.818		0	mzi_Latn.pdf	18.15	-96.57	ixca1246	Otomanguean	North America	threatened
 nan_Hans	Chinese, Min Nan	nan_Hans	nan	Hans	nan	ltr	unicode	udhr_nan.xml	4	90	0	30	1.0		0	nan_Hans.pdf	25.00	116.00	minn1241	Sino-Tibetan	Eurasia	not endangered
+nan_Latn	Taiwanese Hokkien, Pe̍h-ōe-jī	nan_Latn	nan	Latn	nan-Latn	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				24.50	118.17	minn1241	Sino-Tibetan	Eurasia	not endangered
+nap_Latn	Neapolitan	nap_Latn	nap	Latn	nap-Latn	ltr	omniglot	https://www.omniglot.com/udhr/romance.htm	1	90	89	1	0.011				39.23	16.42	neap1235	Indo-European	Eurasia	threatened
 nav_Latn	Navajo	nav_Latn	nav	Latn	nv	ltr	unicode	udhr_nav.xml	4	89	0	30	1.0		0	nav_Latn.pdf	36.21	-110.08	nava1243	Athabaskan-Eyak-Tlingit	North America	not endangered
 nch_Latn_huas1257	Nahuatl, Huasteca	nch_Latn	nch	Latn	nch	ltr	unicode	udhr_nhn.xml	4	93	1	30	0.871	yes	0	nch_Latn_huas1257.pdf	21.18	-98.37	huas1257	Uto-Aztecan	North America	
 nde_Latn	Ndebele, North	nde_Latn	nde	Latn	nd	ltr	unicode	udhr_nbl.xml	4	89	0	30	1.0	yes	0	nde_Latn.pdf	-20.25	27.41	nort2795	Atlantic-Congo	Africa	not endangered
@@ -362,9 +410,11 @@ njo_Latn	Naga, Ao	njo_Latn	njo	Latn	njo	ltr	unicode	udhr_njo.xml	4	103	6	30	0.79
 nku_Latn	Kulango, Bouna	nku_Latn	nku	Latn	nku	ltr	unicode	udhr_nku.xml	4	88	5	30	0.864		0	nku_Latn.pdf	8.46	-2.75	boun1243	Atlantic-Congo	Africa	not endangered
 nld_Latn	Dutch	nld_Latn	nld	Latn	nl	ltr	unicode	udhr_nld.xml	4	90	0	30	1.0		1	nld_Latn.pdf	52.00	5.00	dutc1256	Indo-European	Eurasia	not endangered
 nno_Latn	Norwegian, Nynorsk	nno_Latn	nno	Latn	nn	ltr	unicode	udhr_nno.xml	4	90	0	30	1.0		0	nno_Latn.pdf	61	11	norw1262	Indo-European	Eurasia	not endangered
+nnp_Wcho	Wancho, Wancho script	nnp_Wcho	nnp	Wcho	nnp-Wcho	ltr	omniglot	https://www.omniglot.com/udhr/indoiranian.htm	1	90	89	1	0.011				26.89	95.32	wanc1238	Sino-Tibetan	Eurasia	threatened
 nob_Latn	Norwegian, Bokmål	nob_Latn	nob	Latn	nb	ltr	unicode	udhr_nob.xml	4	95	0	30	0.947		0	nob_Latn.pdf	61	8	norw1259	Indo-European	Eurasia	not endangered
 not_Latn	Nomatsiguenga	not_Latn	not	Latn	not	ltr	unicode	udhr_not.xml	4	90	0	30	0.878		0	not_Latn.pdf	-11.53	-74.44	noma1263	Arawakan	South America	shifting
 npi_Deva	Nepali	npi_Deva	npi	Deva	ne	ltr	unicode	udhr_nep.xml	4	87	0	30	0.92		0	npi_Deva.pdf	27.5	85	nepa1254	Indo-European	Eurasia	not endangered
+nqo_Nkoo	N'Ko (Bambara)	nqo_Nkoo	nqo	Nkoo	nqo-Nkoo	rtl	omniglot	https://www.omniglot.com/udhr/nigercongo.htm	1	90	89	1	0.011						nkoa1234	Artificial Language	Africa	extinct
 nso_Latn	Sotho, Northern	nso_Latn	nso	Latn	nso	ltr	unicode	udhr_nso.xml	4	90	0	30	1.0		0	nso_Latn.pdf	-24.80	29.47	pedi1238	Atlantic-Congo	Africa	not endangered
 nus_Latn	Nuer	nus_Latn	nus	Latn	nus	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/nus.pdf	0	97	5	29	0.773			nus_Latn.pdf	8.14	32.38	nuer1246	Nilotic	Africa	not endangered
 nya_Latn_chechewa	Nyanja (Chechewa)	nya_Latn	nya	Latn	ny	ltr	unicode	udhr_nya_chechewa.xml	4	91	0	30	0.989		0	nya_Latn_chechewa.pdf	-14.80	32.81	nyan1308	Atlantic-Congo	Africa	not endangered
@@ -381,6 +431,8 @@ ojb_Cans	Ojibwa, Northwestern	ojb_Cans	ojb	Cans	ojb	ltr	unicode	udhr_ojb.xml	4	9
 oki_Latn	Okiek	oki_Latn	oki	Latn	oki	ltr	unicode	udhr_oki.xml	4	90	0	30	0.889		0	oki_Latn.pdf	-2.78	36.60	okie1245	Nilotic	Africa	moribund
 olo_Latn	Livvi	olo_Latn	olo	Latn	olo	ltr	unicode	udhr_krl.xml	4	91	0	30	0.989	yes	0	olo_Latn.pdf	61.66	29.07	livv1243	Uralic	Eurasia	shifting
 orh_Latn	Oroqen	orh_Latn	orh	Latn	orh	ltr	unicode	udhr_orh.xml	4	93	0	30	0.882		0	orh_Latn.pdf	50	125	oroq1238	Tungusic	Eurasia	moribund
+orv_Cyrl	Old East Slavic	orv_Cyrl	orv	Cyrl	orv-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/slavic.htm	1	90	89	1	0.011				54.81	31.83	oldr1238	Indo-European	Eurasia	extinct
+ory_Orya	Odia	ory_Orya	ory	Orya	ory-Orya	ltr	omniglot	https://www.omniglot.com/udhr/indoiranian.htm	1	90	89	1	0.011				21.00	85.00	oriy1255	Indo-European	Eurasia	not endangered
 oss_Cyrl	Osetin	oss_Cyrl	oss	Cyrl	os	ltr	unicode	udhr_oss.xml	4	85	8	30	0.871		0	oss_Cyrl.pdf	41.79	43.27	iron1242	Indo-European	Eurasia	threatened
 ote_Latn	Otomi, Mezquital	ote_Latn	ote	Latn	ote	ltr	unicode	udhr_ote.xml	4	90	0	30	1.0		0	ote_Latn.pdf	20.23	-99.56	mezq1235	Otomanguean	North America	not endangered
 pam_Latn	Pampangan	pam_Latn	pam	Latn	pam	ltr	unicode	udhr_pam.xml	4	98	0	30	0.837		0	pam_Latn.pdf	14.96	120.50	pamp1243	Austronesian	Papunesia	not endangered
@@ -389,13 +441,17 @@ pap_Latn	Papiamentu	pap_Latn	pap	Latn	pap	ltr	unicode	udhr_pap.xml	4	90	0	30	1.0
 pau_Latn	Palauan	pau_Latn	pau	Latn	pau	ltr	unicode	udhr_pau.xml	4	92	0	30	0.891		0	pau_Latn.pdf	7.17	134.50	pala1344	Austronesian	Papunesia	not endangered
 pbb_Latn	Páez	pbb_Latn	pbb	Latn	pbb	ltr	unicode	udhr_pbb.xml	4	90	1	30	0.989		0	pbb_Latn.pdf	2.62	-76.31	paez1247	isolate	South America	threatened
 pbu_Arab	Pashto, Northern	pbu_Arab	pbu	Arab	ps	rtl	unicode	udhr_pbu.xml	4	92	0	30	0.978		0	pbu_Arab.pdf	35.00	71.33	nort2646	Indo-European	Eurasia	not endangered
+pck_Latn	Paite	pck_Latn	pck	Latn	pck-Latn	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				24.04	93.61	pait1244	Sino-Tibetan	Eurasia	threatened
 pcm_Latn	Pidgin, Nigerian	pcm_Latn	pcm	Latn	pcm	ltr	unicode	udhr_pcm.xml	4	90	1	30	0.9		0	pcm_Latn.pdf	9.66	4.21	nige1257	Indo-European	Africa	not endangered
 pcm_Latn_2	Nigerian Pidgin English	pcm_Latn	pcm	Latn	pcm	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/pcm.pdf	0	84	1	30	0.94			pcm_Latn_2.pdf	9.66	4.21	nige1257	Indo-European	Africa	not endangered
 pes_Arab	Farsi, Western	pes_Arab	pes	Arab	fa	rtl	unicode	udhr_pes_1.xml	4	90	0	30	1.0		0	pes_Arab.pdf	28.66	55.16	west2369	Indo-European	Eurasia	not endangered
 phl_Arab	Palula	phl_Arab	phl	Arab	phl	rtl	fli	https://www.fli-online.org/site/wp-content/uploads/2017/08/UN-HR-Translation-Palula.pdf	0	87	0	30	0.782			phl_Arab.pdf	35.51	71.84	phal1254	Indo-European	Eurasia	threatened
+phn_Phnx	Phoenician	phn_Phnx	phn	Phnx	phn-Phnx	rtl	omniglot	https://www.omniglot.com/udhr/afroasiatic.htm	1	90	89	1	0.011				34.12	35.65	phoe1239	Afro-Asiatic	Eurasia	extinct
 pis_Latn	Pijin	pis_Latn	pis	Latn	pis	ltr	unicode	udhr_pis.xml	4	92	1	30	0.88		0	pis_Latn.pdf	-9.57	160.14	piji1239	Indo-European	Papunesia	not endangered
 piu_Latn	Pintupi-Luritja	piu_Latn	piu	Latn	piu	ltr	unicode	udhr_piu.xml	4	110	0	30	0.318		0	piu_Latn.pdf	-20.14	127.98	pint1250	Pama-Nyungan	Australia	shifting
+pls_Latn	San Marcos Tlalcoyalco Popoloca	pls_Latn	pls	Latn	pls-Latn	ltr	omniglot	https://www.omniglot.com/udhr/samerica.htm	1	90	89	1	0.011				18.74	-97.59	sanm1301	Otomanguean	North America	threatened
 plt_Latn	Malagasy, Plateau	plt_Latn	plt	Latn	mg	ltr	unicode	udhr_plt.xml	4	86	0	30	0.953		0	plt_Latn.pdf	-19.59	47.12	plat1254	Austronesian	Africa	not endangered
+pms_Latn	Piedmontese	pms_Latn	pms	Latn	pms-Latn	ltr	omniglot	https://www.omniglot.com/udhr/romance.htm	1	90	89	1	0.011				45.46	8.32	piem1238	Indo-European	Eurasia	threatened
 pmy_Latn	Malay, Papuan	pmy_Latn	pmy	Latn	pmy	ltr	unicode	udhr_046.xml	4	89	0	30	1.0		0	pmy_Latn.pdf	-2.53	139.65	papu1250	Austronesian	Papunesia	not endangered
 pnb_Arab	Panjabi, Western	pnb_Arab	pnb	Arab	lah	rtl	unicode	udhr_pnb.xml	4	98	2	30	0.878		0		30.09	75.35	west2386	Indo-European	Eurasia	not endangered
 pol_Latn	Polish	pol_Latn	pol	Latn	pl	ltr	unicode	udhr_pol.xml	4	91	0	30	0.989		0	pol_Latn.pdf	51.84	18.63	poli1260	Indo-European	Eurasia	not endangered
@@ -407,6 +463,7 @@ pov_Latn_2	Crioulo, Upper Guinea (008)	pov_Latn	pov	Latn	pov	ltr	unicode	udhr_00
 pov_Latn_3	Crioulo da Guiné-Bissau (Guinea Bissau Creole)	pov_Latn	pov	Latn	pov	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/gbc.pdf	0	91	0	30	0.857			pov_Latn_3.pdf	13.23	-15.33	uppe1455	Indo-European	Africa	not endangered
 ppl_Latn	Pipil	ppl_Latn	ppl	Latn	ppl	ltr	unicode	udhr_ppl.xml	4	91	0	30	0.901		0	ppl_Latn.pdf	13.89	-89.44	pipi1250	Uto-Aztecan	North America	nearly extinct
 prs_Arab	Dari	prs_Arab	prs	Arab	fa-AF	rtl	unicode	udhr_pes_2.xml	4	93	0	30	0.968		0	prs_Arab.pdf	34.40	66.15	dari1249	Indo-European	Eurasia	not endangered
+pwo_Mymr	Western Pwo Karen	pwo_Mymr	pwo	Mymr	pwo-Mymr	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				17.36	97.70	pwow1235	Sino-Tibetan	Eurasia	threatened
 quc_Latn	K'iche', Central	quc_Latn	quc	Latn	quc	ltr	unicode	udhr_quc.xml	4	89	0	30	1.0		0	quc_Latn.pdf	14.53	-91.17	kich1262	Mayan	North America	threatened
 que_Latn	Quechua (Unified Quichua, old Hispanic orthography)	que_Latn	que	Latn	qu	ltr	unicode	udhr_qud.xml	4	90	0	30	1.0		0	que_Latn.pdf	-0.5	-78.5	colo1257	Quechuan	South America	
 qug_Latn	Quichua, Chimborazo Highland	qug_Latn	qug	Latn	qug	ltr	unicode	udhr_qug.xml	4	90	0	30	1.0		39	qug_Latn.pdf	-1.37	-78.85	chim1302	Quechuan	South America	threatened
@@ -426,6 +483,7 @@ rab_Deva	Chamling (Rodong)	rab_Deva	rab	Deva	rab	ltr	ohchr	https://www.ohchr.org
 raj_Deva	Rajasthani	raj_Deva	raj	Deva	raj	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/raj.pdf	0	91	0	30	0.868			raj_Deva.pdf						
 rar_Latn	Rarotongan	rar_Latn	rar	Latn	rar	ltr	unicode	udhr_rar.xml	4	92	0	30	0.978		0	rar_Latn.pdf	-20.00	-158.00	raro1241	Austronesian	Papunesia	shifting
 rcf_Latn	Kréol rényoné	rcf_Latn	rcf	Latn	rcf	ltr	ohchr	https://www.ohchr.org/sites/default/files/udhr/translations/kreol-renyone-translation.pdf	0	87	0	30	0.92			rcf_Latn.pdf	-21.11	55.53	reun1238	Indo-European	Africa	not endangered
+rej_Latn	Rejang	rej_Latn	rej	Latn	rej-Latn	ltr	omniglot	https://www.omniglot.com/udhr/austronesian.htm	1	90	89	1	0.011				-3.33	102.43	reja1240	Austronesian	Papunesia	not endangered
 rgn_Latn	Romagnolo	rgn_Latn	rgn	Latn	rgn	ltr	unicode	udhr_eml.xml	4	90	0	30	1.0		0	rgn_Latn.pdf	44.23	11.72	roma1328	Indo-European	Eurasia	shifting
 rjs_Deva	Rajbansi	rjs_Deva	rjs	Deva	rjs	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/rjs.pdf	0	88	0	30	0.886			rjs_Deva.pdf	26.52	88.04	rajb1243	Indo-European	Eurasia	not endangered
 rjs_Deva_tajpuriya	Tajpuriya	rjs_Deva	rjs	Deva	rjs	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/Ta1.pdf	0	88	0	30	0.886			rjs_Deva_tajpuriya.pdf	26.52	88.04	rajb1243	Indo-European	Eurasia	not endangered
@@ -438,17 +496,21 @@ roh_Latn_surmiran	Romansch (Surmiran)	roh_Latn	roh	Latn	rm-surmiran	ltr	unicode	
 roh_Latn_sursilv	Romansch (Sursilvan)	roh_Latn	roh	Latn	rm-sursilv	ltr	unicode	udhr_roh_sursilv.xml	4	90	0	30	1.0		0		46.55	9.93	roma1326	Indo-European	Eurasia	threatened
 roh_Latn_sutsilv	Romansch (Sutsilvan)	roh_Latn	roh	Latn	rm-sutsilv	ltr	unicode	udhr_roh_sutsilv.xml	4	90	0	30	1.0		0		46.55	9.93	roma1326	Indo-European	Eurasia	threatened
 roh_Latn_vallader	Romansch (Vallader)	roh_Latn	roh	Latn	rm-vallader	ltr	unicode	udhr_roh_vallader.xml	4	91	1	30	0.967		0		46.55	9.93	roma1326	Indo-European	Eurasia	threatened
+ron_Cyrl	Romanian (Moldova), Cyrillic	ron_Cyrl	ron	Cyrl	ro-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/romance.htm	1	90	89	1	0.011				46.39	24.23	roma1327	Indo-European	Eurasia	not endangered
 ron_Latn_1953	Romanian (1953)	ron_Latn	ron	Latn	ro	ltr	unicode	udhr_ron_1953.xml	4	90	0	30	1.0		0	ron_Latn_1953.pdf	46.39	24.23	roma1327	Indo-European	Eurasia	not endangered
 ron_Latn_1993	Romanian (1993)	ron_Latn	ron	Latn	ro	ltr	unicode	udhr_ron_1993.xml	4	90	0	30	1.0		0		46.39	24.23	roma1327	Indo-European	Eurasia	not endangered
 ron_Latn_2006	Romanian (2006)	ron_Latn	ron	Latn	ro	ltr	unicode	udhr_ron_2006.xml	4	90	0	30	1.0		0		46.39	24.23	roma1327	Indo-European	Eurasia	not endangered
+rue_Cyrl	Rusyn	rue_Cyrl	rue	Cyrl	rue-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/slavic.htm	1	90	89	1	0.011				48.72	22.96	rusy1239	Indo-European	Eurasia	threatened
 run_Latn	Rundi	run_Latn	run	Latn	rn	ltr	unicode	udhr_run.xml	4	91	0	30	0.901		0	run_Latn.pdf	-1.44	31.32	rund1242	Atlantic-Congo	Africa	not endangered
 rup_Latn	Aromanian	rup_Latn	rup	Latn	rup	ltr	unicode	udhr_rmy.xml	4	90	1	30	0.989		0	rup_Latn.pdf;rup_Latn.2.pdf	42.06	22.65	arom1237	Indo-European	Eurasia	shifting
 rus_Cyrl	Russian	rus_Cyrl	rus	Cyrl	ru	ltr	unicode	udhr_rus.xml	4	91	0	30	0.989		0	rus_Cyrl.pdf	59.00	50.00	russ1263	Indo-European	Eurasia	not endangered
 sag_Latn	Sango	sag_Latn	sag	Latn	sg	ltr	unicode	udhr_sag.xml	4	90	0	30	1.0		0	sag_Latn.pdf	6.79	20.17	sang1328	Atlantic-Congo	Africa	not endangered
 sah_Cyrl	Yakut	sah_Cyrl	sah	Cyrl	sah	ltr	unicode	udhr_sah.xml	4	90	0	30	0.911		0	sah_Cyrl.pdf	61.70	133.98	yaku1245	Turkic	Eurasia	threatened
+san_Bhks	Sanskrit, Bhaiksuki	san_Bhks	san	Bhks	sa-Bhks	ltr	omniglot	https://www.omniglot.com/udhr/indoiranian.htm	1	90	89	1	0.011				20.00	77.00	sans1269	Indo-European	Eurasia	extinct
 san_Deva	Sanskrit	san_Deva	san	Deva	sa	ltr	unicode	udhr_san.xml	4	89	0	30	0.91		0	san_Deva.pdf	20.00	77.00	sans1269	Indo-European	Eurasia	extinct
 san_Gran	Sanskrit (Grantha)	san_Gran	san	Gran	sa-Gran	ltr	unicode	udhr_san_gran.xml	4	89	4	30	0.865		0		20.00	77.00	sans1269	Indo-European	Eurasia	extinct
 scl_Arab	Shina	scl_Arab	scl	Arab	scl	rtl	fli	https://www.fli-online.org/site/wp-content/uploads/2018/01/Shina.pdf	0	87	3	29	0.862			scl_Arab.pdf	34.65	75.29	shin1264	Indo-European	Eurasia	not endangered
+scn_Latn	Sicilian	scn_Latn	scn	Latn	scn-Latn	ltr	omniglot	https://www.omniglot.com/udhr/romance.htm	1	90	89	1	0.011				37.57	14.04	sici1248	Indo-European	Eurasia	threatened
 sco_Latn	Scots	sco_Latn	sco	Latn	sco	ltr	unicode	udhr_sco.xml	4	92	0	30	0.978		0	sco_Latn.pdf	55.54	-6.00	scot1243	Indo-European	Eurasia	threatened
 scp_Deva	Hyolmo	scp_Deva	scp	Deva	scp	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/scp.pdf	0	90	0	30	0.522			scp_Deva.pdf	27.92	85.63	hela1238	Sino-Tibetan	Eurasia	shifting
 sdb_Arab	Shabaki	sdb_Arab	sdb	Arab	sdb	rtl	ohchr	https://www.ohchr.org/sites/default/files/udhr/documents/udhrtranslations/2022-12-05/sdb.pdf	0	88	0	30	0.989			sdb_Arab.pdf	36.38	43.14	shab1251	Indo-European	Eurasia	shifting
@@ -458,6 +520,7 @@ shn_Mymr	Shan	shn_Mymr	shn	Mymr	shn	ltr	unicode	udhr_shn.xml	4	90	0	30	0.911		0	
 shp_Latn	Shipibo-Conibo	shp_Latn	shp	Latn	shp	ltr	unicode	udhr_shp.xml	4	96	0	30	0.854		0	shp_Latn.pdf	-7.17	-74.82	ship1254	Pano-Tacanan	South America	threatened
 sid_Latn	Sidamo	sid_Latn	sid	Latn	sid	ltr	unicode	udhr_029.xml	4	88	0	30	0.989		0	sid_Latn.pdf	6.74	38.37	sida1246	Afro-Asiatic	Africa	not endangered
 sin_Sinh	Sinhala	sin_Sinh	sin	Sinh	si	ltr	unicode	udhr_sin.xml	4	91	0	30	0.989		0	sin_Sinh.pdf	7.00	81.00	sinh1246	Indo-European	Eurasia	not endangered
+sja_Latn	Eperara	sja_Latn	sja	Latn	sja-Latn	ltr	omniglot	https://www.omniglot.com/udhr/samerica.htm	1	90	89	1	0.011				4.26	-77.36	epen1239	Chocoan	South America	threatened
 skr_Arab	Seraiki	skr_Arab	skr	Arab	skr	rtl	unicode	udhr_skr.xml	4	98	0	30	0.837		0	skr_Arab.pdf	29.55	71.91	sera1259	Indo-European	Eurasia	not endangered
 slk_Latn	Slovak	slk_Latn	slk	Latn	sk	ltr	unicode	udhr_slk.xml	4	90	0	30	1.0		0	slk_Latn.pdf	48.55	18.78	slov1269	Indo-European	Eurasia	threatened
 slr_Latn	Salar	slr_Latn	slr	Latn	slr	ltr	unicode	udhr_slr.xml	4	92	0	30	0.891		0	slr_Latn.pdf	35.00	95.00	sala1264	Turkic	Eurasia	shifting
@@ -474,17 +537,21 @@ snk_Latn	Soninke	snk_Latn	snk	Latn	snk	ltr	unicode	udhr_snk.xml	4	91	0	30	0.989	
 snn_Latn	Siona	snn_Latn	snn	Latn	snn	ltr	unicode	udhr_snn.xml	4	92	0	30	0.978		1	snn_Latn.pdf	0.32	-76.02	sion1247	Tucanoan	South America	shifting
 som_Latn	Somali	som_Latn	som	Latn	so	ltr	unicode	udhr_som.xml	4	89	0	30	0.989		0	som_Latn.pdf	4.78	45.15	soma1255	Afro-Asiatic	Africa	not endangered
 som_Latn_afas1238	Somali (Af Marka)	som_Latn	som	Latn	so	ltr	unicode	udhr_058.xml	4	82	0	30	0.988		0	som_Latn_afas1238.pdf	1.71	44.77	afas1238	Afro-Asiatic	Africa	not endangered
+som_Osma	Somali, Osmanya	som_Osma	som	Osma	so-Osma	ltr	omniglot	https://www.omniglot.com/udhr/afroasiatic.htm	1	90	89	1	0.011				4.78	45.15	soma1255	Afro-Asiatic	Africa	not endangered
 sot_Latn	Sotho, Southern	sot_Latn	sot	Latn	st	ltr	unicode	udhr_sot.xml	4	90	1	30	0.989		0	sot_Latn.pdf	-30.44	27.90	sout2807	Atlantic-Congo	Africa	not endangered
 spa_Latn	Spanish	spa_Latn	spa	Latn	es	ltr	unicode	udhr_spa.xml	4	90	0	30	1.0		0	spa_Latn.pdf	40.44	-1.12	stan1288	Indo-European	Eurasia	not endangered
 spa_Latn_resolution	Spanish (resolution)	spa_Latn	spa	Latn	es	ltr	unicode	udhr_042.xml	4	90	0	30	1.0		0		40.44	-1.12	stan1288	Indo-European	Eurasia	not endangered
 src_Latn	Sardinian, Logudorese	src_Latn	src	Latn	sc	ltr	unicode	udhr_src.xml	4	90	0	30	0.989		0	src_Latn.pdf	40.49	9.10	logu1236	Indo-European	Eurasia	shifting
+srn_Latn	Sranan	srn_Latn	srn	Latn	srn-Latn	ltr	omniglot	https://www.omniglot.com/udhr/creoles.htm	1	90	89	1	0.011				5.83	-55.33	sran1240	Indo-European	South America	not endangered
 srp_Cyrl	Serbian (Cyrillic)	srp_Cyrl	srp	Cyrl	sr-Cyrl	ltr	unicode	udhr_srp_cyrl.xml	4	90	0	30	1.0		0	srp_Cyrl.pdf	44.32	21.92	serb1264	Indo-European	Eurasia	not endangered
 srp_Latn	Serbian (Latin)	srp_Latn	srp	Latn	sr-Latn	ltr	unicode	udhr_srp_latn.xml	4	90	0	30	1.0		0	srp_Latn.pdf	44.32	21.92	serb1264	Indo-European	Eurasia	not endangered
 srq_Latn	Sirionó	srq_Latn	srq	Latn	srq	ltr	unicode	udhr_srq.xml	4	80	0	30	0.787		5	srq_Latn.pdf	-15.00	-63.00	siri1273	Tupian	South America	nearly extinct
 srr_Latn	Serer-Sine	srr_Latn	srr	Latn	srr	ltr	unicode	udhr_srr.xml	4	89	0	30	1.0		0	srr_Latn.pdf	13.89	-16.39	sere1260	Atlantic-Congo	Africa	not endangered
 ssw_Latn	Swati	ssw_Latn	ssw	Latn	ss	ltr	unicode	udhr_ssw.xml	4	100	0	30	0.82		0	ssw_Latn.pdf	-26.00	31.50	swat1243	Atlantic-Congo	Africa	not endangered
+stq_Latn	Saterland Frisian (Scharrel)	stq_Latn	stq	Latn	stq-Latn	ltr	omniglot	https://www.omniglot.com/udhr/germanic.htm	1	90	89	1	0.011				53.12	7.72	sate1242	Indo-European	Eurasia	shifting
 suk_Latn	Sukuma	suk_Latn	suk	Latn	suk	ltr	unicode	udhr_suk.xml	4	90	0	30	1.0		0	suk_Latn.pdf	-3.16	32.88	suku1261	Atlantic-Congo	Africa	not endangered
 sun_Latn	Sunda	sun_Latn	sun	Latn	su	ltr	unicode	udhr_sun.xml	4	96	0	30	0.938		0	sun_Latn.pdf	-6.90	107.11	sund1252	Austronesian	Papunesia	not endangered
+sun_Sund	Sundanese, Sundanese script	sun_Sund	sun	Sund	su-Sund	ltr	omniglot	https://www.omniglot.com/udhr/austronesian.htm	1	90	89	1	0.011				-6.90	107.11	sund1252	Austronesian	Papunesia	not endangered
 sus_Latn	Susu	sus_Latn	sus	Latn	sus	ltr	unicode	udhr_sus.xml	4	89	1	30	0.989		0	sus_Latn.pdf	10.40	-13.36	susu1250	Mande	Africa	not endangered
 suz_Deva	Koits-Sunuwar	suz_Deva	suz	Deva	suz	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/suz1.pdf	0	85	2	29	0.918			suz_Deva.pdf	27.52	86.25	sunw1242	Sino-Tibetan	Eurasia	shifting
 swb_Latn	Comorian, Maore	swb_Latn	swb	Latn	swb	ltr	unicode	udhr_swb.xml	4	90	0	30	1.0		1	swb_Latn.pdf	-12.97	45.14	maor1244	Atlantic-Congo	Africa	shifting
@@ -493,6 +560,8 @@ swe_Latn_2	Swedish (Svenska)	swe_Latn	swe	Latn	swe	ltr	ohchr	https://www.ohchr.o
 swh_Latn	Swahili	swh_Latn	swh	Latn	sw	ltr	unicode	udhr_swh.xml	4	91	0	30	0.989		0	swh_Latn.pdf	-8.26	37.62	swah1253	Atlantic-Congo	Africa	not endangered
 swh_Latn_baju1245	Swahili (Kibajuni)	swh_Latn	swh	Latn	sw	ltr	unicode	udhr_063.xml	4	89	0	30	0.91		0	swh_Latn_baju1245.pdf	1.11	44.03	baju1245	Atlantic-Congo	Africa	not endangered
 swh_Latn_mwin1241	Swahili (Chimwiini)	swh_Latn	swh	Latn	sw	ltr	unicode	udhr_062.xml	4	82	0	30	0.988		0	swh_Latn_mwin1241.pdf	1.11	44.03	mwin1241	Atlantic-Congo	Africa	not endangered
+syl_Sylo	Sylheti, Syloti Nagri	syl_Sylo	syl	Sylo	syl-Sylo	ltr	omniglot	https://www.omniglot.com/udhr/indoiranian.htm	1	90	89	1	0.011				24.84	92.25	sylh1242	Indo-European	Eurasia	not endangered
+szl_Latn	Silesian	szl_Latn	szl	Latn	szl-Latn	ltr	omniglot	https://www.omniglot.com/udhr/slavic.htm	1	90	89	1	0.011				50.97	16.95	sile1253	Indo-European	Eurasia	threatened
 tah_Latn	Tahitian	tah_Latn	tah	Latn	ty	ltr	unicode	udhr_tah.xml	4	90	0	30	1.0		0	tah_Latn.pdf	-17.65	-149.45	tahi1242	Austronesian	Papunesia	not endangered
 taj_Deva	Tamang, Eastern	taj_Deva	taj	Deva	taj	ltr	unicode	udhr_taj.xml	3	81	78	1	0.037		0		27.32	87.08	east2347	Sino-Tibetan	Eurasia	threatened
 taj_Deva_2	Tamang (Tam)	taj_Deva	taj	Deva	taj	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/taj.pdf	0	88	0	30	0.909			taj_Deva_2.pdf	27.32	87.08	east2347	Sino-Tibetan	Eurasia	threatened
@@ -500,9 +569,13 @@ tam_Taml	Tamil	tam_Taml	tam	Taml	ta	ltr	unicode	udhr_tam.xml	4	90	0	30	0.989		0	
 tam_Taml_LK	Tamil (Sri Lanka)	tam_Taml	tam	Taml	ta-LK	ltr	unicode	udhr_tam_LK.xml	4	90	0	30	0.989		0		9.00	80.00	tami1289	Dravidian	Eurasia	not endangered
 tam_Taml_indian	Indian Tamil	tam_Taml	tam	Taml	tam	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/tam.pdf	0	88	0	30	0.875			tam_Taml_indian.pdf	10.52	78.83	tami1289	Dravidian	Eurasia	not endangered
 taq_Latn	Tamasheq	taq_Latn	taq	Latn	taq	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/taq.pdf	0	90	0	30	1.0			taq_Latn.pdf	14.20	-2.41	tama1365	Afro-Asiatic	Africa	not endangered
+taq_Tfng	Tamasheq, Neo-Tifinagh	taq_Tfng	taq	Tfng	taq-Tfng	ltr	omniglot	https://www.omniglot.com/udhr/afroasiatic.htm	1	90	89	1	0.011				14.20	-2.41	tama1365	Afro-Asiatic	Africa	not endangered
+tar_Latn	Tarahumara	tar_Latn	tar	Latn	tar-Latn	ltr	omniglot	https://www.omniglot.com/udhr/namerica.htm	1	90	89	1	0.011				27.56	-107.15	cent2131	Uto-Aztecan	North America	threatened
 tat_Cyrl	Tatar	tat_Cyrl	tat	Cyrl	tt	ltr	unicode	udhr_tat.xml	4	91	0	30	0.901		37	tat_Cyrl.pdf	55.00	50.00	tata1255	Turkic	Eurasia	not endangered
+tat_Latn	Tatar, Latin	tat_Latn	tat	Latn	tt-Latn	ltr	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				55.80	49.12	tata1255	Turkic	Eurasia	not endangered
 tbz_Latn	Ditammari	tbz_Latn	tbz	Latn	tbz	ltr	unicode	udhr_tbz.xml	4	90	0	30	1.0		0	tbz_Latn.pdf	10.16	1.18	dita1238	Atlantic-Congo	Africa	not endangered
 tca_Latn	Ticuna	tca_Latn	tca	Latn	tca	ltr	unicode	udhr_tca.xml	4	89	0	30	1.0		0	tca_Latn.pdf	-3.66	-69.87	ticu1245	Ticuna-Yuri	South America	threatened
+tcy_Knda	Tulu	tcy_Knda	tcy	Knda	tcy-Knda	ltr	omniglot	https://www.omniglot.com/udhr/dravidian.htm	1	90	89	1	0.011				12.81	75.27	tulu1258	Dravidian	Eurasia	threatened
 tdt_Latn	Tetun Dili	tdt_Latn	tdt	Latn	tdt	ltr	unicode	udhr_010.xml	4	91	0	30	0.879		0		-8.5	125.5	tetu1246	Austronesian	Papunesia	not endangered
 tdt_Latn_2	Tetum	tdt_Latn	tdt	Latn	tdt	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/ttm.pdf	0	89	0	30	0.921			tdt_Latn_2.pdf;tdt_Latn_2.2.pdf	-8.58	125.58	tetu1246	Austronesian	Papunesia	not endangered
 tel_Telu	Telugu	tel_Telu	tel	Telu	te	ltr	unicode	udhr_tel.xml	4	90	0	30	1.0		0	tel_Telu.pdf	16.45	78.70	telu1262	Dravidian	Eurasia	not endangered
@@ -514,22 +587,27 @@ tgl_Tglg	Tagalog (Tagalog)	tgl_Tglg	tgl	Tglg	tl-Tglg	ltr	unicode	udhr_tgl_tglg.x
 tha_Thai	Thai	tha_Thai	tha	Thai	th	ltr	unicode	udhr_tha.xml	4	90	0	30	0.911		4	tha_Thai.pdf	14.19	100.67	thai1261	Tai-Kadai	Eurasia	not endangered
 tha_Thai_2	Thai (2)	tha_Thai	tha	Thai	th	ltr	unicode	udhr_tha2.xml	4	90	0	30	0.978		0		14.19	100.67	thai1261	Tai-Kadai	Eurasia	not endangered
 thl_Deva	Tharu-Dangaura	thl_Deva	thl	Deva	thl	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/thl.pdf	0	88	0	30	0.909			thl_Deva.pdf	27.88	81.78	dang1260	Indo-European	Eurasia	not endangered
+tig_Ethi	Tigre	tig_Ethi	tig	Ethi	tig-Ethi	ltr	omniglot	https://www.omniglot.com/udhr/afroasiatic.htm	1	90	89	1	0.011				17.35	38.22	tigr1270	Afro-Asiatic	Africa	not endangered
 tir_Ethi	Tigrigna	tir_Ethi	tir	Ethi	ti	ltr	unicode	udhr_tir.xml	4	91	0	30	0.868		0	tir_Ethi.pdf	15.34	38.93	tigr1271	Afro-Asiatic	Africa	not endangered
 tiv_Latn	Tiv	tiv_Latn	tiv	Latn	tiv	ltr	unicode	udhr_tiv.xml	4	99	0	30	0.909		0	tiv_Latn.pdf	6.88	9.26	tivv1240	Atlantic-Congo	Africa	not endangered
+tiw_Latn	Tiwi	tiw_Latn	tiw	Latn	tiw-Latn	ltr	omniglot	https://www.omniglot.com/udhr/isolates.htm	1	90	89	1	0.011				-11.63	130.95	tiwi1244	isolate	Australia	shifting
 tji_Latn	Tujia, Nothern	tji_Latn	tji	Latn	tji	ltr	unicode	udhr_tji.xml	4	92	0	30	0.891		0	tji_Latn.pdf	32.00	110.00	nort2732	Sino-Tibetan	Eurasia	moribund
 tji_Latn_baoj1238	Tujia, Northern (Baojing)	tji_Latn	tji	Latn	tji	ltr	unicode	udhr_013.xml	4	92	0	30	0.891	yes	0	tji_Latn_baoj1238.pdf	29.30	109.76	baoj1238	Sino-Tibetan	Eurasia	moribund
 tji_Latn_bizisa	Tujia, Northern	tji_Latn	tji	Latn	tji	ltr	unicode	udhr_025.xml	4	92	0	30	0.891	yes	0	tji_Latn_bizisa.pdf	29.30	109.76	nort2732	Sino-Tibetan	Eurasia	moribund
 tjs_Latn	Tujia, Southern	tjs_Latn	tjs	Latn	tjs	ltr	unicode	udhr_021.xml	4	92	0	30	0.891	yes	0	tjs_Latn.pdf	28.24	110.02	sout2739	Sino-Tibetan	Eurasia	moribund
+tlh_Latn	Klingon	tlh_Latn	tlh	Latn	tlh-Latn	ltr	omniglot	https://www.omniglot.com/udhr/conlangs.htm	1	90	89	1	0.011						klin1234	Artificial Language	North America	
 tly_Latn	Talysh	tly_Latn	tly	Latn	tly	ltr	unicode	udhr_tly.xml	4	93	0	30	0.968		0	tly_Latn.pdf	38.46	48.63	taly1247	Indo-European	Eurasia	not endangered
 tna_Latn	Tacana	tna_Latn	tna	Latn	tna	ltr	unicode	udhr_tna.xml	4	88	0	30	0.727		4	tna_Latn.pdf	-13.00	-68.00	taca1256	Pano-Tacanan	South America	shifting
 tob_Latn	Toba	tob_Latn	tob	Latn	tob	ltr	unicode	udhr_tob.xml	4	90	0	30	1.0		0	tob_Latn.pdf	-24.40	-60.45	toba1269	Guaicuruan	South America	threatened
 toi_Latn	Tonga	toi_Latn	toi	Latn	toi	ltr	unicode	udhr_toi.xml	4	88	0	30	0.92		0	toi_Latn.pdf	-17.42	27.10	tong1318	Atlantic-Congo	Africa	not endangered
 toj_Latn	Tojolabal	toj_Latn	toj	Latn	toj	ltr	unicode	udhr_toj.xml	4	91	0	30	0.901		0	toj_Latn.pdf	16.26	-91.78	tojo1241	Mayan	North America	shifting
+tok_Latn	Toki Pona	tok_Latn	tok	Latn	tok-Latn	ltr	omniglot	https://www.omniglot.com/udhr/conlangs.htm	1	90	89	1	0.011						toki1239	Artificial Language	North America	
 ton_Latn	Tongan	ton_Latn	ton	Latn	to	ltr	unicode	udhr_ton.xml	4	90	0	30	1.0		0	ton_Latn.pdf	-21.17	-175.25	tong1325	Austronesian	Papunesia	not endangered
 top_Latn	Totonac, Papantla	top_Latn	top	Latn	top	ltr	unicode	udhr_top.xml	4	90	0	30	0.989		0	top_Latn.pdf	20.57	-97.26	papa1238	Totonacan	North America	threatened
 tpi_Latn	Tok Pisin	tpi_Latn	tpi	Latn	tpi	ltr	unicode	udhr_tpi.xml	4	90	0	30	1.0		0	tpi_Latn.pdf	-9.42	147.30	tokp1240	Indo-European	Papunesia	not endangered
 tpu_Khmr	Tumpoun	tpu_Khmr	tpu	Khmr	tpu	ltr	ohchr	https://www.ohchr.org/sites/default/files/2022-01/tu1.pdf	0	87	0	30	0.977			tpu_Khmr.pdf	13.56	107.25	tamp1251	Austroasiatic	Eurasia	moribund
 trn_Latn	Trinitario	trn_Latn	trn	Latn	trn	ltr	unicode	udhr_trn.xml	4	79	0	30	0.975		0	trn_Latn.pdf	-15.00	-65.00	trin1274	Arawakan	South America	shifting
+trp_Latn	Kokborok	trp_Latn	trp	Latn	trp-Latn	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				23.19	91.47	kokb1239	Sino-Tibetan	Eurasia	threatened
 trw_Arab	Torwali	trw_Arab	trw	Arab	trw	rtl	fli	https://www.fli-online.org/site/wp-content/uploads/2017/08/UN-HR-Translation-Torwali.pdf	0	93	0	30	0.882			trw_Arab.pdf	35.31	72.53	torw1241	Indo-European	Eurasia	threatened
 tsn_Latn	Tswana	tsn_Latn	tsn	Latn	tn	ltr	unicode	udhr_tsn.xml	4	90	0	30	1.0		0	tsn_Latn.pdf	-24.37	24.76	tswa1253	Atlantic-Congo	Africa	not endangered
 tso_Latn_MZ	Tsonga (Mozambique)	tso_Latn	tso	Latn	ts	ltr	unicode	udhr_tso_MZ.xml	4	91	0	30	0.989		0	tso_Latn_MZ.pdf	-23.58	31.81	tson1249	Atlantic-Congo	Africa	not endangered
@@ -538,6 +616,7 @@ tsz_Latn	Purepecha	tsz_Latn	tsz	Latn	tsz	ltr	unicode	udhr_tsz.xml	4	90	0	30	1.0	
 tuk_Cyrl	Turkmen (Cyrillic)	tuk_Cyrl	tuk	Cyrl	tk-Cyrl	ltr	unicode	udhr_tuk_cyrl.xml	4	89	0	30	0.921		0	tuk_Cyrl.pdf	37.09	59.18	turk1304	Turkic	Eurasia	not endangered
 tuk_Latn	Turkmen (Latin)	tuk_Latn	tuk	Latn	tk-Latn	ltr	unicode	udhr_tuk_latn.xml	4	91	0	30	0.989		0	tuk_Latn.pdf	37.09	59.18	turk1304	Turkic	Eurasia	not endangered
 tur_Latn	Turkish	tur_Latn	tur	Latn	tr	ltr	unicode	udhr_tur.xml	4	90	0	30	1.0		0	tur_Latn.pdf	39.87	32.87	nucl1301	Turkic	Eurasia	not endangered
+tvl_Latn	Tuvaluan	tvl_Latn	tvl	Latn	tvl-Latn	ltr	omniglot	https://www.omniglot.com/udhr/austronesian.htm	1	90	89	1	0.011				-8.52	179.20	tuva1244	Austronesian	Papunesia	threatened
 twi_Latn_akuapem	Twi (Akuapem)	twi_Latn	twi	Latn	ak-akuapem	ltr	unicode	udhr_aka_akuapem.xml	4	90	0	30	1.0		0	twi_Latn_akuapem.pdf	6.35	-1.33	twii1234	Atlantic-Congo	Africa	not endangered
 twi_Latn_asante	Twi (Asante)	twi_Latn	twi	Latn	ak-asante	ltr	unicode	udhr_aka_asante.xml	4	90	0	30	1.0		0	twi_Latn_asante.pdf	6.35	-1.33	twii1234	Atlantic-Congo	Africa	not endangered
 tyv_Cyrl	Tuva	tyv_Cyrl	tyv	Cyrl	tyv	ltr	unicode	udhr_tyv.xml	4	91	0	30	0.989		1	tyv_Cyrl.pdf	48.44	92.67	tuvi1240	Turkic	Eurasia	not endangered
@@ -546,6 +625,7 @@ tzm_Tfng	Tamazight, Central Atlas (Tifinagh)	tzm_Tfng	tzm	Tfng	tzm-Tfng	ltr	unic
 tzo_Latn	Tzotzil (Chamula)	tzo_Latn	tzo	Latn	tzo	ltr	unicode	udhr_tzc.xml	4	91	0	30	0.901		0	tzo_Latn.pdf	16.64	-92.74	tzot1259	Mayan	North America	not endangered
 udu_Latn	Uduk	udu_Latn	udu	Latn	udu	ltr	unicode	udhr_udu.xml	4	90	0	30	1.0		0	udu_Latn.pdf	8.25	34.50	uduk1239	Koman	Africa	not endangered
 uig_Arab	Uyghur (Arabic)	uig_Arab	uig	Arab	ug-Arab	rtl	unicode	udhr_uig_arab.xml	4	90	0	30	1.0		36	uig_Arab.pdf	43.67	79.75	uigh1240	Turkic	Eurasia	not endangered
+uig_Cyrl	Uyghur, Cyrillic	uig_Cyrl	uig	Cyrl	ug-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				43.88	87.38	uigh1240	Turkic	Eurasia	not endangered
 uig_Latn	Uyghur (Latin)	uig_Latn	uig	Latn	ug-Latn	ltr	unicode	udhr_uig_latn.xml	4	90	0	30	1.0		0		43.67	79.75	uigh1240	Turkic	Eurasia	not endangered
 ukr_Cyrl	Ukrainian	ukr_Cyrl	ukr	Cyrl	uk	ltr	unicode	udhr_ukr.xml	4	90	0	30	1.0		0	ukr_Cyrl.pdf	48.18	24.40	ukra1253	Indo-European	Eurasia	threatened
 umb_Latn	Umbundu	umb_Latn	umb	Latn	umb	ltr	unicode	udhr_umb.xml	4	90	1	30	0.9		0	umb_Latn.pdf	-12.48	14.41	umbu1257	Atlantic-Congo	Africa	not endangered
@@ -565,6 +645,8 @@ vep_Latn	Veps	vep_Latn	vep	Latn	vep	ltr	unicode	udhr_vep.xml	4	90	0	30	1.0		0	ve
 vie_Hani	Vietnamese (Han nom)	vie_Hani	vie	Hani	vi-Hani	ltr	unicode	udhr_vie_han.xml	4	92	0	30	0.891		0		18.39	106.76	viet1252	Austroasiatic	Eurasia	not endangered
 vie_Latn	Vietnamese	vie_Latn	vie	Latn	vi	ltr	unicode	udhr_vie.xml	4	93	0	30	0.882		0	vie_Latn.pdf	18.39	106.76	viet1252	Austroasiatic	Eurasia	not endangered
 vmw_Latn	Makhuwa	vmw_Latn	vmw	Latn	vmw	ltr	unicode	udhr_vmw.xml	4	91	0	30	0.989		0	vmw_Latn.pdf	-14.85	38.81	makh1264	Atlantic-Congo	Africa	not endangered
+vol_Latn	Volapük	vol_Latn	vol	Latn	vo-Latn	ltr	omniglot	https://www.omniglot.com/udhr/ials.htm	1	90	89	1	0.011						vola1234	Artificial Language	Eurasia	
+vro_Latn	Võro	vro_Latn	vro	Latn	vro-Latn	ltr	omniglot	https://www.omniglot.com/udhr/uralic.htm	1	90	89	1	0.011				57.85	27.00	sout2679	Uralic	Eurasia	shifting
 war_Latn	Waray-Waray	war_Latn	war	Latn	war	ltr	unicode	udhr_war.xml	4	90	0	30	1.0		0	war_Latn.pdf	11.49	125.01	wara1300	Austronesian	Papunesia	not endangered
 wln_Latn	Walloon	wln_Latn	wln	Latn	wa	ltr	unicode	udhr_wln.xml	4	92	0	30	0.88		0	wln_Latn.pdf	50.22	5.15	wall1255	Indo-European	Eurasia	shifting
 wln_Latn_2	Walloon	wln_Latn	wln	Latn	wa	ltr	unicode	udhr_pcd.xml	4	90	0	30	0.9	yes	0	wln_Latn_2.pdf	50.22	5.15	wall1255	Indo-European	Eurasia	shifting
@@ -574,6 +656,7 @@ wwa_Latn	Waama	wwa_Latn	wwa	Latn	wwa	ltr	unicode	udhr_wwa.xml	4	71	0	30	0.662		0
 xho_Latn	Xhosa	xho_Latn	xho	Latn	xh	ltr	unicode	udhr_xho.xml	4	90	0	30	1.0		0	xho_Latn.pdf	-31.04	28.08	xhos1239	Atlantic-Congo	Africa	not endangered
 xis_Deva	Kisan	xis_Deva	xis	Deva	xis	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kis.pdf	0	88	0	30	0.909			xis_Deva.pdf	24.46	86.47	kisa1261	Dravidian	Eurasia	threatened
 xsm_Latn	Kasem	xsm_Latn	xsm	Latn	xsm	ltr	unicode	udhr_xsm.xml	4	90	0	30	1.0		0	xsm_Latn.pdf	11.08	-1.39	kase1253	Atlantic-Congo	Africa	not endangered
+xsr_Deva	Sherpa	xsr_Deva	xsr	Deva	xsr-Deva	ltr	omniglot	https://www.omniglot.com/udhr/sinotibetan.htm	1	90	89	1	0.011				27.67	87.00	sher1255	Sino-Tibetan	Eurasia	shifting
 yad_Latn	Yagua	yad_Latn	yad	Latn	yad	ltr	unicode	udhr_yad.xml	4	92	0	30	0.978		61	yad_Latn.pdf;yad_Latn.2.pdf	-3.43	-72.22	yagu1244	Peba-Yagua	South America	shifting
 yao_Latn	Yao	yao_Latn	yao	Latn	yao	ltr	unicode	udhr_yao.xml	4	87	1	30	0.931		0	yao_Latn.pdf	-13.61	35.24	yaoo1241	Atlantic-Congo	Africa	not endangered
 yap_Latn	Yapese	yap_Latn	yap	Latn	yap	ltr	unicode	udhr_yap.xml	4	90	0	30	1.0		0	yap_Latn.pdf	9.56	138.12	yape1248	Austronesian	Papunesia	not endangered

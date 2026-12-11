@@ -23,7 +23,10 @@
   <url><loc>https://commonglot.github.io/udhr/html/amh_Ethi.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ami_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/amr_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/ang_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/anp_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/arb_Arab.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/arg_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/arl_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/arn_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/asm_Beng.html</loc></url>
@@ -32,9 +35,12 @@
   <url><loc>https://commonglot.github.io/udhr/html/awa_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ayo_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ayr_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/azb_Arab.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/azb_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/azj_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/azj_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/bak_Cyrl.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/bal_Arab.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/bam_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ban_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/bap_Deva.html</loc></url>
@@ -61,10 +67,12 @@
   <url><loc>https://commonglot.github.io/udhr/html/brd_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/bre_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/brx_Deva.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/brx_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/buc_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/bug_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/bul_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/bvi_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/bxr_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/byh_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cab_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cak_Latn.html</loc></url>
@@ -72,6 +80,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/cat_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cat_Latn_valencian.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cbi_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/cbk_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cbr_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cbs_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cbt_Latn.html</loc></url>
@@ -86,6 +95,8 @@
   <url><loc>https://commonglot.github.io/udhr/html/chk_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/chr_Cher_cased.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/chr_Cher_uppercase.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/chu_Cyrl.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/chu_Glag.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/chv_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cic_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cjk_Latn.html</loc></url>
@@ -108,13 +119,16 @@
   <url><loc>https://commonglot.github.io/udhr/html/cnr_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cof_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/con_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/cor_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cos_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cot_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cpu_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/crh_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/crh_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cri_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/crs_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/csa_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/csb_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/csw_Cans.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ctd_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/cym_Latn.html</loc></url>
@@ -128,9 +142,11 @@
   <url><loc>https://commonglot.github.io/udhr/html/dhi_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/dhw_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/dip_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/diq_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/div_Thaa.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/dje_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/dry_Deva.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/dtp_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/duu_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/dyo_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/dyu_Latn.html</loc></url>
@@ -141,6 +157,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/ell_Grek_polytonic.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/emk_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/eng_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/eng_Shaw.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/epo_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ese_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/eus_Latn.html</loc></url>
@@ -148,6 +165,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/evn_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ewe_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ewo_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/ext_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/fao_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/fat_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/fat_Latn_2.html</loc></url>
@@ -162,6 +180,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/frp_Latn_savoie.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/frp_Latn_valais.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/frp_Latn_vaud.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/frr_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/fry_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/fuf_Adlm.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/fuf_Latn.html</loc></url>
@@ -170,12 +189,16 @@
   <url><loc>https://commonglot.github.io/udhr/html/fuv_Latn_2.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/fvr_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gaa_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/gag_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gag_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gan_Hans.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gaz_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gbm_Deva.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/gcf_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/gcr_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gej_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gex_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/gez_Ethi.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gjn_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gkp_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gla_Latn.html</loc></url>
@@ -184,7 +207,9 @@
   <url><loc>https://commonglot.github.io/udhr/html/gle_Latn_2.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/glg_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/glv_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/gmh_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gno_Deva.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/got_Goth.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gqu_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/gsw_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/guc_Latn.html</loc></url>
@@ -209,6 +234,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/hil_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/hin_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/hlt_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/hmr_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/hms_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/hnd_Arab.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/hne_Deva.html</loc></url>
@@ -225,12 +251,14 @@
   <url><loc>https://commonglot.github.io/udhr/html/hus_Latn_hva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/huu_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/hye_Armn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/hyw_Armn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ibo_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ido_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/idu_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/iii_Yiii.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ijs_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ike_Cans.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/ile_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ilo_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ina_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ind_Latn.html</loc></url>
@@ -240,16 +268,20 @@
   <url><loc>https://commonglot.github.io/udhr/html/jam_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/jav_Java.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/jav_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/jbo_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/jii_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/jiv_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/jpn_Jpan.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/jpn_Jpan_osaka.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/jpn_Jpan_tokyo.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/jra_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kaa_Cyrl.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/kaa_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kab_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kab_Latn_2.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kal_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kan_Knda.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/kas_Arab.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kat_Geor.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kaz_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kbd_Cyrl.html</loc></url>
@@ -282,7 +314,10 @@
   <url><loc>https://commonglot.github.io/udhr/html/kqn_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kqs_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kra_Deva.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/krc_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kri_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/krr_Khmr.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/ksw_Mymr.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ktu_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ktu_Latn_2.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/kwi_Latn.html</loc></url>
@@ -292,12 +327,17 @@
   <url><loc>https://commonglot.github.io/udhr/html/lat_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lat_Latn_2.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lep_Deva.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/lfn_Cyrl.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/lfn_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lia_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lij_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lin_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lin_Latn_tones.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lit_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/liv_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/ljp_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lld_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/lmo_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lns_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lob_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/lot_Latn.html</loc></url>
@@ -330,27 +370,35 @@
   <url><loc>https://commonglot.github.io/udhr/html/mfe_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mfq_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mgp_Deva.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/mhr_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mic_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/min_Arab.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/min_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/min_Latn_2023.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/miq_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/mjw_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mkd_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mlt_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mmd_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mni_Beng.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/mni_Mtei.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mnw_Mymr.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mor_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mos_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mri_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mri_Latn_2.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/mrw_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mto_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mtp_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mwl_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/mww_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mxi_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mxv_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mya_Mymr.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/mzi_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nan_Hans.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/nan_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/nap_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nav_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nch_Latn_huas1257.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nde_Latn.html</loc></url>
@@ -365,9 +413,11 @@
   <url><loc>https://commonglot.github.io/udhr/html/nku_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nld_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nno_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/nnp_Wcho.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nob_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/not_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/npi_Deva.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/nqo_Nkoo.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nso_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nus_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/nya_Latn_chechewa.html</loc></url>
@@ -384,6 +434,8 @@
   <url><loc>https://commonglot.github.io/udhr/html/oki_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/olo_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/orh_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/orv_Cyrl.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/ory_Orya.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/oss_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ote_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pam_Latn.html</loc></url>
@@ -392,13 +444,17 @@
   <url><loc>https://commonglot.github.io/udhr/html/pau_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pbb_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pbu_Arab.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/pck_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pcm_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pcm_Latn_2.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pes_Arab.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/phl_Arab.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/phn_Phnx.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pis_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/piu_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/pls_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/plt_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/pms_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pmy_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pnb_Arab.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/pol_Latn.html</loc></url>
@@ -410,6 +466,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/pov_Latn_3.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ppl_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/prs_Arab.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/pwo_Mymr.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/quc_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/que_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/qug_Latn.html</loc></url>
@@ -429,6 +486,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/raj_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/rar_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/rcf_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/rej_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/rgn_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/rjs_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/rjs_Deva_tajpuriya.html</loc></url>
@@ -441,17 +499,21 @@
   <url><loc>https://commonglot.github.io/udhr/html/roh_Latn_sursilv.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/roh_Latn_sutsilv.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/roh_Latn_vallader.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/ron_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ron_Latn_1953.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ron_Latn_1993.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ron_Latn_2006.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/rue_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/run_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/rup_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/rus_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/sag_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/sah_Cyrl.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/san_Bhks.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/san_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/san_Gran.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/scl_Arab.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/scn_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/sco_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/scp_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/sdb_Arab.html</loc></url>
@@ -461,6 +523,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/shp_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/sid_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/sin_Sinh.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/sja_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/skr_Arab.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/slk_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/slr_Latn.html</loc></url>
@@ -477,17 +540,21 @@
   <url><loc>https://commonglot.github.io/udhr/html/snn_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/som_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/som_Latn_afas1238.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/som_Osma.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/sot_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/spa_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/spa_Latn_resolution.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/src_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/srn_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/srp_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/srp_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/srq_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/srr_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ssw_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/stq_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/suk_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/sun_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/sun_Sund.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/sus_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/suz_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/swb_Latn.html</loc></url>
@@ -496,6 +563,8 @@
   <url><loc>https://commonglot.github.io/udhr/html/swh_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/swh_Latn_baju1245.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/swh_Latn_mwin1241.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/syl_Sylo.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/szl_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tah_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/taj_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/taj_Deva_2.html</loc></url>
@@ -503,9 +572,13 @@
   <url><loc>https://commonglot.github.io/udhr/html/tam_Taml_LK.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tam_Taml_indian.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/taq_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/taq_Tfng.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/tar_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tat_Cyrl.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/tat_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tbz_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tca_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/tcy_Knda.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tdt_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tdt_Latn_2.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tel_Telu.html</loc></url>
@@ -517,22 +590,27 @@
   <url><loc>https://commonglot.github.io/udhr/html/tha_Thai.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tha_Thai_2.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/thl_Deva.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/tig_Ethi.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tir_Ethi.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tiv_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/tiw_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tji_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tji_Latn_baoj1238.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tji_Latn_bizisa.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tjs_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/tlh_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tly_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tna_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tob_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/toi_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/toj_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/tok_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ton_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/top_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tpi_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tpu_Khmr.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/trn_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/trp_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/trw_Arab.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tsn_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tso_Latn_MZ.html</loc></url>
@@ -541,6 +619,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/tuk_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tuk_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tur_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/tvl_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/twi_Latn_akuapem.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/twi_Latn_asante.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/tyv_Cyrl.html</loc></url>
@@ -549,6 +628,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/tzo_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/udu_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/uig_Arab.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/uig_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/uig_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/ukr_Cyrl.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/umb_Latn.html</loc></url>
@@ -568,6 +648,8 @@
   <url><loc>https://commonglot.github.io/udhr/html/vie_Hani.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/vie_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/vmw_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/vol_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/vro_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/war_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/wln_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/wln_Latn_2.html</loc></url>
@@ -577,6 +659,7 @@
   <url><loc>https://commonglot.github.io/udhr/html/xho_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/xis_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/xsm_Latn.html</loc></url>
+  <url><loc>https://commonglot.github.io/udhr/html/xsr_Deva.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/yad_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/yao_Latn.html</loc></url>
   <url><loc>https://commonglot.github.io/udhr/html/yap_Latn.html</loc></url>
