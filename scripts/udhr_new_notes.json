@@ -1,0 +1,150 @@
+{
+ "awa_Deva": {
+  "code": "OHCHR: Awadhi",
+  "source": "text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against HunyuanOCR (word agreement 0.84)"
+ },
+ "bjj_Deva": {
+  "code": "OHCHR: Kanauji; follows the Hindi wording closely (24% of word 5-grams shared with hin_Deva) but is its own text",
+  "source": "text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against Qwen3-VL (word agreement 0.95-0.96)"
+ },
+ "gbm_Deva": {
+  "code": "OHCHR: Garhwali",
+  "source": "text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against Qwen3-VL (word agreement 0.95-0.96)"
+ },
+ "gno_Deva": {
+  "code": "OHCHR: Gondi, Northern",
+  "source": "text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against HunyuanOCR (word agreement 0.98); the first item of articles 15, 16, 25 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed)"
+ },
+ "hac_Arab": {
+  "source": "transcription (the text layer is broken by stretched letters); the first item of article 16 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed)"
+ },
+ "hne_Deva": {
+  "code": "OHCHR: Chhattisgarhi",
+  "source": "text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against Qwen3-VL (word agreement 0.95-0.96)"
+ },
+ "hoc_Deva": {
+  "code": "OHCHR: Ho",
+  "source": "text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against HunyuanOCR (word agreement 0.95)"
+ },
+ "kab_Latn_3": {
+  "code": "a third Kabyle translation",
+  "source": "transcription (the PDF has the Arabic version first; the text layer garbles the Kabyle preamble)"
+ },
+ "kfa_Deva": {
+  "code": "OHCHR: Kurug",
+  "source": "text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against HunyuanOCR (word agreement 0.93)"
+ },
+ "kmr_Arab": {
+  "code": "OHCHR gives pes (Persian); the text is Kurmanji (Badini) in Arabic script",
+  "source": "text layer (Ali-K font encoding)"
+ },
+ "kxl_Deva": {
+  "code": "Nepali Kurux (Glottolog nepa1253)"
+ },
+ "lep_Deva": {
+  "code": "written in Devanagari"
+ },
+ "ltz_Latn_2": {
+  "source": "transcription (the text layer drops the ligatures tt, ti, ft; ’ as in the text layer)"
+ },
+ "mai_Deva_2": {
+  "source": "transcription (the text layer is in a legacy font)"
+ },
+ "mai_Deva_dhanuk": {},
+ "mgp_Deva": {
+  "code": "OHCHR: Magar, alternate name Dhut (Eastern Magar, Magar Dhut)"
+ },
+ "mni_Beng": {
+  "code": "Meitei in Bengali script"
+ },
+ "raj_Deva": {
+  "code": "OHCHR: Rajasthani",
+  "source": "text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against Qwen3-VL (word agreement 0.95-0.96)"
+ },
+ "rjs_Deva_tajpuriya": {
+  "code": "Tajpuri, a dialect of Rajbanshi; no code or glottocode of its own"
+ },
+ "scp_Deva": {
+  "code": "Hyolmo (Helambu Sherpa)"
+ },
+ "sdb_Arab": {
+  "source": "transcription (the text layer splits words)"
+ },
+ "snd_Arab": {
+  "source": "text layer"
+ },
+ "taj_Deva_2": {
+  "code": "OHCHR: Tamang (Tam), file taj.pdf; a different translation from taj_Deva (which has article 1 only)"
+ },
+ "tam_Taml_indian": {
+  "code": "a second Tamil translation (OHCHR: Indian Tamil)",
+  "source": "transcription (the text layer is in a legacy font)"
+ },
+ "taq_Latn": {
+  "code": "the Latin-script text (the Tifinagh pages are not transcribed)"
+ },
+ "tpu_Khmr": {
+  "code": "Tampuan (OHCHR: Tumpoun, no code given)",
+  "source": "transcription (the text layer is in visual order)"
+ },
+ "unr_Deva": {
+  "code": "OHCHR: Mundari",
+  "source": "text layer in a legacy font; transcribed from the page images with dots.ocr (open model), checked against HunyuanOCR (word agreement 0.84)"
+ },
+ "gwc_Arab": {
+  "source": "the PDF's text layer has its letters out of order, but it has the Gawri letters ڄ and ݭ that the OCR models do not know (they write a common letter instead); a word was given its letter back where only that spelling is in the text layer (17 words)"
+ },
+ "phl_Arab": {
+  "source": "the PDF's text layer has its letters out of order, but it has the Palula letters ڻ, ݨ, ڜ and ݜ that the OCR models do not know (they write a common letter instead); a word was given its letter back where only that spelling is in the text layer (7 words); the PDF also prints an Urdu title and the names of the translation team (MLE team, Palula Community Development Program, Ashret, Chitral), left out of the text; article 11 has one paragraph in both readings, its second paragraph may not be printed; the first item of articles 21, 27 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed)"
+ },
+ "scl_Arab": {
+  "source": "the PDF's text layer has its letters out of order, but it has the Shina letters ݜ, ڙ and ڇ that the OCR models do not know (they write a common letter instead); a word was given its letter back where only that spelling is in the text layer (12 words); the articles are numbered in words (دفعہ اکھ, دفعہ دو, ...); article 9 is not in the PDF; the first item of articles 11, 13, 14, 16, 17, 20, 21, 23, 25, 26, 27, 29 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed)"
+ },
+ "trw_Arab": {
+  "source": "the PDF's text layer has its letters out of order, but it has the Torwali letters ڙ, ڜ and ڇ that the OCR models do not know (they write a common letter instead); a word was given its letter back where only that spelling is in the text layer (5 words); the heading of article 17 reads `اصول نمبر ۱۷-۱۸` as printed; the first item of articles 13, 17, 21 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed)"
+ },
+ "hnd_Arab": {
+  "source": "page 12 (preamble end, articles 1-5) is dots.mocr's reading, because dots.ocr gave it Arabic vowel marks and letters (ى, إ) the text does not use; Quranic annotation marks dots.ocr added elsewhere are removed; the heading of article 25 was read after the first line of its text and is put back before it; the PDF's essay on human rights and Islam (pages 3-10) is not part of the declaration and is left out; the text layer is too broken to check the words"
+ },
+ "khw_Arab": {
+  "source": "the PDF is a scan with no text layer, so the words could not be checked against it; the leaflet ends with the translator's name (see the history)"
+ },
+ "asm_Beng": {
+  "source": "The first item of article 27 was read as a plain paragraph, so the items after it were numbered one too low; they now carry the units of English (2026-12-06, no words changed)"
+ },
+ "ace_Latn_2": {
+  "source": "OHCHR's current PDF, a different edition from `ace_Latn`, whose text is OHCHR's earlier PDF of this language (added 2026-12-06)"
+ },
+ "pcm_Latn_2": {
+  "source": "OHCHR's current PDF, a different edition from `pcm_Latn`, whose text is OHCHR's earlier PDF of this language (added 2026-12-06)"
+ },
+ "gle_Latn_2": {
+  "source": "OHCHR's current PDF, a different edition from `gle_Latn`, whose text is OHCHR's earlier PDF of this language; the PDF calls itself a draft translation by Joseph Richard Enright (Seosamh Rísteard Mac Ionnrachtaigh), 2018 (added 2026-12-06)"
+ },
+ "nde_Latn_2": {
+  "source": "OHCHR's current PDF, a different edition from `nde_Latn`, whose text is OHCHR's earlier PDF of this language (added 2026-12-06)"
+ },
+ "isl_Latn_2": {
+  "source": "OHCHR's current PDF, a different edition from `isl_Latn`, whose text is OHCHR's earlier PDF of this language (added 2026-12-06)"
+ },
+ "slv_Latn_2": {
+  "source": "OHCHR's current PDF, a different edition from `slv_Latn`, whose text is OHCHR's earlier PDF of this language (added 2026-12-06)"
+ },
+ "vec_Latn_2": {
+  "source": "OHCHR's current PDF, a different translation from the collection's `vec_Latn`; the print has no heading for article 23 (its text follows article 22) and article 29 has a heading but no text (added 2026-12-06)"
+ },
+ "swe_Latn_2": {
+  "source": "OHCHR's current PDF, a different translation from the collection's `swe_Latn` (added 2026-12-06)"
+ },
+ "pov_Latn_3": {
+  "source": "OHCHR's current PDF, a different translation from the collection's `pov_Latn` (added 2026-12-06)"
+ },
+ "tdt_Latn_2": {
+  "source": "OHCHR's current PDF (United Nations Development Programme, Timor-Leste), a different translation from the collection's `tet_Latn` and `tdt_Latn`; `pdf/tdt_Latn_2.2.pdf` is OHCHR's earlier print of the same translation (added 2026-12-06)",
+  "code": "OHCHR names it Tetum. It is published by UNDP Timor-Leste in the standard Tetun of Timor-Leste (Tetun Dili or Prasa, ISO 639-3 `tdt`), with that standard's Portuguese loanwords. GlotLID does not separate `tdt` from `tet` (its corpus merges them), so its label is no evidence here"
+ },
+ "ckb_Arab": {
+  "source": "OHCHR's PDF (United Nations Development Programme, Iraq), image only; our transcription of its page images (added 2026-12-06), checked word by word against dots.ocr, dots.mocr and tesseract (Arabic script model): four words follow the readers' agreement. The print leaves out the fourth recital of the preamble (friendly relations between nations), so that row is empty. The footnote on the title (adoption by General Assembly resolution 217 A (III)) is `note.1`",
+  "code": "OHCHR's page and file name say Kurmanji (`kur`), but the text is Central Kurdish (Sorani, ISO 639-3 `ckb`) in Arabic script. Letters as in the print, in the common encoding of FLORES-200 and the Sorani Bible: e is `ە` (U+06D5), h is `ه` (U+0647; the Kurdistan Region standard and Wikipedia use `ھ`, U+06BE), word-final k is `ك` (U+0643), read so by every OCR system (the standard is `ک`, U+06A9), Arabic-Indic digits. The Unicode collection's `ckb` file is Kurmanji in Latin script and is not used here"
+ }
+}

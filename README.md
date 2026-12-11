@@ -27,6 +27,7 @@ Each translation has one id, e.g. `fra_Latn`. The id is the file name everywhere
 - `pdf/<id>.pdf`: the PDF of the translation (OHCHR or FLI), where there is one. `pdf/<id>.2.pdf`: a second PDF, possibly from another publisher.
 - `pdf/unmatched/`: OHCHR PDFs that match no translation here (scripts not read yet, other editions).
 - `index.tsv`: one row per translation.
+- `scripts/`: the scripts that make this repository and its site.
 
 ## Contributing
 

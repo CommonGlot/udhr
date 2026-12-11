@@ -1,0 +1,529 @@
+{
+ "kreol-renyone": {
+  "lang": "rcf_Latn",
+  "ohchr_code": "rcf"
+ },
+ "sindhi": {
+  "lang": "snd_Arab",
+  "dir": "rtl",
+  "path": "src/sindhi.txt",
+  "source": "ohchr-pdf-text",
+  "start_line": 10,
+  "ohchr_code": "snd"
+ },
+ "fante": {
+  "lang": "fat_Latn",
+  "subset": "fat_Latn_2"
+ },
+ "luxembourgish-letzebuergesch": {
+  "lang": "ltz_Latn",
+  "subset": "ltz_Latn_2",
+  "path": "src/luxembourgish-letzebuergesch.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "ltz"
+ },
+ "maithili": {
+  "lang": "mai_Deva",
+  "subset": "mai_Deva_2",
+  "path": "gem/maithili.txt",
+  "source": "ohchr-pdf-ocr",
+  "strip_zwnj": true,
+  "ohchr_code": "mai"
+ },
+ "bhujel-gharti": {
+  "lang": "byh_Deva",
+  "ohchr_code": "byh"
+ },
+ "bote": {
+  "lang": "bmj_Deva",
+  "ohchr_code": "bmj"
+ },
+ "chamling-rodong": {
+  "lang": "rab_Deva",
+  "ohchr_code": "rab"
+ },
+ "chepang-praja-bhasa": {
+  "lang": "cdm_Deva",
+  "ohchr_code": "cdm"
+ },
+ "danuwar": {
+  "lang": "dhw_Deva",
+  "ohchr_code": "dhw",
+  "note": 1
+ },
+ "dhanuk": {
+  "lang": "mai_Deva",
+  "subset": "mai_Deva_dhanuk"
+ },
+ "dhimal-dhemal": {
+  "lang": "dhi_Deva",
+  "ohchr_code": "dhi",
+  "heading": "^धारा:\\s*(?P<n>[०-९]+)"
+ },
+ "kisan": {
+  "lang": "xis_Deva",
+  "ohchr_code": "xis"
+ },
+ "kumal-kumhali": {
+  "lang": "kra_Deva",
+  "ohchr_code": "kra"
+ },
+ "meche-bodo": {
+  "lang": "brx_Deva",
+  "ohchr_code": "brx"
+ },
+ "pahari-kullu": {
+  "lang": "kfx_Deva",
+  "ohchr_code": "kfx",
+  "preamble_title": true
+ },
+ "rajbansi": {
+  "lang": "rjs_Deva",
+  "ohchr_code": "rjs"
+ },
+ "tharu-dangaura": {
+  "lang": "thl_Deva",
+  "ohchr_code": "thl"
+ },
+ "uranw-jhangad": {
+  "lang": "kxl_Deva"
+ },
+ "baram": {
+  "lang": "brd_Deva",
+  "ohchr_code": "brd"
+ },
+ "darai": {
+  "lang": "dry_Deva",
+  "ohchr_code": "dry"
+ },
+ "koits-sunuwar": {
+  "lang": "suz_Deva",
+  "ohchr_code": "suz"
+ },
+ "magar-dhut": {
+  "lang": "mgp_Deva"
+ },
+ "newar": {
+  "lang": "new_Deva",
+  "ohchr_code": "new"
+ },
+ "tajpuriya": {
+  "lang": "rjs_Deva",
+  "subset": "rjs_Deva_tajpuriya"
+ },
+ "bantawa-rai": {
+  "lang": "bap_Deva",
+  "ohchr_code": "bap"
+ },
+ "yakkha": {
+  "lang": "ybh_Deva",
+  "ohchr_code": "ybh",
+  "note": 1
+ },
+ "hyolmo": {
+  "lang": "scp_Deva",
+  "ohchr_code": "scp",
+  "heading": "^नम्ब(\\s|$)"
+ },
+ "lepcha-nunpa-rong-rongpa": {
+  "lang": "lep_Deva",
+  "ohchr_code": "lep",
+  "heading": "^समचु"
+ },
+ "nuer": {
+  "lang": "nus_Latn",
+  "ohchr_code": "nus",
+  "drop": [
+   "^G\\.A\\. Re[sS]olution"
+  ]
+ },
+ "aingae": {
+  "lang": "con_Latn"
+ },
+ "tamasheq": {
+  "lang": "taq_Latn",
+  "ohchr_code": "taq",
+  "drop": [
+   "^TAMULE N AMḌAL N LHƏQQƏN N AWADƏM$"
+  ]
+ },
+ "assamese": {
+  "lang": "asm_Beng",
+  "ohchr_code": "asm",
+  "heading": "^(?P<n>[০-৯]+)\\S*\\s+অনু(চ্ছেদ)?\\s*$"
+ },
+ "manipuri": {
+  "lang": "mni_Beng",
+  "ohchr_code": "bpy",
+  "note": 1,
+  "preamble_title": true
+ },
+ "bahdidan": {
+  "lang": "kmr_Arab",
+  "dir": "rtl",
+  "path": "src/bahdidan.txt",
+  "source": "ohchr-pdf-text",
+  "ohchr_code": "pes",
+  "relabel": "OHCHR gives pes (Persian); the text is Kurmanji (Badini) in Arabic script",
+  "heading": "^\\.?ماددێ\\s+(?P<w>[^:]+?)\\s*:?\\s*$",
+  "cut": [
+   "^هەموو کەس ب یەکسانی",
+   "^دەرازینک"
+  ],
+  "preamble_title": true
+ },
+ "indian-tamil": {
+  "lang": "tam_Taml",
+  "subset": "tam_Taml_indian",
+  "path": "gem/indian-tamil.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "tam",
+  "heading": "^சரத்து\\s*[-–]?\\s*(?P<n>[0-9]+)\\s*$",
+  "drop": [
+   "^\\*+$"
+  ],
+  "replace": [
+   [
+    "பிரகடனம் - முகவுரை",
+    "பிரகடனம்\nமுகவுரை"
+   ]
+  ],
+  "preamble_title": true
+ },
+ "kabye-0": {
+  "lang": "kab_Latn",
+  "subset": "kab_Latn_3",
+  "path": "ocr/kabye-0.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "kab",
+  "replace": [
+   [
+    "# Alɣu-a yettuberreḥ-d",
+    "Alɣu-a yettuberreḥ-d"
+   ]
+  ],
+  "drop": [
+   "^[ⴰ-⵿ ]+$"
+  ],
+  "start": "^ALƔU AGRAƔLAN N YIZERFAN N UMDAN$"
+ },
+ "macho": {
+  "lang": "hac_Arab",
+  "dir": "rtl",
+  "path": "ocr/macho.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "hac",
+  "heading": "^\\.?مادەی\\s+(?P<w>[^:.]+?)\\s*[:.]?\\s*$",
+  "cut": [
+   "^متمانەش وەنە کریان",
+   "^دیباچە"
+  ],
+  "preamble_title": true
+ },
+ "shabaki": {
+  "lang": "sdb_Arab",
+  "dir": "rtl",
+  "path": "ocr/shabaki.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "sdb",
+  "heading": "^پ?[بپ]ارچ[َ]?\\s*(?P<n>[0-9٠-٩۰-۹]{1,2})\\s*[.:]?\\s*$"
+ },
+ "tumpoun": {
+  "lang": "tpu_Khmr",
+  "path": "ocr/tumpoun.txt",
+  "source": "ohchr-pdf-ocr"
+ },
+ "tamang-tam": {
+  "lang": "taj_Deva",
+  "subset": "taj_Deva_2",
+  "path": "ocr/tamang-tam.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "taj"
+ },
+ "chhattisgarhi": {
+  "lang": "hne_Deva",
+  "path": "vlm/clean/chhattisgarhi.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "hne",
+  "replace": [
+   [
+    "घोसना परस्तावना :",
+    "घोसना\nपरस्तावना :"
+   ]
+  ],
+  "preamble_title": true
+ },
+ "garhwali": {
+  "lang": "gbm_Deva",
+  "path": "vlm/clean/garhwali.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "gbm"
+ },
+ "kanauji": {
+  "lang": "bjj_Deva",
+  "path": "vlm/clean/kanauji.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "bjj"
+ },
+ "rajasthani": {
+  "lang": "raj_Deva",
+  "path": "vlm/clean/rajasthani.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "raj"
+ },
+ "awadhi": {
+  "lang": "awa_Deva",
+  "path": "vlm/clean/awadhi.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "awa",
+  "heading": "^अनुच्छेद\\s*-?\\s*(?P<n>[0-9]{1,2})(\\s*\\([^)0-9]*\\))?$",
+  "end": "^अनुवादक-",
+  "note": 1
+ },
+ "gondi-northern": {
+  "lang": "gno_Deva",
+  "path": "vlm/clean/gondi-northern.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "gno",
+  "heading": "^लाईन\\s*(?P<n>[0-9]{1,2})(\\s*\\([^)0-9]*\\))?$",
+  "end": "^घनश्याम सिंह नाग",
+  "note": 2,
+  "replace": [
+   [
+    "प्रस्तावना - तबले",
+    "प्रस्तावना\nतबले"
+   ]
+  ]
+ },
+ "ho": {
+  "lang": "hoc_Deva",
+  "path": "vlm/clean/ho.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "hoc",
+  "heading": "^सुनुः\\s*\\(\\s*अनुच्छेद\\s*\\)\\s*-\\s*(?P<n>[0-9]{1,2})(\\s*\\([^)0-9]*\\))?$",
+  "note": 2
+ },
+ "kurug": {
+  "lang": "kfa_Deva",
+  "path": "vlm/clean/kurug.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "kfa",
+  "heading": "^अनु?\\.\\s*(?P<n>[0-9]{1,2})(\\s*\\([^)0-9]*\\))?$",
+  "end": "^बिड़दर्ज",
+  "note": 2,
+  "replace": [
+   [
+    "(सार्वभौम) घोशणा दिसम्बर महीना",
+    "(सार्वभौम) घोशणा\nदिसम्बर महीना"
+   ]
+  ]
+ },
+ "mundari": {
+  "lang": "unr_Deva",
+  "path": "vlm/clean/mundari.txt",
+  "source": "ohchr-pdf-ocr",
+  "ohchr_code": "unr",
+  "heading": "^त्?नब्?\\s*(?P<n>[0-9]{1,2})(\\s*\\([^)0-9]*\\))?$",
+  "end": "^मुण्डारी साहित्यकार",
+  "note": 2,
+  "drop": [
+   "^होड़ो अक्तियार रेअः गोटा दिसुम रे उदुब$"
+  ],
+  "preamble_title": true
+ },
+ "UN-HR-Translation-Gawri": {
+  "lang": "gwc_Arab",
+  "dir": "rtl",
+  "path": "fli/gwc.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "^\\W*دفعہ\\s*[\\d۰-۹]+\\s*[۔:]?",
+  "note": 4,
+  "preamble_title": true
+ },
+ "UN-HR-Translation-Hindko-": {
+  "lang": "hnd_Arab",
+  "dir": "rtl",
+  "path": "fli/hnd.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "^\\W*د[ً-ْ]*ف[ً-ْ]*ع[ً-ْ]*[هہة][ً-ْ]*\\s*(?:[\\d۰-۹]+\\s*[۔:]?)?",
+  "note": 6,
+  "preamble_title": true,
+  "cut": [
+   "^اِنساناں دے عالمی حقوق دے بارے نپھی جہڑیاں",
+   "دی تمہید$"
+  ]
+ },
+ "UN-HR-Translation-Palula": {
+  "lang": "phl_Arab",
+  "dir": "rtl",
+  "path": "fli/phl.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "^\\W*(?:دفعہ\\s*:?\\s*[\\d۰-۹]+\\s*:?|:?\\s*[\\d۰-۹]+\\s*دفعہ)",
+  "note": 3,
+  "preamble_title": false,
+  "drop": [
+   "^انسانی حقوق کا عالمی منشور$",
+   "^ایم ایل ای ٹیم$",
+   "^پالولا کمیونٹی"
+  ]
+ },
+ "Shina": {
+  "lang": "scl_Arab",
+  "dir": "rtl",
+  "path": "fli/scl.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "^\\W*دفعہ(?:\\s+[^\\s:۔]+){1,3}\\s*:",
+  "note": 1,
+  "preamble_title": true,
+  "no_title": true,
+  "numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ]
+ },
+ "UN-HR-Translation-Torwali": {
+  "lang": "trw_Arab",
+  "dir": "rtl",
+  "path": "fli/trw.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "^\\W*اصول\\s*نم[بر]*\\s*[\\d۰-۹\\-]+\\s*[۔.]?",
+  "note": 4,
+  "preamble_title": true,
+  "replace": [
+   [
+    "سی وعدا شروع\n",
+    "سی وعدا\nشروع\n"
+   ]
+  ]
+ },
+ "Khowar1": {
+  "lang": "khw_Arab",
+  "dir": "rtl",
+  "path": "fli/khw.txt",
+  "source": "ohchr-pdf-ocr",
+  "heading": "^\\W*دفع[هة]\\s*[\\d۰-۹]+\\s*:?",
+  "note": 4,
+  "preamble_title": true,
+  "end": "^ترجمہ:"
+ },
+ "achehnese": {
+  "lang": "ace_Latn",
+  "subset": "ace_Latn_2",
+  "ohchr_code": "atj"
+ },
+ "nigerian-pidgin-english": {
+  "lang": "pcm_Latn",
+  "subset": "pcm_Latn_2",
+  "ohchr_code": "pcm",
+  "no_title": true
+ },
+ "irish-gaelic": {
+  "lang": "gle_Latn",
+  "subset": "gle_Latn_2",
+  "ohchr_code": "gli1",
+  "heading": "^Airt(?:e?a|e)gal\\W*(?P<n>\\d+)\\W*$",
+  "end": "^Draft translation",
+  "path": "txt2/irish.txt",
+  "source": "ohchr-pdf-text"
+ },
+ "ndebele": {
+  "lang": "nde_Latn",
+  "subset": "nde_Latn_2",
+  "ohchr_code": "nel",
+  "no_title": true
+ },
+ "icelandic-islenska": {
+  "lang": "isl_Latn",
+  "subset": "isl_Latn_2",
+  "ohchr_code": "ice",
+  "path": "txt2/icelandic.txt",
+  "source": "ohchr-pdf-text"
+ },
+ "slovenian-slovenscina": {
+  "lang": "slv_Latn",
+  "subset": "slv_Latn_2",
+  "ohchr_code": "slv",
+  "start": "^SPLOŠNA DEKLARACIJA"
+ },
+ "venetian": {
+  "lang": "vec_Latn",
+  "subset": "vec_Latn_2",
+  "ohchr_code": "vec",
+  "heading": "^Artico[lł]o (?P<n>\\d+)$",
+  "end": "^La tradusiòn"
+ },
+ "swedish-svenska": {
+  "lang": "swe_Latn",
+  "subset": "swe_Latn_2",
+  "ohchr_code": "swd",
+  "path": "txt2/swedish.txt",
+  "source": "ohchr-pdf-text"
+ },
+ "crioulo-da-guine-bissau-guinea-bissau-creole": {
+  "lang": "pov_Latn",
+  "subset": "pov_Latn_3",
+  "ohchr_code": "gbc",
+  "path": "txt2/crioulo.txt",
+  "source": "ohchr-pdf-text"
+ },
+ "tetum": {
+  "lang": "tdt_Latn",
+  "subset": "tdt_Latn_2",
+  "ohchr_code": "ttm",
+  "note": 2
+ },
+ "sorani": {
+  "lang": "ckb_Arab",
+  "subset": "ckb_Arab",
+  "ohchr_code": "kur",
+  "name": "Kurdish, Central",
+  "dir": "rtl",
+  "heading": "^ماددە\\s*(?P<n>[٠-٩0-9]+)$",
+  "replace": [
+   [
+    "\n(١) بە پێی بڕیاری کۆمەڵەی گشتیی ٢١٧ ئەلف (د-٣)ی ١٠ی کانوونی یەکەمی ١٩٤٨، متمانەی پێ دراوە.",
+    ""
+   ],
+   [
+    "مرۆڤ (١)\n",
+    "مرۆڤ\nبە پێی بڕیاری کۆمەڵەی گشتیی ٢١٧ ئەلف (د-٣)ی ١٠ی کانوونی یەکەمی ١٩٤٨، متمانەی پێ دراوە.\n"
+   ]
+  ],
+  "recitals": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "note": 1
+ }
+}
