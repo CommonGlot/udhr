@@ -381,7 +381,7 @@ TRANSLATOR = {"scl_Arab": "Amir Haider", "khw_Arab": "Farid Ahmad Raza, Booni, C
               "efi_Latn": "Eno Blankson Ikpe, into Efik-Ibibio",
               "rji_Deva": "Jiban Raji and Krishna Prasad Raji",
               "khr_Deva": "Nerius Kullu and Remis Kandulna, St. Xavier's College, Ranchi"}       # as printed in the PDF
-RELAB_DATE = {"efi_Latn": "2026-12-08", "ewo_Latn": "2026-12-08", "tur_Latn_2": "2026-12-11"}      # relabels after the first edition (default 2026-12-05)
+RELAB_DATE = {"efi_Latn": "2026-12-08", "ewo_Latn": "2026-12-08", "tur_Latn_2": "2026-12-11", "kru_Deva": "2026-12-12"}      # relabels after the first edition (default 2026-12-05)
 HAND = {"kab_Latn_2": ("2026-12-06", "The collection's file comes from the text layer of the United Nations in Algeria's PDF "
         "(`pdf/kab_Latn_2.2.pdf`), which splits some words and moves or doubles some dots under letters. Each word was "
         "checked by hand against that PDF's page images and OHCHR's 2025 PDF (`pdf/kab_Latn_2.pdf`, transcription "
