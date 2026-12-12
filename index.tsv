@@ -290,7 +290,6 @@ kde_Latn	Makonde	kde_Latn	kde	Latn	kde	ltr	unicode	udhr_kde.xml	4	85	1	30	0.953	
 kdh_Latn	Tem	kdh_Latn	kdh	Latn	kdh	ltr	unicode	udhr_kdh.xml	4	90	0	30	1.0		0	kdh_Latn.pdf	8.00	1.00	temm1241	Atlantic-Congo	Africa	not endangered
 kea_Latn	Kabuverdianu	kea_Latn	kea	Latn	kea	ltr	unicode	udhr_kea.xml	4	91	0	30	0.989		0	kea_Latn.pdf	15.06	-23.61	kabu1256	Indo-European	Africa	not endangered
 kek_Latn	Q'eqchi'	kek_Latn	kek	Latn	kek	ltr	unicode	udhr_kek.xml	4	90	0	30	0.989		0	kek_Latn.pdf	15.38	-89.25	kekc1242	Mayan	North America	threatened
-kfa_Deva	Kurug	kfa_Deva	kfa	Deva	kfa	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kfa.pdf	0	87	0	30	0.908			kfa_Deva.pdf	12.24	75.92	koda1255	Dravidian	Eurasia	shifting
 kfx_Deva	Pahari (Kullu)	kfx_Deva	kfx	Deva	kfx	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kfx.pdf	0	84	0	30	0.571			kfx_Deva.pdf	31.83	77.38	kull1236	Indo-European	Eurasia	shifting
 kgg_Deva	Kusunda (Kusanda)	kgg_Deva	kgg	Deva	kgg	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kgg.pdf	0	88	1	30	0.898			kgg_Deva.pdf	28.33	82.60	kusu1250	isolate	Eurasia	nearly extinct
 kha_Latn	Khasi	kha_Latn	kha	Latn	kha	ltr	unicode	udhr_kha.xml	4	91	0	30	0.989		0	kha_Latn.pdf	24.98	92.00	khas1269	Austroasiatic	Eurasia	threatened
@@ -318,6 +317,7 @@ kra_Deva	Kumal (Kumhali)	kra_Deva	kra	Deva	kra	ltr	ohchr	https://www.ohchr.org/s
 krc_Cyrl	Karachay-Balkar	krc_Cyrl	krc	Cyrl	krc-Cyrl	ltr	omniglot	https://www.omniglot.com/udhr/turkic.htm	1	90	89	1	0.011				43.56	42.26	kara1465	Turkic	Eurasia	threatened
 kri_Latn	Krio	kri_Latn	kri	Latn	kri	ltr	unicode	udhr_kri.xml	4	98	3	30	0.806		0	kri_Latn.pdf	10.88	-14.32	krio1253	Indo-European	Africa	not endangered
 krr_Khmr	Krung	krr_Khmr	krr	Khmr	krr-Khmr	ltr	omniglot	https://www.omniglot.com/udhr/austroasiatic.htm	1	90	89	1	0.011				13.57	106.76	krun1240	Austroasiatic	Eurasia	threatened
+kru_Deva	Kurukh	kru_Deva	kru	Deva	kru	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/kfa.pdf	0	87	0	30	0.908	yes		kru_Deva.pdf	24.46	86.47	kuru1301	Dravidian	Eurasia	threatened
 ksw_Mymr	S'gaw Karen	ksw_Mymr	ksw	Mymr	ksw	ltr	ohchr	https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/ksw.pdf	0	93	0	30	0.935			ksw_Mymr.pdf	17.99	97.71	sgaw1245	Sino-Tibetan	Eurasia	not endangered
 ktu_Latn	Kituba	ktu_Latn	ktu	Latn	ktu	ltr	unicode	udhr_ktu.xml	4	90	0	30	1.0		0	ktu_Latn.pdf	-2.30	17.15	kitu1246	Atlantic-Congo	Africa	not endangered
 ktu_Latn_2	Kituba (2)	ktu_Latn	ktu	Latn	ktu	ltr	unicode	udhr_030.xml	4	90	0	30	1.0		0	ktu_Latn_2.pdf	-2.30	17.15	kitu1246	Atlantic-Congo	Africa	not endangered
